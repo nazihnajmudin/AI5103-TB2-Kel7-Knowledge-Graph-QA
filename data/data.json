@@ -1,0 +1,78 @@
+[
+  {
+    "nama_file": "data/sipsn_statistik_pengelolaan_sampah.csv",
+    "judul": "Statistik Pengelolaan Sampah per Kabupaten/Kota, Sistem Informasi Pengelolaan Sampah Nasional (SIPSN) 2026",
+    "penerbit": "Kementerian Lingkungan Hidup Republik Indonesia",
+    "waktu_akses": "2026-11-19T18:01:17+07:00",
+    "link_halaman": "https://sampahnasional.kemenlh.go.id/",
+    "link_unduh": "https://sampahnasional.kemenlh.go.id/export/statistik-pengelolaan-sampah",
+    "metode": "Unduh ekspor publik (tabel HTML berekstensi .xls), lalu dikonversi ke CSV dengan data/sipsn_statistik_ke_csv.py. Berkas mentah disimpan sebagai data/sipsn_statistik_pengelolaan_sampah_mentah.xls.",
+    "lisensi": "Tidak dinyatakan di portal; data dipublikasikan terbuka oleh instansi pemerintah.",
+    "format": "CSV, UTF-8, pemisah koma, angka desimal memakai titik",
+    "jumlah_baris": 510,
+    "kolom": {
+      "no": "Nomor urut baris",
+      "provinsi": "Nama provinsi (38 provinsi)",
+      "kabupaten_kota": "Nama kabupaten/kota dengan awalan 'Kabupaten' atau 'Kota', unik per baris",
+      "jenis_tpa": "Metode TPA: Open Dumping, Controlled Landfill, Sanitary Landfill, Tidak memiliki TPA, atau kosong",
+      "bsu_aktif": "Jumlah bank sampah unit aktif",
+      "bsu_tidak_aktif": "Jumlah bank sampah unit tidak aktif",
+      "sampah_terkelola_bsu": "Sampah terkelola oleh bank sampah unit; satuan tidak dinyatakan di sumber",
+      "bsi_aktif": "Jumlah bank sampah induk aktif",
+      "bsi_tidak_aktif": "Jumlah bank sampah induk tidak aktif",
+      "sampah_terkelola_bsi": "Sampah terkelola oleh bank sampah induk; satuan tidak dinyatakan di sumber",
+      "status_rips": "Status Rencana Induk Pengelolaan Sampah",
+      "verifikasi_lapangan": "Status verifikasi lapangan: Sudah, Belum, atau kosong",
+      "timbulan_tpd": "Timbulan sampah dalam ton per hari",
+      "persen_terkelola": "Persentase sampah terkelola",
+      "persen_belum_terkelola": "Persentase sampah belum terkelola"
+    },
+    "pemetaan_kolom": {
+      "kabupaten_kota": "Individu sch:PemerintahKabupatenKota (rdfs:label = nilai kolom)",
+      "provinsi": "sch:provinsi",
+      "timbulan_tpd": "sch:timbulanSampah (xsd:decimal)",
+      "persen_terkelola": "sch:persentaseSampahTerkelola (xsd:decimal)",
+      "jenis_tpa": "Jika bernilai metode, buat individu sch:TempatPemrosesanAkhir milik kabupaten/kota tersebut (dihubungkan dengan sch:menyediakan) lalu sch:menggunakanMetode ke individu rujukan: Open Dumping -> ind:MetodePenimbunanTerbuka, Controlled Landfill -> ind:MetodeLahanUrugTerkendali, Sanitary Landfill -> ind:MetodeLahanUrugSaniter. Nilai 'Tidak memiliki TPA' dan kosong tidak menghasilkan individu TPA."
+    },
+    "catatan": [
+      "Satu baris adalah satu kabupaten/kota; kolom jenis_tpa adalah ringkasan per kabupaten/kota, bukan per lokasi TPA, karena nama TPA tidak tersedia di sumber.",
+      "Kolom bank sampah, status_rips, dan verifikasi_lapangan belum memiliki padanan di ontologi.",
+      "Data dapat berubah karena portal menampilkan data tahun berjalan; berkas di folder ini adalah salinan pada waktu akses."
+    ]
+  },
+  {
+    "nama_file": "data/probolinggo_tps_2022.csv",
+    "judul": "Jumlah Tempat Pembuangan Sampah Sementara (TPS) Kabupaten Probolinggo s/d Tahun 2022",
+    "penerbit": "Satu Data Kabupaten Probolinggo",
+    "waktu_akses": "2026-11-19T18:01:18+07:00",
+    "link_halaman": "https://satudata.probolinggokab.go.id/dataset/jumlah-tps-sampah",
+    "link_unduh": "https://satudata.probolinggokab.go.id/dataset/cbe61498-5f74-4110-b551-77d72c450f24/resource/5c17c256-8ba0-4d0c-9c95-2ca8972993c4/download/data-tps-2022.csv",
+    "metode": "Unduh langsung dari portal CKAN, disimpan apa adanya.",
+    "lisensi": "Tidak dinyatakan pada dataset ini.",
+    "format": "CSV, encoding Windows-1252 (bukan UTF-8), pemisah koma",
+    "jumlah_baris": 72,
+    "kolom": {
+      "no": "Nomor urut",
+      "kabupaten_kota": "Selalu 'Probolinggo' (Kabupaten Probolinggo)",
+      "provinsi": "Selalu 'Jawa Timur'",
+      "level": "Selalu 'KABUPATEN/KOTA'",
+      "area": "Wilayah layanan: Timur atau Barat",
+      "nama_lokasi": "Nama atau deskripsi lokasi TPS",
+      "alamat_lokasi": "Desa lokasi TPS",
+      "kecamatan_lokasi": "Kecamatan lokasi TPS, berawalan 'Kecamatan' dan kadang diakhiri spasi",
+      "jumlah_kontainer": "Jumlah kontainer di TPS",
+      "kondisi": "Kondisi TPS; semua bernilai 'Baik'"
+    },
+    "pemetaan_kolom": {
+      "no": "Bagian IRI individu sch:TempatPenampunganSementara",
+      "nama_lokasi": "rdfs:label individu TPS",
+      "kecamatan_lokasi": "sch:kecamatan (setelah awalan 'Kecamatan' dan spasi dibuang)",
+      "jumlah_kontainer": "sch:jumlahKontainer (xsd:integer)",
+      "kabupaten_kota": "Individu PemerintahKabupatenKota yang sama dengan baris 'Kabupaten Probolinggo' di data SIPSN, dihubungkan dengan sch:menyediakan ke individu TPS"
+    },
+    "catatan": [
+      "Nilai kabupaten_kota 'Probolinggo' harus dicocokkan ke 'Kabupaten Probolinggo', bukan 'Kota Probolinggo', karena sumbernya portal Kabupaten Probolinggo.",
+      "Kolom nama_lokasi berupa deskripsi lokasi (misalnya 'Depan SPBU ...'), sehingga tidak dipakai untuk menentukan kategori sumber sampah."
+    ]
+  }
+]

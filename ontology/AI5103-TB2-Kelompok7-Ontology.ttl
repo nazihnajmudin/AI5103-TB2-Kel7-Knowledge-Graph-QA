@@ -1,0 +1,1152 @@
+@prefix : <http://itb.ac.id/ontology/kelompok7/sampah/scheme#> .
+@prefix ind: <http://itb.ac.id/ontology/kelompok7/sampah/individu/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sch: <http://itb.ac.id/ontology/kelompok7/sampah/scheme#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://itb.ac.id/ontology/kelompok7/sampah/scheme#> .
+
+<http://itb.ac.id/ontology/kelompok7/sampah/scheme> rdf:type owl:Ontology ;
+                                                     rdfs:comment "Ontologi klasifikasi dan pengelolaan sampah rumah tangga di Indonesia berdasarkan PP 81/2012 dan Permen PU 03/PRT/M/2013."@id ;
+                                                     rdfs:label "Ontologi Klasifikasi dan Pengelolaan Sampah Rumah Tangga"@id ;
+                                                     owl:versionInfo "2.0" .
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#berasalDari
+sch:berasalDari rdf:type owl:ObjectProperty ;
+                owl:inverseOf sch:menghasilkan ;
+                rdfs:domain sch:Sampah ;
+                rdfs:range sch:SumberSampah ;
+                rdfs:comment "Menghubungkan sampah dengan sumber timbulannya."@id ;
+                rdfs:label "berasal dari"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#diangkutKe
+sch:diangkutKe rdf:type owl:ObjectProperty ;
+               owl:inverseOf sch:menerimaSampahDari ;
+               rdf:type owl:AsymmetricProperty ;
+               rdfs:domain sch:FasilitasPengelolaanSampah ;
+               rdfs:range sch:FasilitasPengelolaanSampah ;
+               rdfs:comment "Menghubungkan fasilitas asal dengan fasilitas tujuan pengangkutan sampah."@id ;
+               rdfs:label "diangkut ke"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#digunakanDi
+sch:digunakanDi rdf:type owl:ObjectProperty ;
+                owl:inverseOf sch:menggunakanMetode ;
+                rdfs:domain sch:MetodePemrosesanAkhir ;
+                rdfs:range sch:TempatPemrosesanAkhir ;
+                rdfs:comment "Menghubungkan metode pemrosesan akhir dengan TPA yang menggunakannya."@id ;
+                rdfs:label "digunakan di"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#dilaksanakanDi
+sch:dilaksanakanDi rdf:type owl:ObjectProperty ;
+                   owl:inverseOf sch:tempatDilaksanakannya ;
+                   rdfs:domain sch:PengelolaanSampah ;
+                   rdfs:range sch:FasilitasPengelolaanSampah ;
+                   rdfs:comment "Menghubungkan kegiatan dengan fasilitas tempat kegiatan itu dilaksanakan."@id ;
+                   rdfs:label "dilaksanakan di"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#dilakukanOleh
+sch:dilakukanOleh rdf:type owl:ObjectProperty ;
+                  owl:inverseOf sch:melakukan ;
+                  rdfs:domain sch:PengelolaanSampah ;
+                  rdfs:range [ rdf:type owl:Class ;
+                               owl:unionOf ( sch:Orang
+                                             sch:PemerintahKabupatenKota
+                                           )
+                             ] ;
+                  rdfs:comment "Menghubungkan kegiatan pengelolaan sampah dengan pelakunya."@id ;
+                  rdfs:label "dilakukan oleh"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#diolahDengan
+sch:diolahDengan rdf:type owl:ObjectProperty ;
+                 owl:inverseOf sch:mengolah ;
+                 rdfs:domain sch:Sampah ;
+                 rdfs:range sch:Pengolahan ;
+                 rdfs:comment "Menghubungkan sampah dengan kegiatan pengolahan yang sesuai."@id ;
+                 rdfs:label "diolah dengan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#disediakanOleh
+sch:disediakanOleh rdf:type owl:ObjectProperty ;
+                   owl:inverseOf sch:menyediakan ;
+                   rdfs:domain [ rdf:type owl:Class ;
+                                 owl:unionOf ( sch:AlatPengumpul
+                                               sch:FasilitasPengelolaanSampah
+                                             )
+                               ] ;
+                   rdfs:range [ rdf:type owl:Class ;
+                                owl:unionOf ( sch:Orang
+                                              sch:PemerintahKabupatenKota
+                                            )
+                              ] ;
+                   rdfs:comment "Menghubungkan fasilitas atau alat dengan pihak yang menyediakannya."@id ;
+                   rdfs:label "disediakan oleh"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#ditampungDalam
+sch:ditampungDalam rdf:type owl:ObjectProperty ;
+                   owl:inverseOf sch:menampung ;
+                   rdf:type owl:FunctionalProperty ;
+                   rdfs:domain sch:Sampah ;
+                   rdfs:range sch:WadahSampah ;
+                   rdfs:comment "Menghubungkan sampah dengan wadah sesuai jenisnya."@id ;
+                   rdfs:label "ditampung dalam"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#ditimbunDi
+sch:ditimbunDi rdf:type owl:ObjectProperty ;
+               owl:inverseOf sch:menimbun ;
+               rdfs:domain sch:Sampah ;
+               rdfs:range sch:TempatPemrosesanAkhir ;
+               rdfs:comment "Menghubungkan sampah yang tidak dapat diolah dengan TPA tempat penimbunannya."@id ;
+               rdfs:label "ditimbun di"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#melakukan
+sch:melakukan rdf:type owl:ObjectProperty ;
+              rdfs:domain [ rdf:type owl:Class ;
+                            owl:unionOf ( sch:Orang
+                                          sch:PemerintahKabupatenKota
+                                        )
+                          ] ;
+              rdfs:range sch:PengelolaanSampah ;
+              rdfs:comment "Menghubungkan pelaku dengan kegiatan pengelolaan sampah yang dilakukannya."@id ;
+              rdfs:label "melakukan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#menampung
+sch:menampung rdf:type owl:ObjectProperty ;
+              rdfs:domain sch:WadahSampah ;
+              rdfs:range sch:Sampah ;
+              rdfs:comment "Menghubungkan wadah dengan sampah yang ditampungnya."@id ;
+              rdfs:label "menampung"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#menerimaSampahDari
+sch:menerimaSampahDari rdf:type owl:ObjectProperty ;
+                       rdfs:domain sch:FasilitasPengelolaanSampah ;
+                       rdfs:range sch:FasilitasPengelolaanSampah ;
+                       rdfs:comment "Menghubungkan fasilitas tujuan dengan fasilitas asal pengangkutan sampah."@id ;
+                       rdfs:label "menerima sampah dari"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#menggunakanMetode
+sch:menggunakanMetode rdf:type owl:ObjectProperty ;
+                      rdfs:domain sch:TempatPemrosesanAkhir ;
+                      rdfs:range sch:MetodePemrosesanAkhir ;
+                      rdfs:comment "Menghubungkan TPA dengan metode pemrosesan akhir yang digunakan."@id ;
+                      rdfs:label "menggunakan metode"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#menghasilkan
+sch:menghasilkan rdf:type owl:ObjectProperty ;
+                 rdfs:domain sch:SumberSampah ;
+                 rdfs:range sch:Sampah ;
+                 rdfs:comment "Menghubungkan sumber sampah dengan sampah yang ditimbulkannya."@id ;
+                 rdfs:label "menghasilkan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#mengolah
+sch:mengolah rdf:type owl:ObjectProperty ;
+             rdfs:domain sch:Pengolahan ;
+             rdfs:range sch:Sampah ;
+             rdfs:comment "Menghubungkan kegiatan pengolahan dengan sampah yang diolahnya."@id ;
+             rdfs:label "mengolah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#menimbun
+sch:menimbun rdf:type owl:ObjectProperty ;
+             rdfs:domain sch:TempatPemrosesanAkhir ;
+             rdfs:range sch:Sampah ;
+             rdfs:comment "Menghubungkan TPA dengan sampah yang ditimbun di dalamnya."@id ;
+             rdfs:label "menimbun"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#menyediakan
+sch:menyediakan rdf:type owl:ObjectProperty ;
+                rdfs:domain [ rdf:type owl:Class ;
+                              owl:unionOf ( sch:Orang
+                                            sch:PemerintahKabupatenKota
+                                          )
+                            ] ;
+                rdfs:range [ rdf:type owl:Class ;
+                             owl:unionOf ( sch:AlatPengumpul
+                                           sch:FasilitasPengelolaanSampah
+                                         )
+                           ] ;
+                rdfs:comment "Menghubungkan pelaku dengan fasilitas atau alat yang wajib disediakannya."@id ;
+                rdfs:label "menyediakan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#tempatDilaksanakannya
+sch:tempatDilaksanakannya rdf:type owl:ObjectProperty ;
+                          rdfs:domain sch:FasilitasPengelolaanSampah ;
+                          rdfs:range sch:PengelolaanSampah ;
+                          rdfs:comment "Menghubungkan fasilitas dengan kegiatan yang dilaksanakan di dalamnya."@id ;
+                          rdfs:label "tempat dilaksanakannya"@id .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#frekuensiPenutupanTanah
+sch:frekuensiPenutupanTanah rdf:type owl:DatatypeProperty ,
+                                     owl:FunctionalProperty ;
+                            rdfs:domain sch:MetodePemrosesanAkhir ;
+                            rdfs:range xsd:integer ;
+                            rdfs:comment "Selang maksimum penutupan timbunan sampah dengan tanah, dalam hari."@id ;
+                            rdfs:label "frekuensi penutupan tanah (hari)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#jumlahKontainer
+sch:jumlahKontainer rdf:type owl:DatatypeProperty ,
+                             owl:FunctionalProperty ;
+                    rdfs:domain sch:FasilitasPengelolaanSampah ;
+                    rdfs:range xsd:integer ;
+                    rdfs:comment "Jumlah kontainer sampah di fasilitas."@id ;
+                    rdfs:label "jumlah kontainer"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#kecamatan
+sch:kecamatan rdf:type owl:DatatypeProperty ,
+                       owl:FunctionalProperty ;
+              rdfs:domain sch:FasilitasPengelolaanSampah ;
+              rdfs:range xsd:string ;
+              rdfs:comment "Nama kecamatan lokasi fasilitas."@id ;
+              rdfs:label "kecamatan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#labelWadah
+sch:labelWadah rdf:type owl:DatatypeProperty ,
+                        owl:FunctionalProperty ;
+               rdfs:domain sch:WadahSampah ;
+               rdfs:range xsd:string ;
+               rdfs:comment "Tulisan label pada wadah sampah."@id ;
+               rdfs:label "label wadah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#luasMaksimum
+sch:luasMaksimum rdf:type owl:DatatypeProperty ,
+                          owl:FunctionalProperty ;
+                 rdfs:domain sch:FasilitasPengelolaanSampah ;
+                 rdfs:range xsd:decimal ;
+                 rdfs:comment "Batas atas luas lahan fasilitas menurut ketentuan, dalam m2."@id ;
+                 rdfs:label "luas maksimum (m2)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#luasMinimum
+sch:luasMinimum rdf:type owl:DatatypeProperty ,
+                         owl:FunctionalProperty ;
+                rdfs:domain sch:FasilitasPengelolaanSampah ;
+                rdfs:range xsd:decimal ;
+                rdfs:comment "Batas bawah luas lahan fasilitas menurut ketentuan, dalam m2."@id ;
+                rdfs:label "luas minimum (m2)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#persentaseSampahTerkelola
+sch:persentaseSampahTerkelola rdf:type owl:DatatypeProperty ,
+                                       owl:FunctionalProperty ;
+                              rdfs:domain sch:PemerintahKabupatenKota ;
+                              rdfs:range xsd:decimal ;
+                              rdfs:comment "Persentase timbulan sampah yang terkelola di wilayah kabupaten/kota."@id ;
+                              rdfs:label "persentase sampah terkelola (%)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#provinsi
+sch:provinsi rdf:type owl:DatatypeProperty ,
+                      owl:FunctionalProperty ;
+             rdfs:domain sch:PemerintahKabupatenKota ;
+             rdfs:range xsd:string ;
+             rdfs:comment "Nama provinsi tempat kabupaten/kota berada."@id ;
+             rdfs:label "provinsi"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#radiusPelayananMaksimum
+sch:radiusPelayananMaksimum rdf:type owl:DatatypeProperty ,
+                                     owl:FunctionalProperty ;
+                            rdfs:domain sch:FasilitasPengelolaanSampah ;
+                            rdfs:range xsd:decimal ;
+                            rdfs:comment "Batas atas radius pelayanan fasilitas menurut ketentuan, dalam meter."@id ;
+                            rdfs:label "radius pelayanan maksimum (m)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#sesuaiKetentuan
+sch:sesuaiKetentuan rdf:type owl:DatatypeProperty ,
+                             owl:FunctionalProperty ;
+                    rdfs:domain sch:MetodePemrosesanAkhir ;
+                    rdfs:range xsd:boolean ;
+                    rdfs:comment "Menyatakan apakah metode termasuk metode pemrosesan akhir menurut ketentuan."@id ;
+                    rdfs:label "sesuai ketentuan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#timbulanSampah
+sch:timbulanSampah rdf:type owl:DatatypeProperty ,
+                            owl:FunctionalProperty ;
+                   rdfs:domain sch:PemerintahKabupatenKota ;
+                   rdfs:range xsd:decimal ;
+                   rdfs:comment "Timbulan sampah di wilayah kabupaten/kota, dalam ton per hari."@id ;
+                   rdfs:label "timbulan sampah (ton/hari)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#warnaWadah
+sch:warnaWadah rdf:type owl:DatatypeProperty ,
+                        owl:FunctionalProperty ;
+               rdfs:domain sch:WadahSampah ;
+               rdfs:range xsd:string ;
+               rdfs:comment "Warna wadah sampah."@id ;
+               rdfs:label "warna wadah"@id .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#AlatPengumpul
+sch:AlatPengumpul rdf:type owl:Class ;
+                  rdfs:comment "Sarana pengumpulan sampah terpilah, misalnya gerobak, motor, atau sepeda sampah."@id ;
+                  rdfs:label "alat pengumpul"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#DaurUlangEnergi
+sch:DaurUlangEnergi rdf:type owl:Class ;
+                    rdfs:subClassOf sch:Pengolahan ;
+                    rdfs:comment "Pengolahan yang mengubah sampah menjadi sumber energi."@id ;
+                    rdfs:label "daur ulang energi"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#DaurUlangMateri
+sch:DaurUlangMateri rdf:type owl:Class ;
+                    rdfs:subClassOf sch:Pengolahan ;
+                    rdfs:comment "Pengolahan untuk memperoleh kembali bahan dari sampah."@id ;
+                    rdfs:label "daur ulang materi"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#FasilitasLainnya
+sch:FasilitasLainnya rdf:type owl:Class ;
+                     rdfs:subClassOf sch:SumberSampah ;
+                     rdfs:comment "Fasilitas lain seperti rumah sakit, puskesmas, kawasan pendidikan, dan kawasan pariwisata."@id ;
+                     rdfs:label "fasilitas lainnya"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#FasilitasPengelolaanSampah
+sch:FasilitasPengelolaanSampah rdf:type owl:Class ;
+                               rdfs:comment "Tempat yang disediakan untuk kegiatan penanganan sampah."@id ;
+                               rdfs:label "fasilitas pengelolaan sampah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#FasilitasSosial
+sch:FasilitasSosial rdf:type owl:Class ;
+                    rdfs:subClassOf sch:SumberSampah ;
+                    rdfs:comment "Fasilitas seperti rumah ibadah, panti asuhan, dan panti sosial."@id ;
+                    rdfs:label "fasilitas sosial"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#FasilitasUmum
+sch:FasilitasUmum rdf:type owl:Class ;
+                  rdfs:subClassOf sch:SumberSampah ;
+                  rdfs:comment "Fasilitas seperti terminal, stasiun, pelabuhan, bandar udara, taman, jalan, dan trotoar."@id ;
+                  rdfs:label "fasilitas umum"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#KawasanIndustri
+sch:KawasanIndustri rdf:type owl:Class ;
+                    rdfs:subClassOf sch:SumberSampah ;
+                    rdfs:comment "Kawasan pemusatan kegiatan industri yang dikelola perusahaan kawasan industri."@id ;
+                    rdfs:label "kawasan industri"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#KawasanKhusus
+sch:KawasanKhusus rdf:type owl:Class ;
+                  rdfs:subClassOf sch:SumberSampah ;
+                  rdfs:comment "Wilayah bersifat khusus untuk kepentingan nasional, misalnya kawasan cagar budaya dan taman nasional."@id ;
+                  rdfs:label "kawasan khusus"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#KawasanKomersial
+sch:KawasanKomersial rdf:type owl:Class ;
+                     rdfs:subClassOf sch:SumberSampah ;
+                     rdfs:comment "Kawasan seperti pusat perdagangan, pasar, pertokoan, hotel, perkantoran, restoran, dan tempat hiburan."@id ;
+                     rdfs:label "kawasan komersial"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#KawasanPermukiman
+sch:KawasanPermukiman rdf:type owl:Class ;
+                      rdfs:subClassOf sch:SumberSampah ;
+                      rdfs:comment "Kawasan perkotaan atau perdesaan yang berfungsi sebagai lingkungan tempat tinggal."@id ;
+                      rdfs:label "kawasan permukiman"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#MetodePemrosesanAkhir
+sch:MetodePemrosesanAkhir rdf:type owl:Class ;
+                          rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                            owl:onProperty sch:sesuaiKetentuan ;
+                                            owl:cardinality "1"^^xsd:nonNegativeInteger
+                                          ] ;
+                          rdfs:comment "Metode yang digunakan dalam pemrosesan akhir sampah di TPA."@id ;
+                          rdfs:label "metode pemrosesan akhir"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#Orang
+sch:Orang rdf:type owl:Class ;
+          rdfs:subClassOf [ rdf:type owl:Restriction ;
+                            owl:onProperty sch:melakukan ;
+                            owl:someValuesFrom sch:Pemilahan
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty sch:melakukan ;
+                            owl:someValuesFrom sch:PenangananSampah
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty sch:melakukan ;
+                            owl:someValuesFrom sch:Pengolahan
+                          ] ,
+                          [ rdf:type owl:Restriction ;
+                            owl:onProperty sch:melakukan ;
+                            owl:someValuesFrom sch:PenguranganSampah
+                          ] ;
+          rdfs:comment "Orang perseorangan, kelompok orang, dan/atau badan hukum."@id ;
+          rdfs:label "orang"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#Pemadatan
+sch:Pemadatan rdf:type owl:Class ;
+              rdfs:subClassOf sch:Pengolahan ;
+              rdfs:comment "Pengolahan dengan memadatkan sampah untuk mengurangi volume."@id ;
+              rdfs:label "pemadatan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#PemanfaatanKembaliSampah
+sch:PemanfaatanKembaliSampah rdf:type owl:Class ;
+                             rdfs:subClassOf sch:PenguranganSampah ;
+                             rdfs:comment "Upaya mengguna ulang sampah tanpa proses pengolahan."@id ;
+                             rdfs:label "pemanfaatan kembali sampah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#PembatasanTimbulanSampah
+sch:PembatasanTimbulanSampah rdf:type owl:Class ;
+                             rdfs:subClassOf sch:PenguranganSampah ;
+                             rdfs:comment "Upaya meminimalkan timbulan sampah sejak sebelum produk dihasilkan sampai akhir kegunaannya."@id ;
+                             rdfs:label "pembatasan timbulan sampah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#PemerintahKabupatenKota
+sch:PemerintahKabupatenKota rdf:type owl:Class ;
+                            rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                              owl:onProperty sch:melakukan ;
+                                              owl:someValuesFrom sch:Pemilahan
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty sch:melakukan ;
+                                              owl:someValuesFrom sch:PemrosesanAkhirSampah
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty sch:melakukan ;
+                                              owl:someValuesFrom sch:Pengangkutan
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty sch:melakukan ;
+                                              owl:someValuesFrom sch:Pengolahan
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty sch:melakukan ;
+                                              owl:someValuesFrom sch:Pengumpulan
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty sch:menyediakan ;
+                                              owl:someValuesFrom sch:TempatPemrosesanAkhir
+                                            ] ,
+                                            [ rdf:type owl:Restriction ;
+                                              owl:onProperty sch:menyediakan ;
+                                              owl:someValuesFrom [ rdf:type owl:Class ;
+                                                                   owl:unionOf ( sch:TempatPenampunganSementara
+                                                                                 sch:TempatPengolahanSampah3R
+                                                                               )
+                                                                 ]
+                                            ] ;
+                            rdfs:comment "Pemerintah daerah tingkat kabupaten/kota penyelenggara penanganan sampah."@id ;
+                            rdfs:label "pemerintah kabupaten/kota"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#Pemilahan
+sch:Pemilahan rdf:type owl:Class ;
+              rdfs:subClassOf sch:PenangananSampah ;
+              rdfs:comment "Kegiatan mengelompokkan dan memisahkan sampah sesuai jenisnya."@id ;
+              rdfs:label "pemilahan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#PemrosesanAkhirSampah
+sch:PemrosesanAkhirSampah rdf:type owl:Class ;
+                          rdfs:subClassOf sch:PenangananSampah ;
+                          rdfs:comment "Kegiatan mengembalikan sampah atau residu ke media lingkungan secara aman."@id ;
+                          rdfs:label "pemrosesan akhir sampah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#PenangananSampah
+sch:PenangananSampah rdf:type owl:Class ;
+                     rdfs:subClassOf sch:PengelolaanSampah ,
+                                     [ rdf:type owl:Class ;
+                                       owl:unionOf ( sch:Pemilahan
+                                                     sch:PemrosesanAkhirSampah
+                                                     sch:Pengangkutan
+                                                     sch:Pengolahan
+                                                     sch:Pengumpulan
+                                                   )
+                                     ] ;
+                     owl:disjointWith sch:PenguranganSampah ;
+                     rdfs:comment "Pemilahan, pengumpulan, pengangkutan, pengolahan, dan pemrosesan akhir sampah."@id ;
+                     rdfs:label "penanganan sampah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#PendauranUlangSampah
+sch:PendauranUlangSampah rdf:type owl:Class ;
+                         rdfs:subClassOf sch:PenguranganSampah ;
+                         rdfs:comment "Upaya memanfaatkan sampah menjadi barang berguna setelah melalui proses pengolahan."@id ;
+                         rdfs:label "pendauran ulang sampah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#Pengangkutan
+sch:Pengangkutan rdf:type owl:Class ;
+                 rdfs:subClassOf sch:PenangananSampah ;
+                 rdfs:comment "Kegiatan membawa sampah dari sumber atau TPS menuju TPST atau TPA."@id ;
+                 rdfs:label "pengangkutan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#PengelolaKawasan
+sch:PengelolaKawasan rdf:type owl:Class ;
+                     rdfs:subClassOf sch:Orang ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty sch:melakukan ;
+                                       owl:someValuesFrom sch:Pemilahan
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty sch:melakukan ;
+                                       owl:someValuesFrom sch:Pengolahan
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty sch:melakukan ;
+                                       owl:someValuesFrom sch:Pengumpulan
+                                     ] ,
+                                     [ rdf:type owl:Restriction ;
+                                       owl:onProperty sch:menyediakan ;
+                                       owl:someValuesFrom [ rdf:type owl:Class ;
+                                                            owl:unionOf ( sch:AlatPengumpul
+                                                                          sch:TempatPenampunganSementara
+                                                                          sch:TempatPengolahanSampah3R
+                                                                        )
+                                                          ]
+                                     ] ;
+                     rdfs:comment "Pengelola kawasan permukiman, komersial, industri, khusus, fasilitas umum, sosial, dan lainnya."@id ;
+                     rdfs:label "pengelola kawasan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#PengelolaanSampah
+sch:PengelolaanSampah rdf:type owl:Class ;
+                      rdfs:subClassOf [ rdf:type owl:Class ;
+                                        owl:unionOf ( sch:PenangananSampah
+                                                      sch:PenguranganSampah
+                                                    )
+                                      ] ;
+                      rdfs:comment "Kegiatan sistematis, menyeluruh, dan berkesinambungan yang meliputi pengurangan dan penanganan sampah."@id ;
+                      rdfs:label "pengelolaan sampah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#Pengolahan
+sch:Pengolahan rdf:type owl:Class ;
+               rdfs:subClassOf sch:PenangananSampah ,
+                               [ rdf:type owl:Class ;
+                                 owl:unionOf ( sch:DaurUlangEnergi
+                                               sch:DaurUlangMateri
+                                               sch:Pemadatan
+                                               sch:Pengomposan
+                                             )
+                               ] ;
+               rdfs:comment "Kegiatan mengubah karakteristik, komposisi, dan/atau jumlah sampah."@id ;
+               rdfs:label "pengolahan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#Pengomposan
+sch:Pengomposan rdf:type owl:Class ;
+                rdfs:subClassOf sch:Pengolahan ;
+                rdfs:comment "Pengolahan sampah organik secara biologi menjadi kompos."@id ;
+                rdfs:label "pengomposan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#Pengumpulan
+sch:Pengumpulan rdf:type owl:Class ;
+                rdfs:subClassOf sch:PenangananSampah ;
+                rdfs:comment "Kegiatan mengambil dan memindahkan sampah dari sumber ke TPS atau TPS 3R."@id ;
+                rdfs:label "pengumpulan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#PenguranganSampah
+sch:PenguranganSampah rdf:type owl:Class ;
+                      rdfs:subClassOf sch:PengelolaanSampah ,
+                                      [ rdf:type owl:Class ;
+                                        owl:unionOf ( sch:PemanfaatanKembaliSampah
+                                                      sch:PembatasanTimbulanSampah
+                                                      sch:PendauranUlangSampah
+                                                    )
+                                      ] ;
+                      rdfs:comment "Pembatasan timbulan, pendauran ulang, dan pemanfaatan kembali sampah."@id ;
+                      rdfs:label "pengurangan sampah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#Produsen
+sch:Produsen rdf:type owl:Class ;
+             rdfs:subClassOf sch:Orang ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty sch:melakukan ;
+                               owl:someValuesFrom sch:PemanfaatanKembaliSampah
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty sch:melakukan ;
+                               owl:someValuesFrom sch:PembatasanTimbulanSampah
+                             ] ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty sch:melakukan ;
+                               owl:someValuesFrom sch:PendauranUlangSampah
+                             ] ;
+             rdfs:comment "Pelaku usaha yang memproduksi, mengimpor, atau menjual barang berkemasan."@id ;
+             rdfs:label "produsen"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#RumahTangga
+sch:RumahTangga rdf:type owl:Class ;
+                rdfs:subClassOf sch:SumberSampah ;
+                rdfs:comment "Tempat berlangsungnya kegiatan sehari-hari dalam rumah tangga."@id ;
+                rdfs:label "rumah tangga"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#Sampah
+sch:Sampah rdf:type owl:Class ;
+           rdfs:subClassOf [ rdf:type owl:Class ;
+                             owl:unionOf ( sch:SampahB3
+                                           sch:SampahDapatDidaurUlang
+                                           sch:SampahDapatDigunakanKembali
+                                           sch:SampahLainnya
+                                           sch:SampahMudahTerurai
+                                         )
+                           ] ;
+           rdfs:comment "Sampah rumah tangga dan sampah sejenis sampah rumah tangga yang dikelola."@id ;
+           rdfs:label "sampah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#SampahB3
+sch:SampahB3 rdf:type owl:Class ;
+             rdfs:subClassOf sch:Sampah ,
+                             [ rdf:type owl:Restriction ;
+                               owl:onProperty sch:ditampungDalam ;
+                               owl:hasValue ind:WadahSampahB3
+                             ] ;
+             rdfs:comment "Jenis sampah yang mengandung bahan berbahaya dan beracun serta limbah bahan berbahaya dan beracun, misalnya kemasan oli dan obat kadaluarsa."@id ;
+             rdfs:label "sampah B3"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#SampahDapatDidaurUlang
+sch:SampahDapatDidaurUlang rdf:type owl:Class ;
+                           rdfs:subClassOf sch:Sampah ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty sch:diolahDengan ;
+                                             owl:someValuesFrom sch:DaurUlangMateri
+                                           ] ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty sch:ditampungDalam ;
+                                             owl:hasValue ind:WadahSampahDaurUlang
+                                           ] ;
+                           rdfs:comment "Jenis sampah yang dapat dimanfaatkan kembali setelah melalui proses pengolahan."@id ;
+                           rdfs:label "sampah yang dapat didaur ulang"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#SampahDapatDigunakanKembali
+sch:SampahDapatDigunakanKembali rdf:type owl:Class ;
+                                rdfs:subClassOf sch:Sampah ,
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty sch:ditampungDalam ;
+                                                  owl:hasValue ind:WadahSampahGunaUlang
+                                                ] ;
+                                rdfs:comment "Jenis sampah yang dapat dimanfaatkan kembali tanpa proses pengolahan."@id ;
+                                rdfs:label "sampah yang dapat digunakan kembali"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#SampahLainnya
+sch:SampahLainnya rdf:type owl:Class ;
+                  rdfs:subClassOf sch:Sampah ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty sch:ditimbunDi ;
+                                    owl:someValuesFrom sch:TempatPemrosesanAkhir
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty sch:ditampungDalam ;
+                                    owl:hasValue ind:WadahResidu
+                                  ] ,
+                                  [ rdf:type owl:Restriction ;
+                                    owl:onProperty sch:diolahDengan ;
+                                    owl:maxCardinality "0"^^xsd:nonNegativeInteger
+                                  ] ;
+                  rdfs:comment "Jenis sampah berupa residu yang tidak dapat diolah dan ditimbun di TPA."@id ;
+                  rdfs:label "sampah lainnya (residu)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#SampahMudahTerurai
+sch:SampahMudahTerurai rdf:type owl:Class ;
+                       rdfs:subClassOf sch:Sampah ,
+                                       [ rdf:type owl:Restriction ;
+                                         owl:onProperty sch:diolahDengan ;
+                                         owl:someValuesFrom sch:Pengomposan
+                                       ] ,
+                                       [ rdf:type owl:Restriction ;
+                                         owl:onProperty sch:ditampungDalam ;
+                                         owl:hasValue ind:WadahSampahOrganik
+                                       ] ;
+                       rdfs:comment "Jenis sampah dari tumbuhan atau hewan yang dapat terurai oleh makhluk hidup lain atau mikroorganisme."@id ;
+                       rdfs:label "sampah yang mudah terurai"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#SampahRumahTangga
+sch:SampahRumahTangga rdf:type owl:Class ;
+                      owl:equivalentClass [ owl:intersectionOf ( sch:Sampah
+                                                                 [ rdf:type owl:Restriction ;
+                                                                   owl:onProperty sch:berasalDari ;
+                                                                   owl:someValuesFrom sch:RumahTangga
+                                                                 ]
+                                                               ) ;
+                                            rdf:type owl:Class
+                                          ] ;
+                      rdfs:subClassOf sch:Sampah ;
+                      rdfs:comment "Sampah dari kegiatan sehari-hari dalam rumah tangga, tidak termasuk tinja dan sampah spesifik."@id ;
+                      rdfs:label "sampah rumah tangga"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#SampahSejenisSampahRumahTangga
+sch:SampahSejenisSampahRumahTangga rdf:type owl:Class ;
+                                   owl:equivalentClass [ owl:intersectionOf ( sch:Sampah
+                                                                              [ rdf:type owl:Restriction ;
+                                                                                owl:onProperty sch:berasalDari ;
+                                                                                owl:someValuesFrom [ rdf:type owl:Class ;
+                                                                                                     owl:unionOf ( sch:FasilitasLainnya
+                                                                                                                   sch:FasilitasSosial
+                                                                                                                   sch:FasilitasUmum
+                                                                                                                   sch:KawasanIndustri
+                                                                                                                   sch:KawasanKhusus
+                                                                                                                   sch:KawasanKomersial
+                                                                                                                 )
+                                                                                                   ]
+                                                                              ]
+                                                                            ) ;
+                                                         rdf:type owl:Class
+                                                       ] ;
+                                   rdfs:subClassOf sch:Sampah ;
+                                   rdfs:comment "Sampah rumah tangga yang berasal dari kawasan komersial, kawasan industri, kawasan khusus, fasilitas sosial, fasilitas umum, atau fasilitas lainnya."@id ;
+                                   rdfs:label "sampah sejenis sampah rumah tangga"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#StasiunPeralihanAntara
+sch:StasiunPeralihanAntara rdf:type owl:Class ;
+                           rdfs:subClassOf sch:FasilitasPengelolaanSampah ,
+                                           [ rdf:type owl:Restriction ;
+                                             owl:onProperty sch:diangkutKe ;
+                                             owl:someValuesFrom [ rdf:type owl:Class ;
+                                                                  owl:unionOf ( sch:TempatPemrosesanAkhir
+                                                                                sch:TempatPengolahanSampahTerpadu
+                                                                              )
+                                                                ]
+                                           ] ;
+                           rdfs:comment "Sarana pemindahan sampah dari alat angkut kecil ke alat angkut yang lebih besar."@id ;
+                           rdfs:label "stasiun peralihan antara (SPA)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#SumberSampah
+sch:SumberSampah rdf:type owl:Class ;
+                 rdfs:comment "Asal timbulan sampah."@id ;
+                 rdfs:label "sumber sampah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#TempatPemrosesanAkhir
+sch:TempatPemrosesanAkhir rdf:type owl:Class ;
+                          rdfs:subClassOf sch:FasilitasPengelolaanSampah ,
+                                          [ rdf:type owl:Restriction ;
+                                            owl:onProperty sch:menggunakanMetode ;
+                                            owl:someValuesFrom sch:MetodePemrosesanAkhir
+                                          ] ,
+                                          [ rdf:type owl:Restriction ;
+                                            owl:onProperty sch:tempatDilaksanakannya ;
+                                            owl:someValuesFrom sch:PemrosesanAkhirSampah
+                                          ] ;
+                          rdfs:comment "Tempat untuk memproses dan mengembalikan sampah ke media lingkungan."@id ;
+                          rdfs:label "tempat pemrosesan akhir (TPA)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#TempatPenampunganSementara
+sch:TempatPenampunganSementara rdf:type owl:Class ;
+                               rdfs:subClassOf sch:FasilitasPengelolaanSampah ,
+                                               [ rdf:type owl:Restriction ;
+                                                 owl:onProperty sch:diangkutKe ;
+                                                 owl:someValuesFrom [ rdf:type owl:Class ;
+                                                                      owl:unionOf ( sch:TempatPemrosesanAkhir
+                                                                                    sch:TempatPengolahanSampahTerpadu
+                                                                                  )
+                                                                    ]
+                                               ] ,
+                                               [ rdf:type owl:Restriction ;
+                                                 owl:onProperty sch:tempatDilaksanakannya ;
+                                                 owl:someValuesFrom sch:Pengumpulan
+                                               ] ,
+                                               [ rdf:type owl:Restriction ;
+                                                 owl:onProperty sch:luasMaksimum ;
+                                                 owl:hasValue 200
+                                               ] ;
+                               rdfs:comment "Tempat sebelum sampah diangkut ke tempat pendauran ulang, pengolahan, atau TPST."@id ;
+                               rdfs:label "tempat penampungan sementara (TPS)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#TempatPengolahanSampah3R
+sch:TempatPengolahanSampah3R rdf:type owl:Class ;
+                             rdfs:subClassOf sch:FasilitasPengelolaanSampah ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty sch:diangkutKe ;
+                                               owl:someValuesFrom [ rdf:type owl:Class ;
+                                                                    owl:unionOf ( sch:TempatPemrosesanAkhir
+                                                                                  sch:TempatPengolahanSampahTerpadu
+                                                                                )
+                                                                  ]
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty sch:tempatDilaksanakannya ;
+                                               owl:someValuesFrom sch:PemanfaatanKembaliSampah
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty sch:tempatDilaksanakannya ;
+                                               owl:someValuesFrom sch:Pemilahan
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty sch:tempatDilaksanakannya ;
+                                               owl:someValuesFrom sch:PendauranUlangSampah
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty sch:tempatDilaksanakannya ;
+                                               owl:someValuesFrom sch:Pengomposan
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty sch:tempatDilaksanakannya ;
+                                               owl:someValuesFrom sch:Pengumpulan
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty sch:luasMinimum ;
+                                               owl:hasValue 200
+                                             ] ,
+                                             [ rdf:type owl:Restriction ;
+                                               owl:onProperty sch:radiusPelayananMaksimum ;
+                                               owl:hasValue 1000
+                                             ] ;
+                             rdfs:comment "Tempat pengumpulan, pemilahan, penggunaan ulang, dan pendauran ulang skala kawasan."@id ;
+                             rdfs:label "tempat pengolahan sampah dengan prinsip 3R (TPS 3R)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#TempatPengolahanSampahTerpadu
+sch:TempatPengolahanSampahTerpadu rdf:type owl:Class ;
+                                  rdfs:subClassOf sch:FasilitasPengelolaanSampah ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty sch:tempatDilaksanakannya ;
+                                                    owl:someValuesFrom sch:PemanfaatanKembaliSampah
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty sch:tempatDilaksanakannya ;
+                                                    owl:someValuesFrom sch:Pemilahan
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty sch:tempatDilaksanakannya ;
+                                                    owl:someValuesFrom sch:PemrosesanAkhirSampah
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty sch:tempatDilaksanakannya ;
+                                                    owl:someValuesFrom sch:PendauranUlangSampah
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty sch:tempatDilaksanakannya ;
+                                                    owl:someValuesFrom sch:Pengolahan
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty sch:tempatDilaksanakannya ;
+                                                    owl:someValuesFrom sch:Pengomposan
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty sch:tempatDilaksanakannya ;
+                                                    owl:someValuesFrom sch:Pengumpulan
+                                                  ] ,
+                                                  [ rdf:type owl:Restriction ;
+                                                    owl:onProperty sch:luasMinimum ;
+                                                    owl:hasValue 20000
+                                                  ] ;
+                                  rdfs:comment "Tempat pengumpulan, pemilahan, penggunaan ulang, pendauran ulang, pengolahan, dan pemrosesan akhir sampah."@id ;
+                                  rdfs:label "tempat pengolahan sampah terpadu (TPST)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/scheme#WadahSampah
+sch:WadahSampah rdf:type owl:Class ;
+                rdfs:subClassOf [ rdf:type owl:Restriction ;
+                                  owl:onProperty sch:labelWadah ;
+                                  owl:cardinality "1"^^xsd:nonNegativeInteger
+                                ] ,
+                                [ rdf:type owl:Restriction ;
+                                  owl:onProperty sch:warnaWadah ;
+                                  owl:cardinality "1"^^xsd:nonNegativeInteger
+                                ] ;
+                rdfs:comment "Standar wadah untuk menyimpan sampah sementara di sumber sampah sesuai jenis sampah."@id ;
+                rdfs:label "wadah sampah"@id .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/BotolMinuman
+ind:BotolMinuman rdf:type owl:NamedIndividual ,
+                          sch:SampahDapatDigunakanKembali ;
+                 rdfs:label "botol minuman"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/Kaca
+ind:Kaca rdf:type owl:NamedIndividual ,
+                  sch:SampahDapatDidaurUlang ;
+         rdfs:label "kaca"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/Kaleng
+ind:Kaleng rdf:type owl:NamedIndividual ,
+                    sch:SampahDapatDigunakanKembali ;
+           rdfs:label "kaleng"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/KemasanObatObatan
+ind:KemasanObatObatan rdf:type owl:NamedIndividual ,
+                               sch:SampahB3 ;
+                      rdfs:label "kemasan obat-obatan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/KemasanObatSerangga
+ind:KemasanObatSerangga rdf:type owl:NamedIndividual ,
+                                 sch:SampahB3 ;
+                        rdfs:label "kemasan obat serangga"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/KemasanOli
+ind:KemasanOli rdf:type owl:NamedIndividual ,
+                        sch:SampahB3 ;
+               rdfs:label "kemasan oli"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/Kertas
+ind:Kertas rdf:type owl:NamedIndividual ,
+                    sch:SampahDapatDidaurUlang ;
+           rdfs:label "kertas"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/KertasKardus
+ind:KertasKardus rdf:type owl:NamedIndividual ,
+                          sch:SampahDapatDigunakanKembali ;
+                 rdfs:label "kertas kardus"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/MetodeLahanUrugSaniter
+ind:MetodeLahanUrugSaniter rdf:type owl:NamedIndividual ,
+                                    sch:MetodePemrosesanAkhir ;
+                           sch:frekuensiPenutupanTanah 1 ;
+                           sch:sesuaiKetentuan "true"^^xsd:boolean ;
+                           rdfs:label "metode lahan urug saniter (sanitary landfill)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/MetodeLahanUrugTerkendali
+ind:MetodeLahanUrugTerkendali rdf:type owl:NamedIndividual ,
+                                       sch:MetodePemrosesanAkhir ;
+                              sch:frekuensiPenutupanTanah 7 ;
+                              sch:sesuaiKetentuan "true"^^xsd:boolean ;
+                              rdfs:label "metode lahan urug terkendali (controlled landfill)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/MetodePenimbunanTerbuka
+ind:MetodePenimbunanTerbuka rdf:type owl:NamedIndividual ,
+                                     sch:MetodePemrosesanAkhir ;
+                            sch:sesuaiKetentuan "false"^^xsd:boolean ;
+                            rdfs:comment "Penimbunan sampah tanpa pemadatan dan penutupan berkala; tidak sesuai ketentuan."@id ;
+                            rdfs:label "penimbunan terbuka (open dumping)"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/ObatObatanKadaluarsa
+ind:ObatObatanKadaluarsa rdf:type owl:NamedIndividual ,
+                                  sch:SampahB3 ;
+                         rdfs:label "obat-obatan kadaluarsa"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/PeralatanElektronikRumahTangga
+ind:PeralatanElektronikRumahTangga rdf:type owl:NamedIndividual ,
+                                            sch:SampahB3 ;
+                                   rdfs:label "peralatan elektronik rumah tangga"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/PeralatanListrik
+ind:PeralatanListrik rdf:type owl:NamedIndividual ,
+                              sch:SampahB3 ;
+                     rdfs:label "peralatan listrik"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/Plastik
+ind:Plastik rdf:type owl:NamedIndividual ,
+                     sch:SampahDapatDidaurUlang ;
+            rdfs:label "plastik"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/SampahMakanan
+ind:SampahMakanan rdf:type owl:NamedIndividual ,
+                           sch:SampahMudahTerurai ;
+                  rdfs:label "sampah makanan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/Serasah
+ind:Serasah rdf:type owl:NamedIndividual ,
+                     sch:SampahMudahTerurai ;
+            rdfs:label "serasah"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/SisaKain
+ind:SisaKain rdf:type owl:NamedIndividual ,
+                      sch:SampahDapatDidaurUlang ;
+             rdfs:label "sisa kain"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/TeknologiRamahLingkungan
+ind:TeknologiRamahLingkungan rdf:type owl:NamedIndividual ,
+                                      sch:MetodePemrosesanAkhir ;
+                             sch:sesuaiKetentuan "true"^^xsd:boolean ;
+                             rdfs:label "teknologi ramah lingkungan"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/WadahResidu
+ind:WadahResidu rdf:type owl:NamedIndividual ,
+                         sch:WadahSampah ;
+                sch:labelWadah "RESIDU" ;
+                sch:warnaWadah "abu-abu" ;
+                rdfs:label "wadah residu"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/WadahSampahB3
+ind:WadahSampahB3 rdf:type owl:NamedIndividual ,
+                           sch:WadahSampah ;
+                  sch:labelWadah "SAMPAH B3" ;
+                  sch:warnaWadah "merah" ;
+                  rdfs:label "wadah sampah B3"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/WadahSampahDaurUlang
+ind:WadahSampahDaurUlang rdf:type owl:NamedIndividual ,
+                                  sch:WadahSampah ;
+                         sch:labelWadah "SAMPAH DAUR ULANG" ;
+                         sch:warnaWadah "biru" ;
+                         rdfs:label "wadah sampah daur ulang"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/WadahSampahGunaUlang
+ind:WadahSampahGunaUlang rdf:type owl:NamedIndividual ,
+                                  sch:WadahSampah ;
+                         sch:labelWadah "SAMPAH GUNA ULANG" ;
+                         sch:warnaWadah "kuning" ;
+                         rdfs:label "wadah sampah guna ulang"@id .
+
+
+###  http://itb.ac.id/ontology/kelompok7/sampah/individu/WadahSampahOrganik
+ind:WadahSampahOrganik rdf:type owl:NamedIndividual ,
+                                sch:WadahSampah ;
+                       sch:labelWadah "SAMPAH ORGANIK" ;
+                       sch:warnaWadah "hijau" ;
+                       rdfs:label "wadah sampah organik"@id .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( sch:AlatPengumpul
+                sch:FasilitasPengelolaanSampah
+                sch:MetodePemrosesanAkhir
+                sch:Orang
+                sch:PemerintahKabupatenKota
+                sch:PengelolaanSampah
+                sch:Sampah
+                sch:SumberSampah
+                sch:WadahSampah
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( sch:DaurUlangEnergi
+                sch:DaurUlangMateri
+                sch:Pemadatan
+                sch:Pengomposan
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( sch:FasilitasLainnya
+                sch:FasilitasSosial
+                sch:FasilitasUmum
+                sch:KawasanIndustri
+                sch:KawasanKhusus
+                sch:KawasanKomersial
+                sch:KawasanPermukiman
+                sch:RumahTangga
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( sch:PemanfaatanKembaliSampah
+                sch:PembatasanTimbulanSampah
+                sch:PendauranUlangSampah
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( sch:Pemilahan
+                sch:PemrosesanAkhirSampah
+                sch:Pengangkutan
+                sch:Pengolahan
+                sch:Pengumpulan
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( sch:SampahB3
+                sch:SampahDapatDidaurUlang
+                sch:SampahDapatDigunakanKembali
+                sch:SampahLainnya
+                sch:SampahMudahTerurai
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( sch:StasiunPeralihanAntara
+                sch:TempatPemrosesanAkhir
+                sch:TempatPenampunganSementara
+                sch:TempatPengolahanSampah3R
+                sch:TempatPengolahanSampahTerpadu
+              )
+] .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

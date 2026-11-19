@@ -1,0 +1,511 @@
+no,provinsi,kabupaten_kota,jenis_tpa,bsu_aktif,bsu_tidak_aktif,sampah_terkelola_bsu,bsi_aktif,bsi_tidak_aktif,sampah_terkelola_bsi,status_rips,verifikasi_lapangan,timbulan_tpd,persen_terkelola,persen_belum_terkelola
+1,Jawa Barat,Kabupaten Bogor,Open Dumping,380,0,190.00,6,0,30.00,Ada (Draft) tapi Belum Disahkan,Sudah,2784,22.10,77.90
+2,Banten,Kabupaten Tangerang,Open Dumping,123,29,1.70,1,0,108.00,Ada tapi Belum Disahkan,Sudah,2663,4.38,95.62
+3,DKI Jakarta,Kota Jakarta Timur,Open Dumping,333,0,5.55,1,0,0.08,Ada dan Sudah Disahkan,Sudah,2455,16.28,83.72
+4,Jawa Barat,Kabupaten Bekasi,Open Dumping,257,225,25.70,0,0,0.00,Ada dan Sudah Disahkan,Sudah,2404,2.58,97.42
+5,DKI Jakarta,Kota Jakarta Selatan,Open Dumping,495,0,10.57,1,0,0.62,Ada dan Sudah Disahkan,Sudah,2005,19.97,80.03
+6,DKI Jakarta,Kota Jakarta Barat,Open Dumping,415,177,9.00,1,0,0.46,Ada dan Sudah Disahkan,Sudah,1943,25.94,74.06
+7,Jawa Timur,Kota Surabaya,Sanitary Landfill,660,660,5.24,1,0,1.48,Ada (Draft) tapi Belum Disahkan,Sudah,1811,98.26,1.74
+8,Jawa Barat,Kota Bekasi,Open Dumping,260,153,2.14,1,0,1.74,Tidak Ada,Sudah,1801,5.52,94.48
+9,Jawa Barat,Kabupaten Bandung,Open Dumping,57,295,2.80,2,0,8.10,Ada tapi Belum Disahkan,Sudah,1762,7.77,92.23
+10,Sumatera Utara,Kota Medan,Sanitary Landfill,12,0,2.27,2,0,1.24,Ada tapi Belum Disahkan,Sudah,1740,71.37,28.63
+11,Jawa Barat,Kota Bandung,Open Dumping,390,108,5.76,1,0,2.91,Ada dan Sudah Disahkan,Sudah,1574,22.18,77.82
+12,DKI Jakarta,Kota Jakarta Utara,Open Dumping,517,272,12.41,1,0,0.24,Ada dan Sudah Disahkan,Sudah,1411,21.49,78.51
+13,Banten,Kota Tangerang,Open Dumping,160,0,16.00,1,0,6.00,Ada tapi Belum Disahkan,Sudah,1370,11.09,88.91
+14,Jawa Barat,Kabupaten Cianjur,Open Dumping,7,2,2.94,0,0,0.00,Ada dan Sudah Disahkan,Sudah,1305,2.67,97.33
+15,Jawa Barat,Kota Depok,Open Dumping,421,0,3.31,2,0,7.50,Ada dan Sudah Disahkan,Sudah,1277,17.36,82.64
+16,Sumatera Selatan,Kota Palembang,Open Dumping,85,1,7.81,1,0,0.49,Ada tapi Belum Disahkan,Sudah,1261,21.18,78.82
+17,Jawa Barat,Kabupaten Cirebon,Open Dumping,42,11,4.20,2,0,1.00,Ada (Draft) tapi Belum Disahkan,Sudah,1250,3.18,96.82
+18,Banten,Kabupaten Serang,Tidak memiliki TPA,33,15,0.49,1,0,0.01,Ada (Draft) tapi Belum Disahkan,Sudah,1191,0.99,99.01
+19,Jawa Tengah,Kota Semarang,Open Dumping,857,0,20.12,1,0,0.38,Ada dan Sudah Disahkan,Sudah,1190,8.27,91.73
+20,Kepulauan Riau,Kota Batam,Open Dumping,163,0,1.67,1,0,2.00,Tidak Ada,Sudah,1161,5.45,94.55
+21,Jawa Barat,Kabupaten Garut,Open Dumping,23,30,9.93,3,0,7.60,Ada tapi Belum Disahkan,Sudah,1141,13.98,86.02
+22,Jawa Barat,Kabupaten Sukabumi,Open Dumping,48,15,1.60,2,2,0.07,Tidak Ada,Sudah,1128,23.94,76.06
+23,Jawa Barat,Kabupaten Indramayu,Open Dumping,7,0,1.47,0,1,0.00,Ada dan Sudah Disahkan,Sudah,1122,8.59,91.41
+24,Jawa Timur,Kabupaten Malang,Controlled Landfill,195,15,4.87,1,0,0.00,Tidak Ada,Sudah,1094,48.88,51.12
+25,Jawa Barat,Kabupaten Karawang,Open Dumping,106,52,0.10,7,0,7.00,Ada dan Sudah Disahkan,Sudah,1067,3.69,96.31
+26,Riau,Kota Pekanbaru,Open Dumping,55,45,1.81,5,0,9.90,Ada tapi Belum Disahkan,Sudah,1051,22.05,77.95
+27,Jawa Timur,Kabupaten Jember,Open Dumping,120,4,0.79,1,0,0.96,Dalam Perencanaan,Sudah,1046,1.89,98.11
+28,Sulawesi Selatan,Kota Makassar,Open Dumping,348,302,2.04,1,0,1.16,Ada tapi Belum Disahkan,Sudah,1034,7.84,92.16
+29,Jawa Tengah,Kabupaten Brebes,Open Dumping,3,175,0.55,0,1,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,1033,2.32,97.68
+30,Bali,Kota Denpasar,Open Dumping,338,0,3.16,3,0,2.71,Ada dan Sudah Disahkan,Sudah,1033,10.73,89.27
+31,Banten,Kota Tangerang Selatan,Open Dumping,316,172,3.08,0,0,0.00,Tidak Ada,Sudah,1029,58.46,41.54
+32,Sumatera Utara,Kabupaten Deli Serdang,,,,0.00,,,0.00,,Sudah,1024,22.90,77.10
+33,Jawa Tengah,Kabupaten Cilacap,Controlled Landfill,269,6,2.02,1,0,0.01,Tidak Ada,Sudah,964,18.39,81.61
+34,Jawa Barat,Kabupaten Majalengka,,,,0.00,,,0.00,,Sudah,938,1.53,98.47
+35,Jawa Timur,Kabupaten Sidoarjo,Controlled Landfill,221,16,5.54,1,0,2.18,Ada tapi Belum Disahkan,Sudah,892,90.30,9.70
+36,Bali,Kabupaten Badung,Open Dumping,98,41,0.98,1,0,7.00,Ada tapi Belum Disahkan,Sudah,876,17.03,82.97
+37,Jawa Tengah,Kabupaten Grobogan,Controlled Landfill,278,127,183.81,1,0,0.00,Tidak Ada,Sudah,859,52.50,47.50
+38,DKI Jakarta,Kota Jakarta Pusat,Open Dumping,619,214,6.10,1,0,0.36,Ada dan Sudah Disahkan,Sudah,858,17.68,82.32
+39,Jawa Timur,Kabupaten Banyuwangi,Open Dumping,170,0,10.35,1,0,0.76,Ada (Draft) tapi Belum Disahkan,Sudah,839,47.88,52.12
+40,Jawa Timur,Kabupaten Pasuruan,Controlled Landfill,177,52,1.21,,,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,834,30.61,69.39
+41,Jawa Barat,Kabupaten Tasikmalaya,Open Dumping,14,37,5.43,1,0,0.41,Tidak Ada,Sudah,798,0.96,99.04
+42,Lampung,Kabupaten Lampung Selatan,Controlled Landfill,8,1,1.08,3,0,0.50,Tidak Ada,Sudah,787,90.77,9.23
+43,Jawa Barat,Kabupaten Bandung Barat,Open Dumping,69,0,7.54,1,0,4.50,Ada dan Sudah Disahkan,Sudah,763,6.88,93.12
+44,Sumatera Utara,Kabupaten Langkat,Controlled Landfill,1,0,0.10,1,0,0.30,Tidak Ada,Sudah,763,0.07,99.93
+45,Jawa Barat,Kota Bogor,Controlled Landfill,122,0,1.44,1,0,0.90,Ada (Draft) tapi Belum Disahkan,Sudah,755,25.32,74.68
+46,Jawa Timur,Kabupaten Nganjuk,Open Dumping,281,0,9.35,1,0,1.03,Ada tapi Belum Disahkan,Sudah,744,49.42,50.58
+47,Jawa Tengah,Kabupaten Banyumas,Controlled Landfill,46,0,0.30,0,1,0.00,Ada tapi Belum Disahkan,Sudah,731,70.60,29.40
+48,Jawa Timur,Kota Malang,Controlled Landfill,239,282,0.31,1,0,0.50,Ada (Draft) tapi Belum Disahkan,Sudah,731,99.11,0.89
+49,Lampung,Kota Bandar Lampung,Open Dumping,12,5,0.38,2,0,0.77,Tidak Ada,Sudah,700,7.30,92.70
+50,Jawa Tengah,Kabupaten Kebumen,Open Dumping,204,7,4.65,1,,0.25,Ada tapi Belum Disahkan,Sudah,699,36.50,63.50
+51,Lampung,Kabupaten Lampung Tengah,Open Dumping,6,3,0.78,0,0,0.00,Tidak Ada,Sudah,694,9.79,90.21
+52,Jawa Tengah,Kabupaten Pati,Open Dumping,21,46,0.01,1,0,0.40,Ada (Draft) tapi Belum Disahkan,Sudah,691,16.90,83.10
+53,Jawa Timur,Kabupaten Kediri,Controlled Landfill,43,0,1.00,1,0,2.17,Ada tapi Belum Disahkan,Sudah,677,59.80,40.20
+54,Jawa Tengah,Kabupaten Magelang,Open Dumping,557,22,2.76,2,0,1.38,Ada dan Sudah Disahkan,Sudah,671,54.21,45.79
+55,Sumatera Barat,Kota Padang,Controlled Landfill,134,4,1.80,2,0,0.60,Ada dan Sudah Disahkan,Sudah,669,98.94,1.06
+56,Jawa Tengah,Kabupaten Tegal,Open Dumping,39,0,0.53,1,0,2.00,Ada dan Sudah Disahkan,Sudah,662,11.22,88.78
+57,Jawa Barat,Kabupaten Subang,Open Dumping,19,16,1.90,1,0,0.10,Tidak Ada,Sudah,660,3.63,96.37
+58,Jawa Tengah,Kabupaten Klaten,Open Dumping,20,42,2.50,1,0,2.50,Ada tapi Belum Disahkan,Sudah,650,25.61,74.39
+59,Jawa Tengah,Kabupaten Demak,Open Dumping,175,61,175.00,1,0,1.00,Ada dan Sudah Disahkan,Sudah,626,29.82,70.18
+60,Banten,Kabupaten Lebak,Open Dumping,2,7,0.42,1,0,1.50,Tidak Ada,Sudah,613,22.93,77.07
+61,Kalimantan Timur,Kota Samarinda,Open Dumping,74,0,0.55,1,0,0.06,Tidak Ada,Sudah,608,0.36,99.64
+62,DI Yogyakarta,Kabupaten Sleman,Controlled Landfill,494,22,2.78,1,0,0.01,Dalam Perencanaan,Sudah,585,22.24,77.76
+63,Nusa Tenggara Barat,Kabupaten Lombok Timur,Controlled Landfill,25,10,2.80,0,0,0.00,Dalam Perencanaan,Sudah,583,25.31,74.69
+64,Lampung,Kabupaten Lampung Timur,Controlled Landfill,3,50,1.71,0,1,0.00,Tidak Ada,Sudah,571,4.66,95.34
+65,Banten,Kabupaten Pandeglang,Open Dumping,7,13,7.00,1,0,5.30,Ada (Draft) tapi Belum Disahkan,Sudah,566,2.88,97.12
+66,Bali,Kabupaten Gianyar,Open Dumping,161,2,1.60,3,0,0.95,Ada dan Sudah Disahkan,Sudah,562,30.67,69.33
+67,Jawa Timur,Kabupaten Lamongan,Open Dumping,230,0,29.90,1,0,0.33,Belum ada informasi,Sudah,555,35.31,64.69
+68,Jawa Timur,Kabupaten Lumajang,Controlled Landfill,28,0,27.32,2,0,0.12,Ada tapi Belum Disahkan,Sudah,553,58.36,41.64
+69,Jawa Tengah,Kabupaten Semarang,Open Dumping,170,30,0.83,1,0,0.05,Ada tapi Belum Disahkan,Sudah,544,13.07,86.93
+70,Kalimantan Timur,Kota Balikpapan,Sanitary Landfill,169,22,2.03,2,0,0.05,Ada dan Sudah Disahkan,Sudah,541,99.46,0.54
+71,Riau,Kabupaten Kampar,,,,0.00,,,0.00,,Sudah,539,8.84,91.16
+72,Sumatera Selatan,Kabupaten Banyuasin,Open Dumping,11,0,0.33,1,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,533,0.06,99.94
+73,Jawa Timur,Kabupaten Jombang,Controlled Landfill,139,38,1.18,1,0,1.18,Ada dan Sudah Disahkan,Sudah,531,69.36,30.64
+74,Jawa Timur,Kabupaten Tuban,Controlled Landfill,57,35,0.71,1,0,0.98,Ada dan Sudah Disahkan,Sudah,529,66.37,33.63
+75,Jawa Tengah,Kabupaten Purbalingga,Open Dumping,52,23,2.97,0,0,0.00,Ada dan Sudah Disahkan,Sudah,524,30.66,69.34
+76,Banten,Kota Serang,Controlled Landfill,82,23,32.80,4,0,5.15,Ada tapi Belum Disahkan,Sudah,521,79.90,20.10
+77,Sumatera Utara,Kabupaten Simalungun,Open Dumping,5,1,1.23,0,0,0.00,Ada dan Sudah Disahkan,Sudah,518,0.31,99.69
+78,Jawa Barat,Kabupaten Ciamis,Controlled Landfill,254,36,12.60,2,0,3.31,Tidak Ada,Sudah,501,80.17,19.83
+79,Jawa Barat,Kabupaten Sumedang,Open Dumping,21,7,0.01,1,0,0.00,Ada tapi Belum Disahkan,Sudah,491,14.32,85.68
+80,Jawa Barat,Kabupaten Kuningan,Open Dumping,15,2,0.92,2,1,0.10,Tidak Ada,Sudah,486,12.11,87.89
+81,Kalimantan Selatan,Kota Banjarmasin,Open Dumping,8,26,0.04,1,0,0.37,Tidak Sesuai,Sudah,477,2.20,97.80
+82,Jawa Timur,Kabupaten Probolinggo,Open Dumping,24,13,2.96,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,477,4.32,95.68
+83,Jawa Tengah,Kabupaten Batang,Open Dumping,14,26,0.01,0,0,0.00,Ada tapi Belum Disahkan,Sudah,472,5.02,94.98
+84,Jawa Tengah,Kabupaten Pemalang,Open Dumping,39,21,0.04,0,1,0.00,Tidak Sesuai,Sudah,468,33.92,66.08
+85,Jawa Timur,Kabupaten Tulungagung,Open Dumping,95,10,0.60,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,455,7.97,92.03
+86,Nusa Tenggara Barat,Kabupaten Lombok Tengah,Controlled Landfill,5,13,0.50,1,0,5.00,Tidak Ada,Sudah,451,38.75,61.25
+87,Jawa Timur,Kabupaten Mojokerto,Controlled Landfill,171,145,1.63,1,0,1.76,Belum ada informasi,Sudah,450,53.10,46.90
+88,Jambi,Kota Jambi,Controlled Landfill,44,0,2.45,1,0,1.12,Ada tapi Belum Disahkan,Sudah,447,94.26,5.74
+89,Kalimantan Barat,Kabupaten Kubu Raya,Open Dumping,10,2,0.02,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,443,0.00,100.00
+90,Jawa Tengah,Kabupaten Kudus,Open Dumping,57,2,1.89,1,0,0.01,Tidak Ada,Sudah,440,29.59,70.41
+91,Jawa Tengah,Kabupaten Kendal,Open Dumping,11,58,0.15,1,0,0.00,Ada tapi Belum Disahkan,Sudah,437,2.81,97.19
+92,Jawa Tengah,Kabupaten Jepara,Controlled Landfill,46,78,2.25,1,0,1.38,Ada tapi Belum Disahkan,Sudah,433,55.41,44.59
+93,Jawa Tengah,Kabupaten Banjarnegara,Open Dumping,34,56,47.78,1,0,4.00,Tidak Ada,Sudah,429,24.29,75.71
+94,Jawa Tengah,Kabupaten Wonogiri,Open Dumping,84,0,22.32,1,0,2.00,Ada tapi Belum Disahkan,Sudah,422,6.20,93.80
+95,DI Yogyakarta,Kabupaten Bantul,Controlled Landfill,564,256,5.27,1,0,0.03,Ada dan Sudah Disahkan,Sudah,422,44.29,55.71
+96,Jawa Barat,Kabupaten Purwakarta,,20,,0.50,1,,1.00,,Sudah,420,7.46,92.54
+97,Jawa Timur,Kabupaten Bangkalan,Tidak memiliki TPA,17,6,1.00,1,0,0.10,Tidak Ada,Sudah,418,22.74,77.26
+98,Jawa Timur,Kabupaten Blitar,Open Dumping,164,0,1.06,1,0,0.02,Ada tapi Belum Disahkan,Sudah,417,2.65,97.35
+99,Bali,Kabupaten Buleleng,Open Dumping,107,0,0.00,1,0,0.23,Tidak Ada,Sudah,414,12.68,87.32
+100,Sulawesi Selatan,Kabupaten Bone,Controlled Landfill,78,1,0.85,1,0,0.23,Ada tapi Belum Disahkan,Sudah,414,73.10,26.90
+101,Kalimantan Barat,Kota Pontianak,Open Dumping,18,4,0.34,1,0,0.26,Tidak Ada,Sudah,412,25.19,74.81
+102,Jawa Tengah,Kabupaten Temanggung,Open Dumping,118,0,0.07,0,0,0.00,Ada dan Sudah Disahkan,Sudah,411,32.28,67.72
+103,Sumatera Utara,Kabupaten Asahan,Open Dumping,21,0,0.21,1,0,0.32,Tidak Ada,Sudah,407,5.63,94.37
+104,Sulawesi Selatan,Kabupaten Gowa,Open Dumping,79,3,0.35,1,0,0.00,Tidak Ada,Sudah,403,0.25,99.75
+105,Jawa Tengah,Kabupaten Pekalongan,Open Dumping,17,18,0.68,1,0,0.05,Ada (Draft) tapi Belum Disahkan,Sudah,403,26.33,73.67
+106,Jawa Tengah,Kabupaten Sragen,Open Dumping,236,39,4.55,3,0,5.43,Ada tapi Belum Disahkan,Sudah,402,17.64,82.36
+107,Jawa Tengah,Kabupaten Blora,Open Dumping,127,38,1.99,1,0,3.94,Ada tapi Belum Disahkan,Sudah,402,23.79,76.21
+108,Jawa Timur,Kabupaten Gresik,Controlled Landfill,320,388,6.16,14,4,5.00,Ada dan Sudah Disahkan,Sudah,401,75.42,24.58
+109,Jawa Timur,Kabupaten Ponorogo,Open Dumping,29,27,0.50,1,0,0.26,Tidak Ada,Sudah,391,28.70,71.30
+110,Jawa Tengah,Kabupaten Karanganyar,Open Dumping,37,23,0.47,0,0,0.00,Tidak Ada,Sudah,382,2.65,97.35
+111,Lampung,Kabupaten Tanggamus,Controlled Landfill,38,0,0.11,1,0,0.11,Ada tapi Belum Disahkan,Sudah,374,12.00,88.00
+112,Kalimantan Timur,Kabupaten Kutai Kartanegara,Open Dumping,54,7,9.76,1,0,0.50,Ada dan Sudah Disahkan,Sudah,373,7.31,92.69
+113,Jawa Timur,Kabupaten Ngawi,Open Dumping,47,37,0.29,1,0,0.80,Ada tapi Belum Disahkan,Sudah,372,27.46,72.54
+114,DI Yogyakarta,Kabupaten Gunung Kidul,Controlled Landfill,287,80,3.62,2,1,1.48,Ada dan Sudah Disahkan,Sudah,369,38.16,61.84
+115,Jawa Tengah,Kabupaten Wonosobo,Controlled Landfill,534,0,33.97,1,0,2.00,Ada tapi Belum Disahkan,Sudah,368,69.70,30.30
+116,Jawa Timur,Kabupaten Bojonegoro,Open Dumping,88,88,0.60,0,1,0.00,Ada tapi Belum Disahkan,Sudah,368,31.60,68.40
+117,Jawa Tengah,Kabupaten Sukoharjo,Open Dumping,268,6,1.69,1,0,0.07,Ada dan Sudah Disahkan,Sudah,367,16.30,83.70
+118,Kalimantan Selatan,Kabupaten Banjar,Open Dumping,88,256,2.40,1,0,0.38,Ada tapi Belum Disahkan,Sudah,365,51.30,48.70
+119,Jawa Timur,Kabupaten Sumenep,,,,0.00,,,0.00,,Sudah,361,17.30,82.70
+120,Riau,Kabupaten Indragiri Hilir,Open Dumping,1,2,0.00,1,0,0.25,Tidak Ada,Sudah,348,18.71,81.29
+121,Riau,Kabupaten Rokan Hilir,Controlled Landfill,10,0,6.00,1,0,8.00,Ada dan Sudah Disahkan,Sudah,347,16.06,83.94
+122,Banten,Kota Cilegon,Open Dumping,37,11,1.42,0,0,0.00,Ada tapi Belum Disahkan,Sudah,336,9.40,90.60
+123,Jawa Barat,Kota Tasikmalaya,Open Dumping,64,0,0.70,1,0,0.03,Tidak Ada,Sudah,333,17.71,82.29
+124,DI Yogyakarta,Kota Yogyakarta,Open Dumping,660,35,3.84,1,0,0.51,Ada dan Sudah Disahkan,Sudah,332,56.60,43.40
+125,Kalimantan Barat,Kabupaten Sambas,Open Dumping,4,13,0.18,0,0,0.00,Tidak Ada,Sudah,329,2.07,97.93
+126,Jawa Tengah,Kabupaten Purworejo,Controlled Landfill,118,48,1.41,1,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,324,73.21,26.79
+127,Sumatera Selatan,Kabupaten Ogan Komering Ilir,,,,0.00,,,0.00,,Sudah,324,5.40,94.60
+128,Jawa Timur,Kabupaten Bondowoso,Open Dumping,4,55,0.01,1,0,0.01,Tidak Ada,Sudah,315,0.13,99.87
+129,Nusa Tenggara Barat,Kabupaten Lombok Barat,Controlled Landfill,3,36,0.67,3,3,0.36,Dalam Perencanaan,Sudah,305,28.88,71.12
+130,Nusa Tenggara Barat,Kota Mataram,Controlled Landfill,27,0,3.14,1,0,1.42,Dalam Perencanaan,Sudah,305,93.35,6.65
+131,Jawa Timur,Kabupaten Trenggalek,Controlled Landfill,95,10,0.71,1,0,1.10,Tidak Sesuai,Sudah,302,52.83,47.17
+132,Jawa Tengah,Kabupaten Boyolali,Open Dumping,172,34,1.04,1,0,0.02,Dalam Perencanaan,Sudah,301,13.26,86.74
+133,Jawa Timur,Kabupaten Pacitan,Controlled Landfill,4,29,0.77,1,0,0.05,Tidak Ada,Sudah,300,31.44,68.56
+134,Kalimantan Barat,Kabupaten Ketapang,Open Dumping,4,2,1.32,0,0,0.00,Tidak Ada,Sudah,296,0.64,99.36
+135,Sulawesi Utara,Kota Manado,Open Dumping,58,0,4.92,2,0,0.38,Ada dan Sudah Disahkan,Sudah,296,4.57,95.43
+136,Jawa Timur,Kabupaten Madiun,Controlled Landfill,194,54,3.27,1,0,1.20,Ada (Draft) tapi Belum Disahkan,Sudah,295,61.23,38.77
+137,Nusa Tenggara Barat,Kabupaten Sumbawa,Open Dumping,1,10,0.05,2,10,0.60,Tidak Ada,Sudah,290,3.09,96.91
+138,Riau,Kabupaten Rokan Hulu,Open Dumping,1,1,0.20,1,0,1.00,Tidak Ada,Sudah,283,7.11,92.89
+139,Bali,Kabupaten Karangasem,Open Dumping,19,0,0.43,2,0,0.64,Tidak Ada,Sudah,281,23.48,76.52
+140,Jawa Timur,Kabupaten Pamekasan,Controlled Landfill,11,0,0.23,2,0,0.84,Ada tapi Belum Disahkan,Sudah,281,61.23,38.77
+141,Sumatera Utara,Kabupaten Serdang Bedagai,Open Dumping,0,2,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,279,0.01,99.99
+142,Sumatera Selatan,Kabupaten Ogan Komering Ulu Timur,Controlled Landfill,7,28,0.03,1,0,0.09,Ada (Draft) tapi Belum Disahkan,Sudah,278,48.51,51.49
+143,Sumatera Utara,Kabupaten Karo,Open Dumping,0,0,0.00,16,8,0.68,Tidak Ada,Sudah,277,0.25,99.75
+144,Jawa Timur,Kabupaten Magetan,Controlled Landfill,111,0,0.31,1,0,0.92,Tidak Ada,Sudah,277,70.62,29.38
+145,Jawa Tengah,Kabupaten Rembang,Open Dumping,35,31,0.07,0,1,0.00,Ada dan Sudah Disahkan,Sudah,273,14.28,85.72
+146,Riau,Kabupaten Bengkalis,Controlled Landfill,8,0,3.35,1,1,0.26,Tidak Ada,Sudah,273,17.88,82.12
+147,Sumatera Selatan,Kabupaten Musi Banyuasin,Controlled Landfill,17,52,1.04,1,0,0.07,Belum ada informasi,Sudah,270,38.75,61.25
+148,Lampung,Kabupaten Lampung Utara,Open Dumping,4,0,0.03,0,0,0.00,Tidak Ada,Sudah,267,8.11,91.89
+149,Sumatera Utara,Kabupaten Labuhan Batu,Open Dumping,5,1,0.25,0,0,0.00,Tidak Ada,Sudah,260,3.98,96.02
+150,Aceh,Kota Banda Aceh,Open Dumping,24,0,0.11,1,0,5.03,Ada tapi Belum Disahkan,Sudah,259,2.63,97.37
+151,Jawa Timur,Kabupaten Situbondo,Controlled Landfill,65,21,1.40,1,0,0.34,Dalam Perencanaan,Sudah,257,72.69,27.31
+152,Kepulauan Riau,Kabupaten Karimun,Open Dumping,4,5,0.05,1,0,0.00,Tidak Ada,Sudah,254,10.01,89.99
+153,Kalimantan Barat,Kabupaten Sanggau,Open Dumping,1,0,0.01,0,0,0.00,Tidak Ada,Sudah,254,0.00,100.00
+154,Aceh,Kabupaten Aceh Utara,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,253,4.73,95.27
+155,Sumatera Barat,Kabupaten Padang Pariaman,Open Dumping,3,7,0.08,1,0,0.11,Ada tapi Belum Disahkan,Sudah,248,9.81,90.19
+156,Maluku,Kota Ambon,Open Dumping,19,7,0.10,1,1,0.20,Ada tapi Belum Disahkan,Sudah,248,4.41,95.59
+157,Sulawesi Barat,Kabupaten Polewali Mandar,Tidak memiliki TPA,37,36,0.02,1,1,1.76,Ada (Draft) tapi Belum Disahkan,Sudah,246,5.41,94.59
+158,Kalimantan Tengah,Kabupaten Kotawaringin Timur,Open Dumping,0,0,0.00,1,0,0.75,Tidak Ada,Sudah,245,2.67,97.33
+159,Nusa Tenggara Barat,Kabupaten Bima,Open Dumping,3,32,1.09,1,2,2.50,Tidak Ada,Sudah,245,1.47,98.53
+160,Jawa Timur,Kabupaten Sampang,Controlled Landfill,10,4,0.40,1,0,1.00,Ada (Draft) tapi Belum Disahkan,Sudah,241,10.58,89.42
+161,Sulawesi Selatan,Kabupaten Pinrang,Controlled Landfill,19,11,0.03,1,0,0.50,Ada dan Sudah Disahkan,Sudah,239,66.80,33.20
+162,Bali,Kabupaten Tabanan,Open Dumping,48,0,0.17,2,0,0.99,Ada tapi Belum Disahkan,Sudah,239,9.39,90.61
+163,Sumatera Selatan,Kabupaten Muara Enim,Controlled Landfill,2,7,0.04,1,0,0.15,Belum ada informasi,Sudah,238,51.62,48.38
+164,Nusa Tenggara Timur,Kota Kupang,Open Dumping,17,0,3.74,1,0,1.00,Tidak Ada,Sudah,237,13.32,86.68
+165,Jawa Barat,Kota Cimahi,Open Dumping,235,0,38.30,1,0,1.27,Ada dan Sudah Disahkan,Sudah,234,49.60,50.40
+166,Sumatera Barat,Kabupaten Agam,Controlled Landfill,1,23,0.02,1,0,1.00,Ada tapi Belum Disahkan,Sudah,232,33.79,66.21
+167,Sulawesi Tengah,Kabupaten Parigi Moutong,Controlled Landfill,5,0,0.48,1,,0.08,Belum ada informasi,Sudah,232,12.93,87.07
+168,Kalimantan Timur,Kabupaten Kutai Timur,Open Dumping,48,23,1.20,1,0,0.70,Belum ada informasi,Sudah,224,1.52,98.48
+169,Sulawesi Tengah,Kota Palu,Controlled Landfill,12,0,2.53,1,0,0.60,Ada tapi Belum Disahkan,Sudah,218,96.61,3.39
+170,DI Yogyakarta,Kabupaten Kulon Progo,Controlled Landfill,96,38,0.92,3,0,0.10,Ada (Draft) tapi Belum Disahkan,Sudah,217,49.30,50.70
+171,Kalimantan Barat,Kabupaten Sintang,Open Dumping,1,2,0.92,0,0,0.00,Tidak Ada,Sudah,217,3.40,96.60
+172,Jawa Barat,Kota Cirebon,Open Dumping,26,42,0.16,2,0,0.04,Ada (Draft) tapi Belum Disahkan,Sudah,216,6.03,93.97
+173,Maluku,Kabupaten Maluku Tengah,Open Dumping,0,1,0.00,0,1,0.00,Tidak Ada,Sudah,216,0.00,100.00
+174,Kalimantan Tengah,Kabupaten Kapuas,Controlled Landfill,2,0,0.41,1,0,1.98,Tidak Ada,Sudah,215,11.54,88.46
+175,Jambi,Kabupaten Muaro Jambi,Open Dumping,10,0,10.20,0,0,0.00,Ada tapi Belum Disahkan,Sudah,214,11.89,88.11
+176,Sulawesi Selatan,Kabupaten Jeneponto,Open Dumping,4,0,0.16,0,0,0.00,Ada tapi Tidak Lengkap,Sudah,212,0.08,99.92
+177,Sulawesi Selatan,Kabupaten Maros,Controlled Landfill,10,14,0.15,1,0,1.20,Ada tapi Belum Disahkan,Sudah,207,52.54,47.46
+178,Sulawesi Selatan,Kabupaten Wajo,Controlled Landfill,9,23,0.05,1,0,0.10,Tidak Ada,Sudah,205,58.75,41.25
+179,Papua,Kota Jayapura,,,,0.00,,,0.00,Tidak Ada,Belum,202,0.00,100.00
+180,Kalimantan Selatan,Kota Banjarbaru,Open Dumping,24,0,0.21,4,0,0.22,Ada tapi Belum Disahkan,Sudah,200,10.97,89.03
+181,Sumatera Utara,Kabupaten Mandailing Natal,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,199,0.00,100.00
+182,Riau,Kabupaten Siak,Open Dumping,2,0,0.33,1,0,1.00,Ada tapi Tidak Lengkap,Sudah,198,0.67,99.33
+183,Lampung,Kabupaten Way Kanan,Controlled Landfill,18,10,0.01,2,0,0.20,Ada tapi Belum Disahkan,Sudah,198,12.32,87.68
+184,Lampung,Kabupaten Pesawaran,Open Dumping,22,0,0.48,1,0,0.34,Dalam Perencanaan,Sudah,198,7.11,92.89
+185,Sumatera Utara,Kabupaten Tapanuli Tengah,Open Dumping,1,0,0.20,0,0,0.00,Tidak Ada,Sudah,197,0.10,99.90
+186,Papua Tengah,Kabupaten Mimika,Open Dumping,0,0,0.00,1,0,2.36,Tidak Ada,Sudah,197,43.75,56.25
+187,Nusa Tenggara Timur,Kabupaten Timor Tengah Selatan,Open Dumping,2,0,0.24,0,0,0.00,Tidak Ada,Sudah,196,53.06,46.94
+188,Sumatera Utara,Kabupaten Nias Selatan,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,195,0.81,99.19
+189,Riau,Kabupaten Indragiri Hulu,Open Dumping,3,0,0.14,1,0,0.08,Tidak Ada,Sudah,195,25.01,74.99
+190,Sumatera Utara,Kabupaten Padang Lawas,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,193,0.00,100.00
+191,Sulawesi Selatan,Kabupaten Bulukumba,,,,0.00,,,0.00,,Sudah,192,22.10,77.90
+192,Sulawesi Selatan,Kabupaten Luwu,Open Dumping,4,1,0.01,0,0,0.00,Tidak Ada,Sudah,192,0.10,99.90
+193,Jambi,Kabupaten Bungo,Controlled Landfill,11,4,0.17,2,0,0.83,Ada tapi Tidak Lengkap,Sudah,190,26.33,73.67
+194,Sulawesi Tengah,Kabupaten Banggai,Open Dumping,1,38,0.01,1,0,0.04,Ada tapi Belum Disahkan,Sudah,189,0.70,99.30
+195,Sulawesi Tenggara,Kota Kendari,Open Dumping,41,2,1.40,1,0,0.21,Ada tapi Belum Disahkan,Sudah,189,53.10,46.90
+196,Jambi,Kabupaten Merangin,Open Dumping,3,3,0.25,0,1,0.00,Tidak Ada,Sudah,187,0.20,99.80
+197,Jawa Barat,Kota Sukabumi,Open Dumping,3,0,0.04,1,0,4.98,Dalam Perencanaan,Sudah,186,14.23,85.77
+198,Bengkulu,Kabupaten Bengkulu Utara,Controlled Landfill,17,0,0.62,1,0,0.60,Ada (Draft) tapi Belum Disahkan,Sudah,186,80.34,19.66
+199,Sumatera Barat,Kabupaten Pasaman Barat,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,185,5.14,94.86
+200,Aceh,Kabupaten Aceh Timur,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,185,0.00,100.00
+201,Sumatera Utara,Kabupaten Batu Bara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,184,0.00,100.00
+202,Jawa Timur,Kota Kediri,Open Dumping,65,74,0.84,1,0,0.00,Ada tapi Belum Disahkan,Sudah,182,8.43,91.57
+203,Aceh,Kabupaten Bireuen,Open Dumping,15,1,0.15,0,1,0.00,Tidak Ada,Sudah,181,33.45,66.55
+204,Aceh,Kabupaten Pidie,Open Dumping,2,0,0.02,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,181,12.34,87.66
+205,Lampung,Kabupaten Tulang Bawang,Controlled Landfill,3,3,0.11,0,0,0.00,Tidak Ada,Sudah,180,10.13,89.87
+206,Sumatera Selatan,Kabupaten Lahat,Controlled Landfill,3,0,4.00,1,0,3.35,Ada dan Sudah Disahkan,Sudah,180,58.37,41.63
+207,Kalimantan Utara,Kota Tarakan,Open Dumping,3,0,0.07,0,0,0.00,Tidak Ada,Sudah,179,17.88,82.12
+208,Sumatera Selatan,Kabupaten Ogan Ilir,Open Dumping,0,0,0.00,1,0,0.00,Dalam Perencanaan,Sudah,178,0.00,100.00
+209,Jawa Barat,Kabupaten Pangandaran,Open Dumping,27,17,0.03,1,0,1.20,Tidak Ada,Sudah,178,36.53,63.47
+210,Riau,Kota Dumai,Open Dumping,34,0,0.17,7,0,0.17,Ada tapi Belum Disahkan,Sudah,178,22.92,77.08
+211,Sulawesi Utara,Kabupaten Minahasa,Open Dumping,3,1,0.63,1,0,0.01,Tidak Ada,Sudah,177,0.36,99.64
+212,Jawa Tengah,Kota Tegal,Open Dumping,48,117,0.17,1,0,0.03,Ada (Draft) tapi Belum Disahkan,Sudah,177,32.06,67.94
+213,Kalimantan Selatan,Kabupaten Tanah Bumbu,Controlled Landfill,31,0,0.12,1,0,0.27,Ada tapi Belum Disahkan,Sudah,176,73.16,26.84
+214,Lampung,Kabupaten Pringsewu,Open Dumping,3,16,0.15,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,175,7.60,92.40
+215,Riau,Kabupaten Pelalawan,Open Dumping,3,17,0.07,1,0,0.02,Tidak Ada,Sudah,174,2.49,97.51
+216,Sumatera Selatan,Kabupaten Musi Rawas,Open Dumping,3,0,0.08,1,0,0.03,Ada dan Sudah Disahkan,Sudah,172,20.06,79.94
+217,Papua Barat Daya,Kota Sorong,,8,0,0.04,1,0,0.06,Tidak Ada,Sudah,172,17.15,82.85
+218,Sumatera Selatan,Kabupaten Ogan Komering Ulu Selatan,Controlled Landfill,1,4,0.01,0,0,0.00,Tidak Ada,Sudah,169,54.76,45.24
+219,Gorontalo,Kabupaten Gorontalo,Controlled Landfill,1,,2.00,5,3,2.00,Tidak Ada,Sudah,169,21.37,78.63
+220,Jambi,Kabupaten Tanjung Jabung Barat,Open Dumping,5,1,0.02,0,0,0.00,Tidak Ada,Sudah,167,0.04,99.96
+221,Sulawesi Selatan,Kabupaten Luwu Utara,Open Dumping,0,0,0.00,1,0,0.10,Tidak Ada,Sudah,167,1.18,98.82
+222,Kalimantan Barat,Kabupaten Landak,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,166,0.45,99.55
+223,Sulawesi Selatan,Kabupaten Sidenreng Rappang,Controlled Landfill,39,0,1.60,1,0,0.21,Ada tapi Belum Disahkan,Sudah,165,71.49,28.51
+224,Sumatera Utara,Kota Padangsidimpuan,Open Dumping,2,4,0.01,1,0,0.08,Tidak Ada,Sudah,165,15.78,84.22
+225,Sumatera Utara,Kabupaten Dairi,Open Dumping,2,0,0.00,0,6,0.00,Tidak Ada,Sudah,165,1.51,98.49
+226,Sumatera Barat,Kabupaten Lima Puluh Kota,Tidak memiliki TPA,2,23,0.01,1,0,0.70,Tidak Ada,Sudah,164,11.30,88.70
+227,Sumatera Barat,Kabupaten Solok,Controlled Landfill,7,,0.10,1,,0.02,Tidak Ada,Sudah,164,26.92,73.08
+228,Bali,Kabupaten Jembrana,Open Dumping,4,14,0.05,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,164,34.59,65.41
+229,Sulawesi Tenggara,Kabupaten Konawe Selatan,Controlled Landfill,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,163,9.91,90.09
+230,Kalimantan Tengah,Kota Palangka Raya,Controlled Landfill,33,11,1.52,1,0,0.05,Ada tapi Belum Disahkan,Sudah,162,75.19,24.81
+231,Jawa Tengah,Kota Pekalongan,Open Dumping,29,0,0.37,1,0,0.92,Ada tapi Belum Disahkan,Sudah,162,39.85,60.15
+232,Sulawesi Selatan,Kabupaten Luwu Timur,Controlled Landfill,15,34,0.24,1,0,0.03,Ada (Draft) tapi Belum Disahkan,Sudah,162,79.15,20.85
+233,Sumatera Barat,Kabupaten Pesisir Selatan,Controlled Landfill,8,0,0.05,1,0,1.50,Ada (Draft) tapi Belum Disahkan,Sudah,162,28.07,71.93
+234,Sumatera Utara,Kabupaten Tapanuli Selatan,Open Dumping,2,0,0.28,0,0,0.00,Tidak Ada,Sudah,161,0.17,99.83
+235,Sumatera Selatan,Kota Lubuklinggau,Open Dumping,1,2,0.00,,,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,161,0.02,99.98
+236,Sumatera Utara,Kota Pematang Siantar,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,161,7.07,92.93
+237,Sumatera Utara,Kabupaten Labuhan Batu Utara,Open Dumping,3,0,0.85,0,0,0.00,Tidak Ada,Sudah,160,3.46,96.54
+238,Sulawesi Selatan,Kabupaten Takalar,Open Dumping,0,2,0.00,0,0,0.00,Tidak Ada,Sudah,159,1.07,98.93
+239,Bengkulu,Kota Bengkulu,Open Dumping,9,2,0.10,5,0,2.00,Ada tapi Belum Disahkan,Sudah,159,1.33,98.67
+240,Sulawesi Tengah,Kabupaten Donggala,Controlled Landfill,3,0,0.08,1,0,2.80,Tidak Ada,Sudah,157,24.81,75.19
+241,Nusa Tenggara Timur,Kabupaten Kupang,Tidak memiliki TPA,0,0,0.00,1,0,0.50,Tidak Ada,Sudah,156,52.32,47.68
+242,Sumatera Selatan,Kabupaten Ogan Komering Ulu,Open Dumping,0,96,0.00,1,0,0.03,Tidak Ada,Sudah,156,0.08,99.92
+243,Kepulauan Riau,Kota Tanjung Pinang,Open Dumping,32,38,1.22,1,0,2.35,Ada (Draft) tapi Belum Disahkan,Sudah,156,29.00,71.00
+244,Sumatera Utara,Kota Binjai,Open Dumping,5,15,0.03,1,0,0.03,Tidak Ada,Sudah,154,21.43,78.57
+245,Kalimantan Timur,Kabupaten Berau,Open Dumping,12,10,1.46,1,0,0.04,Ada (Draft) tapi Belum Disahkan,Sudah,150,10.86,89.14
+246,Jawa Timur,Kota Pasuruan,Controlled Landfill,89,0,0.28,1,0,0.03,Ada tapi Belum Disahkan,Sudah,149,92.82,7.18
+247,Aceh,Kabupaten Aceh Besar,Open Dumping,7,3,0.10,0,0,0.00,Tidak Ada,Sudah,149,1.90,98.10
+248,Papua Pegunungan,Kabupaten Yahukimo,,,,0.00,,,0.00,Tidak Ada,Belum,149,0.00,100.00
+249,Sulawesi Barat,Kabupaten Mamuju,Open Dumping,23,0,0.03,1,0,0.03,Tidak Ada,Sudah,149,5.15,94.85
+250,Riau,Kabupaten Kuantan Singingi,Controlled Landfill,1,1,0.10,1,0,0.04,Ada tapi Belum Disahkan,Sudah,146,25.34,74.66
+251,Kalimantan Selatan,Kabupaten Tanah Laut,Controlled Landfill,15,0,0.05,1,1,0.00,Ada tapi Belum Disahkan,Sudah,146,28.56,71.44
+252,Sulawesi Selatan,Kabupaten Pangkajene Kepulauan,Controlled Landfill,7,5,0.02,1,0,0.01,Tidak Ada,Sudah,145,52.74,47.26
+253,Bengkulu,Kabupaten Rejang Lebong,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,144,0.42,99.58
+254,Gorontalo,Kota Gorontalo,Controlled Landfill,2,1,1.71,0,1,0.00,Tidak Ada,Sudah,143,66.04,33.96
+255,Jambi,Kabupaten Tebo,Controlled Landfill,3,1,6.00,0,0,0.00,Tidak Ada,Sudah,143,32.82,67.18
+256,Kalimantan Tengah,Kabupaten Kotawaringin Barat,Controlled Landfill,19,2,0.62,2,0,6.20,Ada tapi Belum Disahkan,Sudah,141,69.67,30.33
+257,Nusa Tenggara Timur,Kabupaten Sikka,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,139,23.14,76.86
+258,Kepulauan Bangka Belitung,Kabupaten Bangka,Open Dumping,6,0,0.05,1,0,0.07,Tidak Ada,Sudah,139,7.12,92.88
+259,Kalimantan Selatan,Kabupaten Tabalong,Controlled Landfill,14,0,3.15,1,0,3.75,Belum ada informasi,Sudah,139,66.31,33.69
+260,Sulawesi Tengah,Kabupaten Sigi,Controlled Landfill,5,0,1.50,1,0,5.00,Tidak Ada,Sudah,139,31.41,68.59
+261,Sulawesi Selatan,Kabupaten Sinjai,Open Dumping,6,9,1.81,1,0,0.15,Dalam Perencanaan,Sudah,138,9.42,90.58
+262,Sumatera Barat,Kota Bukittinggi,Tidak memiliki TPA,3,0,0.07,1,0,0.50,Ada tapi Belum Disahkan,Sudah,136,14.11,85.89
+263,Nusa Tenggara Timur,Kabupaten Manggarai,Open Dumping,0,0,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,136,30.61,69.39
+264,Kalimantan Selatan,Kabupaten Hulu Sungai Tengah,Controlled Landfill,10,9,0.34,2,0,0.69,Ada dan Sudah Disahkan,Sudah,135,52.00,48.00
+265,Sumatera Selatan,Kabupaten Empat Lawang,Open Dumping,0,5,0.00,0,0,0.00,Tidak Ada,Sudah,135,0.88,99.12
+266,Sulawesi Selatan,Kabupaten Toraja Utara,Controlled Landfill,2,137,0.20,0,0,0.00,Tidak Ada,Sudah,133,35.04,64.96
+267,Sulawesi Tenggara,Kabupaten Konawe,,,,0.00,,,0.00,,Sudah,133,14.09,85.91
+268,Sumatera Utara,Kabupaten Tapanuli Utara,Open Dumping,3,0,0.00,0,1,0.00,Tidak Ada,Sudah,132,0.05,99.95
+269,Sumatera Utara,Kabupaten Labuhan Batu Selatan,Open Dumping,11,1,1.10,1,0,0.90,Tidak Ada,Sudah,132,5.74,94.26
+270,Kalimantan Selatan,Kabupaten Kota Baru,Open Dumping,3,16,0.03,1,0,0.00,Ada tapi Belum Disahkan,Sudah,132,8.35,91.65
+271,Sumatera Barat,Kabupaten Tanah Datar,Controlled Landfill,15,27,1.55,1,1,4.00,Ada (Draft) tapi Belum Disahkan,Sudah,131,58.96,41.04
+272,Sulawesi Selatan,Kabupaten Tana Toraja,Open Dumping,3,0,0.30,1,0,0.10,Tidak Ada,Sudah,129,66.11,33.89
+273,Maluku Utara,Kabupaten Halmahera Selatan,Open Dumping,0,0,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,129,1.01,98.99
+274,Nusa Tenggara Timur,Kabupaten Sumba Barat Daya,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,129,32.49,67.51
+275,Sulawesi Utara,Kota Bitung,Open Dumping,4,10,0.02,1,0,0.04,Belum ada informasi,Sudah,129,4.94,95.06
+276,Sulawesi Utara,Kabupaten Bolaang Mongondow,Open Dumping,1,2,0.80,0,3,0.00,Tidak Sesuai,Sudah,129,0.89,99.11
+277,Sulawesi Utara,Kabupaten Bolaang Mongondow Timur,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,129,0.00,100.00
+278,Kalimantan Timur,Kabupaten Paser,Controlled Landfill,28,0,3.87,1,0,0.95,Ada tapi Belum Disahkan,Sudah,128,73.49,26.51
+279,Sulawesi Tengah,Kabupaten Poso,,,,0.00,,,0.00,,Sudah,128,30.09,69.91
+280,Jambi,Kabupaten Kerinci,Controlled Landfill,1,0,0.80,2,0,2.90,Tidak Ada,Sudah,128,38.91,61.09
+281,Sumatera Utara,Kota Tebing Tinggi,Controlled Landfill,2,0,0.30,2,0,1.30,Ada tapi Tidak Lengkap,Sudah,128,96.91,3.09
+282,Sumatera Barat,Kabupaten Pasaman,Open Dumping,6,1,0.36,2,0,5.85,Tidak Ada,Sudah,127,21.93,78.07
+283,Jambi,Kabupaten Batang Hari,Controlled Landfill,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,127,0.00,100.00
+284,Lampung,Kabupaten Lampung Barat,Controlled Landfill,0,0,0.00,1,0,0.02,Belum ada informasi,Sudah,126,28.10,71.90
+285,Sulawesi Tenggara,Kabupaten Kolaka,Controlled Landfill,0,0,0.00,1,0,1.00,Tidak Ada,Sudah,126,65.40,34.60
+286,Aceh,Kabupaten Aceh Tamiang,Sanitary Landfill,2,3,0.00,1,0,1.50,Tidak Ada,Sudah,124,28.12,71.88
+287,Jambi,Kabupaten Sarolangun,,,,0.00,,,0.00,,Sudah,123,0.93,99.07
+288,Jawa Timur,Kota Probolinggo,Open Dumping,48,0,0.17,1,0,0.28,Ada (Draft) tapi Belum Disahkan,Sudah,122,22.88,77.12
+289,Jawa Timur,Kota Batu,Open Dumping,179,50,0.88,1,0,0.05,Ada tapi Belum Disahkan,Sudah,122,59.66,40.34
+290,Sumatera Barat,Kabupaten Dharmasraya,,,,0.00,,,0.00,,Sudah,122,24.47,75.53
+291,Sulawesi Selatan,Kabupaten Soppeng,Controlled Landfill,60,0,0.59,1,0,0.10,Ada tapi Belum Disahkan,Sudah,121,70.96,29.04
+292,Aceh,Kabupaten Aceh Tengah,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,121,8.76,91.24
+293,Sulawesi Utara,Kabupaten Minahasa Utara,Open Dumping,0,0,0.00,2,0,0.06,Ada tapi Belum Disahkan,Sudah,120,0.66,99.34
+294,Kalimantan Barat,Kabupaten Bengkayang,Open Dumping,0,3,0.00,0,0,0.00,Tidak Ada,Sudah,120,0.00,100.00
+295,Kalimantan Selatan,Kabupaten Hulu Sungai Selatan,Controlled Landfill,28,0,0.30,1,0,1.87,Ada dan Sudah Disahkan,Sudah,119,55.07,44.93
+296,Kalimantan Selatan,Kabupaten Hulu Sungai Utara,Controlled Landfill,6,213,0.00,1,0,0.04,Tidak Ada,Sudah,119,33.69,66.31
+297,Jambi,Kabupaten Tanjung Jabung Timur,Open Dumping,1,2,0.20,0,0,0.00,Tidak Ada,Sudah,118,0.34,99.66
+298,Lampung,Kabupaten Tulang Bawang Barat,Open Dumping,11,6,3.87,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,118,3.27,96.73
+299,Sulawesi Tengah,Kabupaten Toli-toli,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,118,2.03,97.97
+300,Nusa Tenggara Timur,Kabupaten Manggarai Barat,Open Dumping,1,0,0.27,0,0,0.00,Dalam Perencanaan,Sudah,118,41.81,58.19
+301,Nusa Tenggara Timur,Kabupaten Manggarai Timur,Controlled Landfill,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,118,59.61,40.39
+302,Papua Tengah,Kabupaten Puncak Jaya,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,118,0.00,100.00
+303,Nusa Tenggara Timur,Kabupaten Flores Timur,Open Dumping,1,0,2.96,0,0,0.00,Tidak Ada,Sudah,117,36.74,63.26
+304,Kepulauan Bangka Belitung,Kabupaten Bangka Tengah,Open Dumping,8,0,0.04,0,0,0.00,Tidak Ada,Sudah,116,18.60,81.40
+305,Aceh,Kabupaten Aceh Tenggara,Open Dumping,0,0,0.00,0,1,0.00,Ada tapi Belum Disahkan,Sudah,116,28.36,71.64
+306,Jawa Tengah,Kota Salatiga,Open Dumping,119,0,5.03,1,0,0.38,Ada tapi Belum Disahkan,Sudah,115,30.78,69.22
+307,Sulawesi Tenggara,Kabupaten Muna,Open Dumping,1,1,0.03,1,0,0.50,Belum ada informasi,Sudah,114,3.80,96.20
+308,Bali,Kabupaten Bangli,Open Dumping,198,15,4.87,1,0,4.01,Ada (Draft) tapi Belum Disahkan,Sudah,114,27.45,72.55
+309,Nusa Tenggara Timur,Kabupaten Ende,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,114,42.98,57.02
+310,Papua Pegunungan,Kabupaten Jayawijaya,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,113,0.00,100.00
+311,Nusa Tenggara Barat,Kabupaten Dompu,Open Dumping,46,0,0.13,2,1,1.17,Tidak Ada,Sudah,113,1.15,98.85
+312,Bali,Kabupaten Klungkung,Open Dumping,29,0,0.22,4,0,2.06,Ada tapi Belum Disahkan,Sudah,112,58.13,41.87
+313,Lampung,Kota Metro,Open Dumping,23,0,0.97,1,0,0.77,Tidak Ada,Sudah,112,11.98,88.02
+314,Jawa Timur,Kota Madiun,Open Dumping,30,2,0.23,1,0,0.55,Ada tapi Tidak Lengkap,Sudah,111,11.21,88.79
+315,Nusa Tenggara Timur,Kabupaten Sumba Timur,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,111,22.33,77.67
+316,Kalimantan Barat,Kabupaten Kapuas Hulu,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,110,0.91,99.09
+317,Maluku,Kabupaten Seram Bagian Barat,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,109,0.98,99.02
+318,Sulawesi Selatan,Kabupaten Bantaeng,Controlled Landfill,42,3,5.62,1,0,2.40,Tidak Ada,Sudah,109,55.63,44.37
+319,Sumatera Utara,Kabupaten Toba Samosir,Open Dumping,60,,0.00,2,,0.52,Tidak Ada,Sudah,108,0.48,99.52
+320,Bengkulu,Kabupaten Seluma,,,,0.00,,,0.00,,Sudah,108,0.47,99.53
+321,Nusa Tenggara Timur,Kabupaten Timor Tengah Utara,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,106,49.06,50.94
+322,Kepulauan Bangka Belitung,Kota Pangkal Pinang,Open Dumping,2,3,0.01,1,0,0.03,Ada dan Sudah Disahkan,Sudah,106,4.94,95.06
+323,Maluku Utara,Kota Ternate,Open Dumping,2,0,0.20,2,0,0.13,Ada dan Sudah Disahkan,Sudah,105,5.74,94.26
+324,Nusa Tenggara Barat,Kabupaten Lombok Utara,Open Dumping,2,0,0.20,0,1,0.00,Tidak Ada,Sudah,105,12.85,87.15
+325,Aceh,Kabupaten Aceh Barat,Controlled Landfill,1,0,0.05,1,0,0.01,Tidak Ada,Sudah,105,63.16,36.84
+326,Papua Barat,Kabupaten Manokwari,,,,0.00,,,0.00,Tidak Ada,Belum,104,0.00,100.00
+327,Sumatera Utara,Kabupaten Humbang Hasundutan,Controlled Landfill,1,0,0.03,0,0,0.00,Tidak Ada,Sudah,104,37.89,62.11
+328,Maluku Utara,Kabupaten Halmahera Utara,Open Dumping,0,0,0.00,1,0,0.30,Tidak Ada,Sudah,103,14.34,85.66
+329,Papua Selatan,Kabupaten Merauke,,1,2,0.07,0,0,0.00,Tidak Ada,Sudah,102,9.26,90.74
+330,Aceh,Kota Lhokseumawe,Open Dumping,0,0,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,102,12.45,87.55
+331,Papua,Kabupaten Jayapura,Open Dumping,0,0,0.00,1,0,4.93,Tidak Ada,Sudah,102,4.84,95.16
+332,Sumatera Selatan,Kota Prabumulih,Open Dumping,34,4,0.60,1,0,0.25,Tidak Ada,Sudah,102,21.86,78.14
+333,Sumatera Barat,Kabupaten Sijunjung,Open Dumping,53,2,2.18,1,0,0.60,Ada tapi Belum Disahkan,Sudah,101,47.98,52.02
+334,Kalimantan Timur,Kabupaten Penajam Paser Utara,Controlled Landfill,92,0,0.12,1,0,0.17,Ada tapi Belum Disahkan,Sudah,101,69.55,30.45
+335,Bengkulu,Kabupaten Mukomuko,Open Dumping,0,0,0.00,0,0,0.00,Belum ada informasi,Sudah,101,0.05,99.95
+336,Kalimantan Selatan,Kabupaten Barito Kuala,Open Dumping,76,15,0.05,1,1,1.13,Belum ada informasi,Sudah,100,30.24,69.76
+337,Jawa Timur,Kota Mojokerto,Open Dumping,82,103,0.13,1,0,0.17,Ada dan Sudah Disahkan,Sudah,99,13.17,86.83
+338,Kepulauan Bangka Belitung,Kabupaten Belitung,Open Dumping,4,2,0.08,1,0,0.04,Ada tapi Belum Disahkan,Sudah,99,0.89,99.11
+339,Papua Pegunungan,Kabupaten Tolikara,,,,0.00,,,0.00,Tidak Ada,Belum,99,0.00,100.00
+340,Sumatera Barat,Kota Payakumbuh,,,,0.00,,,0.00,,Sudah,98,20.77,79.23
+341,Sulawesi Utara,Kabupaten Minahasa Selatan,Open Dumping,3,4,0.07,1,0,0.40,Tidak Ada,Sudah,98,3.06,96.94
+342,Lampung,Kabupaten Mesuji,Open Dumping,0,0,0.00,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,98,0.86,99.14
+343,Kalimantan Barat,Kabupaten Melawi,Open Dumping,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,97,5.78,94.22
+344,Kalimantan Barat,Kota Singkawang,Open Dumping,2,0,0.00,1,0,0.39,Tidak Ada,Sudah,97,11.87,88.13
+345,Aceh,Kabupaten Aceh Selatan,Open Dumping,0,0,0.00,2,1,0.53,Tidak Ada,Sudah,97,0.55,99.45
+346,Sumatera Utara,Kota Gunungsitoli,Open Dumping,1,0,0.00,0,0,0.00,Tidak Ada,Sudah,97,0.05,99.95
+347,Sulawesi Barat,Kabupaten Majene,Open Dumping,4,4,0.01,1,0,0.00,Dalam Perencanaan,Sudah,96,1.04,98.96
+348,Sumatera Utara,Kota Tanjung Balai,Open Dumping,2,2,0.02,0,1,0.00,Dalam Perencanaan,Sudah,94,3.81,96.19
+349,Nusa Tenggara Timur,Kabupaten Belu,Open Dumping,1,0,0.34,0,0,0.00,Tidak Ada,Sudah,93,31.80,68.20
+350,Nusa Tenggara Timur,Kabupaten Alor,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,93,25.17,74.83
+351,Kalimantan Timur,Kabupaten Kutai Barat,Open Dumping,6,0,0.03,1,0,0.59,Ada dan Sudah Disahkan,Sudah,93,1.87,98.13
+352,Sulawesi Selatan,Kabupaten Enrekang,Controlled Landfill,2,7,1.10,1,0,0.10,Belum ada informasi,Sudah,93,43.48,56.52
+353,Aceh,Kota Langsa,Controlled Landfill,50,0,0.05,1,0,0.05,Ada (Draft) tapi Belum Disahkan,Sudah,92,63.65,36.35
+354,Sulawesi Selatan,Kota Palopo,Open Dumping,33,2,0.08,1,0,0.01,Tidak Ada,Sudah,91,5.69,94.31
+355,Kalimantan Barat,Kabupaten Sekadau,Open Dumping,0,0,0.00,0,0,0.00,Belum ada informasi,Sudah,90,1.05,98.95
+356,Kalimantan Utara,Kabupaten Bulungan,Controlled Landfill,0,5,0.00,1,0,0.01,Ada (Draft) tapi Belum Disahkan,Sudah,88,52.30,47.70
+357,Kalimantan Tengah,Kabupaten Seruyan,Open Dumping,1,0,0.01,0,0,0.00,Tidak Ada,Sudah,87,0.07,99.93
+358,Bengkulu,Kabupaten Bengkulu Selatan,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,87,0.00,100.00
+359,Sulawesi Tengah,Kabupaten Morowali,Controlled Landfill,21,0,0.16,2,0,0.96,Tidak Ada,Sudah,87,89.72,10.28
+360,Kepulauan Bangka Belitung,Kabupaten Bangka Selatan,Controlled Landfill,3,8,0.01,1,0,0.02,Ada tapi Belum Disahkan,Sudah,86,65.79,34.21
+361,Sulawesi Tengah,Kabupaten Tojo Una-una,Controlled Landfill,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,86,11.88,88.12
+362,Riau,Kabupaten Kepulauan Meranti,Open Dumping,1,3,0.00,,,0.00,Tidak Ada,Belum,85,1.74,98.26
+363,Kepulauan Bangka Belitung,Kabupaten Bangka Barat,Open Dumping,4,0,0.24,1,0,0.15,Tidak Ada,Sudah,85,0.63,99.37
+364,Jawa Tengah,Kota Magelang,Open Dumping,88,0,0.38,1,0,2.23,Ada tapi Belum Disahkan,Sudah,85,7.02,92.98
+365,Sulawesi Tenggara,Kabupaten Bombana,Controlled Landfill,0,7,0.00,0,2,0.00,Tidak Ada,Sudah,84,25.35,74.65
+366,Jawa Barat,Kota Banjar,Controlled Landfill,34,0,0.07,1,0,0.03,Ada tapi Belum Disahkan,Sudah,84,89.37,10.63
+367,Sumatera Selatan,Kabupaten Penukal Abab Lematang Ilir,Open Dumping,0,0,0.00,1,1,1.08,Tidak Ada,Sudah,84,4.17,95.83
+368,Sulawesi Barat,Kabupaten Mamasa,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,84,0.29,99.71
+369,Papua Pegunungan,Kabupaten Lanny Jaya,Controlled Landfill,39,0,15.00,4,0,18.50,Ada dan Sudah Disahkan,Belum,83,90.28,9.72
+370,Nusa Tenggara Barat,Kota Bima,Open Dumping,10,3,5.00,1,0,2.00,Tidak Ada,Sudah,83,15.14,84.86
+371,Kalimantan Barat,Kabupaten Mempawah,Open Dumping,1,0,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,82,0.00,100.00
+372,Sulawesi Tenggara,Kota Baubau,Controlled Landfill,2,3,1.55,1,0,1.80,Ada (Draft) tapi Belum Disahkan,Sudah,82,98.77,1.23
+373,Sulawesi Barat,Kabupaten Pasangkayu,Open Dumping,15,3,0.26,1,0,0.32,Tidak Ada,Sudah,82,20.59,79.41
+374,Sulawesi Selatan,Kota Parepare,Controlled Landfill,12,3,2.05,2,0,4.40,Ada tapi Belum Disahkan,Sudah,82,98.57,1.43
+375,Sumatera Selatan,Kabupaten Musi Rawas Utara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,81,1.84,98.16
+376,Sulawesi Selatan,Kabupaten Barru,Controlled Landfill,1,5,0.01,1,0,0.85,Tidak Ada,Sudah,79,63.28,36.72
+377,Sumatera Selatan,Kota Pagar Alam,Controlled Landfill,1,0,0.05,0,0,0.00,Tidak Ada,Sudah,78,62.73,37.27
+378,Nusa Tenggara Timur,Kabupaten Sumba Barat,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,78,16.10,83.90
+379,Aceh,Kabupaten Aceh Barat Daya,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,78,13.56,86.44
+380,Jawa Timur,Kota Blitar,,,,0.00,,,0.00,,Sudah,77,97.70,2.30
+381,Nusa Tenggara Timur,Kabupaten Malaka,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,77,32.00,68.00
+382,Sulawesi Tengah,Kabupaten Buol,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,77,2.13,97.87
+383,Kalimantan Selatan,Kabupaten Tapin,Open Dumping,9,1,0.00,1,0,0.02,Belum ada informasi,Sudah,76,3.77,96.23
+384,Gorontalo,Kabupaten Boalemo,Open Dumping,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,76,0.00,100.00
+385,Sulawesi Tengah,Kabupaten Morowali Utara,Tidak memiliki TPA,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,75,0.39,99.61
+386,Kalimantan Tengah,Kabupaten Barito Timur,Open Dumping,1,0,0.50,0,0,0.00,Tidak Ada,Sudah,73,2.33,97.67
+387,Aceh,Kabupaten Nagan Raya,Controlled Landfill,2,0,0.03,1,0,0.03,Tidak Ada,Sudah,72,73.23,26.77
+388,Kalimantan Tengah,Kabupaten Pulang Pisau,Open Dumping,2,0,0.60,0,1,0.00,Tidak Ada,Sudah,72,0.90,99.10
+389,Papua Tengah,Kabupaten Intan Jaya,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,72,0.00,100.00
+390,Sulawesi Tenggara,Kabupaten Kolaka Utara,Controlled Landfill,1,0,0.00,1,0,0.42,Tidak Ada,Sudah,72,22.17,77.83
+391,Sulawesi Barat,Kabupaten Mamuju Tengah,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,72,27.71,72.29
+392,Sulawesi Selatan,Kabupaten Kepulauan Selayar,Open Dumping,0,2,0.00,1,0,0.02,Tidak Ada,Sudah,72,1.45,98.55
+393,Papua Tengah,Kabupaten Nabire,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,71,2.25,97.75
+394,Maluku,Kabupaten Buru,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,71,8.15,91.85
+395,Maluku,Kabupaten Seram Bagian Timur,Open Dumping,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,70,0.00,100.00
+396,Maluku Utara,Kabupaten Halmahera Barat,Open Dumping,0,0,0.00,1,0,0.00,Tidak Ada,Sudah,70,1.24,98.76
+397,Nusa Tenggara Timur,Kabupaten Ngada,Controlled Landfill,1,0,0.50,1,0,0.69,Tidak Ada,Sudah,70,68.35,31.65
+398,Kalimantan Selatan,Kabupaten Balangan,Controlled Landfill,45,39,0.62,1,0,0.00,Tidak Ada,Sudah,69,66.68,33.32
+399,Lampung,Kabupaten Pesisir Barat,Open Dumping,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,69,0.40,99.60
+400,Aceh,Kabupaten Bener Meriah,Open Dumping,1,2,0.01,1,0,3.00,Tidak Ada,Sudah,69,13.82,86.18
+401,Kalimantan Tengah,Kabupaten Barito Selatan,Open Dumping,2,0,0.01,1,0,0.02,Tidak Ada,Sudah,68,1.89,98.11
+402,Kalimantan Tengah,Kabupaten Katingan,Open Dumping,2,0,0.43,1,0,0.00,Tidak Ada,Sudah,68,1.31,98.69
+403,Kalimantan Barat,Kabupaten Kayong Utara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Sesuai,Sudah,68,0.00,100.00
+404,Gorontalo,Kabupaten Gorontalo Utara,Open Dumping,0,2,0.00,0,0,0.00,Tidak Ada,Sudah,67,0.00,100.00
+405,Kalimantan Tengah,Kabupaten Gunung Mas,Open Dumping,0,2,0.00,0,0,0.00,Tidak Ada,Sudah,67,0.00,100.00
+406,Sumatera Barat,Kabupaten Solok Selatan,Open Dumping,2,0,0.30,0,0,0.00,Ada tapi File Belum Terlampir,Sudah,67,27.70,72.30
+407,Nusa Tenggara Timur,Kabupaten Nagekeo,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,66,58.78,41.22
+408,Aceh,Kabupaten Pidie Jaya,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,66,1.51,98.49
+409,Kalimantan Tengah,Kabupaten Barito Utara,Open Dumping,2,0,0.05,1,0,0.08,Tidak Ada,Sudah,65,1.68,98.32
+410,Sulawesi Utara,Kota Kotamobagu,Open Dumping,1,8,0.00,1,0,0.95,Belum ada informasi,Sudah,65,5.05,94.95
+411,Maluku,Kabupaten Tanimbar,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,65,0.12,99.88
+412,Sulawesi Tenggara,Kabupaten Kolaka Timur,Controlled Landfill,0,0,0.00,0,0,0.00,Ada tapi File Belum Terlampir,Sudah,65,9.26,90.74
+413,Maluku,Kabupaten Maluku Tenggara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,65,0.77,99.23
+414,Nusa Tenggara Barat,Kabupaten Sumbawa Barat,Open Dumping,2,8,0.25,0,0,0.00,Dalam Perencanaan,Sudah,64,12.15,87.85
+415,Gorontalo,Kabupaten Pohuwato,Controlled Landfill,7,2,0.07,1,0,0.45,Tidak Ada,Sudah,64,46.17,53.83
+416,Sumatera Utara,Kabupaten Nias Utara,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,63,0.00,100.00
+417,Papua Tengah,Kabupaten Dogiyai,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,63,0.00,100.00
+418,Bengkulu,Kabupaten Kepahiang,Open Dumping,1,0,0.04,0,0,0.00,Tidak Ada,Sudah,62,1.29,98.71
+419,Kalimantan Tengah,Kabupaten Murung Raya,Controlled Landfill,0,0,0.00,1,0,0.01,Tidak Ada,Sudah,62,21.09,78.91
+420,Bengkulu,Kabupaten Bengkulu Tengah,Tidak memiliki TPA,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,61,1.57,98.43
+421,Papua Tengah,Kabupaten Puncak,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,61,0.00,100.00
+422,Sulawesi Tenggara,Kabupaten Buton,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,61,0.00,100.00
+423,Maluku Utara,Kota Tidore Kepulauan,Controlled Landfill,7,29,0.04,1,0,0.07,Ada tapi Belum Disahkan,Sudah,61,51.64,48.36
+424,Sulawesi Tengah,Kabupaten Banggai Kepulauan,Open Dumping,0,1,0.01,0,0,0.00,Tidak Ada,Sudah,61,0.05,99.95
+425,Nusa Tenggara Timur,Kabupaten Lembata,Controlled Landfill,0,0,0.00,1,0,0.07,Tidak Ada,Sudah,61,40.18,59.82
+426,Sulawesi Tenggara,Kabupaten Buton Tengah,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,60,0.00,100.00
+427,Nusa Tenggara Timur,Kabupaten Rote Ndao,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,60,30.13,69.87
+428,Papua,Kabupaten Biak Numfor,Open Dumping,3,0,0.05,1,0,1.70,Tidak Ada,Sudah,60,16.16,83.84
+429,Kepulauan Riau,Kabupaten Bintan,Controlled Landfill,13,5,0.28,2,0,1.97,Ada (Draft) tapi Belum Disahkan,Sudah,60,82.78,17.22
+430,Sulawesi Tenggara,Kabupaten Wakatobi,Open Dumping,22,0,0.05,1,0,0.93,Belum ada informasi,Sudah,59,32.04,67.96
+431,Sumatera Utara,Kabupaten Nias,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,59,0.59,99.41
+432,Sumatera Barat,Kota Solok,Controlled Landfill,13,0,5.09,1,0,0.08,Ada (Draft) tapi Belum Disahkan,Sudah,59,84.25,15.75
+433,Papua Selatan,Kabupaten Asmat,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,58,0.00,100.00
+434,Sumatera Utara,Kabupaten Samosir,Controlled Landfill,1,0,0.20,0,0,0.00,Belum ada informasi,Sudah,57,87.10,12.90
+435,Gorontalo,Kabupaten Bone Bolango,Controlled Landfill,1,10,0.02,0,0,0.00,Tidak Ada,Sudah,57,48.65,51.35
+436,Maluku,Kabupaten Kepulauan Aru,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,56,1.60,98.40
+437,Sulawesi Utara,Kabupaten Kepulauan Sangihe,Controlled Landfill,1,1,0.01,1,0,0.00,Tidak Ada,Sudah,56,46.19,53.81
+438,Papua Selatan,Kabupaten Mappi,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,55,0.00,100.00
+439,Aceh,Kabupaten Aceh Singkil,Open Dumping,1,2,0.20,1,0,0.20,Tidak Ada,Sudah,55,4.35,95.65
+440,Bengkulu,Kabupaten Kaur,,,,0.00,,1,0.00,,Sudah,53,3.94,96.06
+441,Maluku Utara,Kabupaten Halmahera Tengah,Open Dumping,3,0,0.04,1,0,0.30,Tidak Ada,Sudah,53,4.64,95.36
+442,Papua Tengah,Kabupaten Deiyai,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,53,0.00,100.00
+443,Kepulauan Bangka Belitung,Kabupaten Belitung Timur,Open Dumping,2,0,0.01,1,0,0.54,Ada (Draft) tapi Belum Disahkan,Sudah,53,1.08,98.92
+444,Aceh,Kota Subulussalam,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,53,4.17,95.83
+445,Maluku Utara,Kabupaten Kepulauan Sula,Open Dumping,0,1,0.00,0,1,0.00,Tidak Ada,Sudah,53,0.00,100.00
+446,Sulawesi Utara,Kota Tomohon,Controlled Landfill,0,7,0.00,1,1,1.00,Belum ada informasi,Sudah,52,84.34,15.66
+447,Papua Barat Daya,Kabupaten Sorong,,,,0.00,,,0.00,,Sudah,52,13.13,86.87
+448,Sulawesi Tenggara,Kabupaten Buton Selatan,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,51,0.00,100.00
+449,Sumatera Barat,Kota Padang Panjang,Controlled Landfill,5,2,0.05,1,0,0.10,Tidak Ada,Sudah,51,80.97,19.03
+450,Jambi,Kota Sungai Penuh,Open Dumping,6,0,0.18,2,0,0.10,Tidak Ada,Sudah,51,23.75,76.25
+451,Kepulauan Riau,Kabupaten Lingga,Controlled Landfill,1,1,0.21,1,0,4.00,Ada (Draft) tapi Belum Disahkan,Sudah,51,38.68,61.32
+452,Aceh,Kabupaten Aceh Jaya,Open Dumping,0,1,0.00,0,1,0.00,Tidak Ada,Sudah,51,1.69,98.31
+453,Papua Tengah,Kabupaten Paniai,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,50,0.00,100.00
+454,Maluku Utara,Kabupaten Halmahera Timur,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,50,4.68,95.32
+455,Sulawesi Utara,Kabupaten Minahasa Tenggara,Controlled Landfill,1,0,0.07,0,0,0.00,Tidak Ada,Sudah,48,59.45,40.55
+456,Papua,Kabupaten Kepulauan Yapen,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,46,0.00,100.00
+457,Bengkulu,Kabupaten Lebong,Open Dumping,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,46,0.00,100.00
+458,Kalimantan Utara,Kabupaten Nunukan,Controlled Landfill,6,4,0.05,1,0,3.50,Ada tapi Belum Disahkan,Sudah,46,37.89,62.11
+459,Papua Pegunungan,Kabupaten Nduga,Controlled Landfill,32,0,10.00,3,0,8.20,Ada dan Sudah Disahkan,Belum,45,90.36,9.64
+460,Kalimantan Tengah,Kabupaten Lamandau,Open Dumping,3,1,0.00,1,0,0.03,Tidak Ada,Sudah,43,1.12,98.88
+461,Papua Pegunungan,Kabupaten Yalimo,,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,43,0.00,100.00
+462,Aceh,Kabupaten Gayo Lues,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,42,0.00,100.00
+463,Sumatera Utara,Kota Sibolga,Open Dumping,0,1,0.00,1,0,0.10,Tidak Ada,Sudah,41,0.65,99.35
+464,Sumatera Barat,Kota Pariaman,Open Dumping,3,0,0.75,0,0,0.00,Dalam Perencanaan,Sudah,41,25.66,74.34
+465,Sulawesi Utara,Kabupaten Kepulauan Talaud,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,40,0.00,100.00
+466,Sumatera Utara,Kabupaten Nias Barat,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,39,0.25,99.75
+467,Sumatera Barat,Kabupaten Kepulauan Mentawai,Tidak memiliki TPA,1,3,0.00,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,39,4.52,95.48
+468,Sulawesi Tenggara,Kabupaten Konawe Utara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,39,0.00,100.00
+469,Maluku,Kabupaten Maluku Barat Daya,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,38,0.00,100.00
+470,Papua Barat,Kabupaten Fakfak,,0,0,0.00,1,0,0.12,Tidak Ada,Sudah,38,0.32,99.68
+471,Nusa Tenggara Timur,Kabupaten Sumba Tengah,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,37,38.98,61.02
+472,Sulawesi Tenggara,Kabupaten Buton Utara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,37,0.00,100.00
+473,Sulawesi Tenggara,Kabupaten Muna Barat,Tidak memiliki TPA,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,37,0.00,100.00
+474,Maluku,Kota Tual,Open Dumping,0,0,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,37,0.38,99.62
+475,Papua Barat,Kabupaten Teluk Bintuni,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,36,0.00,100.00
+476,Sulawesi Utara,Kabupaten Bolaang Mongondow Utara,Open Dumping,1,1,0.02,1,0,0.05,Tidak Ada,Sudah,34,0.44,99.56
+477,Kalimantan Utara,Kabupaten Malinau,Open Dumping,2,4,0.33,0,0,0.00,Tidak Ada,Sudah,34,0.97,99.03
+478,Papua Pegunungan,Kabupaten Pegunungan Bintang,,,,0.00,,,0.00,Tidak Ada,Sudah,33,0.00,100.00
+479,Kepulauan Riau,Kabupaten Natuna,Open Dumping,8,1,0.00,0,0,0.00,Tidak Ada,Sudah,33,0.00,100.00
+480,Maluku Utara,Kabupaten Pulau Taliabu,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,33,0.00,100.00
+481,Maluku Utara,Kabupaten Pulau Morotai,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,33,3.01,96.99
+482,Maluku,Kabupaten Buru Selatan,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,33,0.00,100.00
+483,Sulawesi Tengah,Kabupaten Banggai Laut,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,31,1.94,98.06
+484,Sulawesi Utara,Kabupaten Bolaang Mongondow Selatan,Controlled Landfill,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,30,10.45,89.55
+485,DKI Jakarta,Kabupaten Kepulauan Seribu,Open Dumping,23,0,0.28,1,0,0.02,Ada dan Sudah Disahkan,Sudah,30,32.73,67.27
+486,Papua Barat Daya,Kabupaten Raja Ampat,,12,0,2.00,0,0,0.00,Tidak Ada,Sudah,29,7.20,92.80
+487,Papua Selatan,Kabupaten Boven Digoel,,0,0,0.00,0,1,0.00,Tidak Ada,Belum,29,0.28,99.72
+488,Nusa Tenggara Timur,Kabupaten Sabu Raijua,Tidak memiliki TPA,0,6,0.00,0,0,0.00,Tidak Ada,Sudah,28,21.17,78.83
+489,Sulawesi Utara,Kabupaten Siau Tagulandang Biaro,Open Dumping,1,1,0.00,0,0,0.00,Tidak Ada,Sudah,28,0.04,99.96
+490,Kalimantan Tengah,Kabupaten Sukamara,Controlled Landfill,0,2,0.00,0,1,1.43,Tidak Ada,Sudah,27,69.58,30.42
+491,Papua Barat,Kabupaten Kaimana,,,,0.00,,,0.00,Tidak Ada,Belum,26,0.00,100.00
+492,Sumatera Utara,Kabupaten Pakpak Bharat,Open Dumping,1,0,0.08,0,0,0.00,Tidak Ada,Sudah,23,13.84,86.16
+493,Sulawesi Tenggara,Kabupaten Konawe Kepulauan,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,22,0.00,100.00
+494,Papua Barat Daya,Kabupaten Sorong Selatan,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,22,0.00,100.00
+495,Papua Pegunungan,Kabupaten Mamberamo Tengah,,,,0.00,,,0.00,Tidak Ada,Belum,21,0.00,100.00
+496,Sumatera Barat,Kota Sawah Lunto,Controlled Landfill,8,0,0.06,2,0,1.31,Tidak Ada,Sudah,19,93.21,6.79
+497,Kalimantan Timur,Kabupaten Mahakam Hulu,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,19,0.00,100.00
+498,Papua Barat Daya,Kabupaten Maybrat,,,,0.00,,,0.00,Tidak Ada,Belum,19,0.00,100.00
+499,Aceh,Kota Sabang,Controlled Landfill,0,0,0.00,1,0,0.10,Tidak Ada,Sudah,18,97.11,2.89
+500,Papua,Kabupaten Sarmi,,,,0.00,,,0.00,Tidak Ada,Belum,17,0.00,100.00
+501,Papua Barat,Kabupaten Teluk Wondama,,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,16,0.00,100.00
+502,Papua Barat,Kabupaten Pegunungan Arfak,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,16,0.00,100.00
+503,Papua Barat Daya,Kabupaten Tambrauw,,,,0.00,,,0.00,Tidak Ada,Belum,16,0.00,100.00
+504,Papua,Kabupaten Mamberamo Raya,,,,0.00,,,0.00,Tidak Ada,Belum,16,0.00,100.00
+505,Papua Barat,Kabupaten Manokwari Selatan,,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,16,0.00,100.00
+506,Papua,Kabupaten Waropen,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,15,0.00,100.00
+507,Kepulauan Riau,Kabupaten Kepulauan Anambas,Tidak memiliki TPA,4,0,0.15,0,0,0.00,Tidak Ada,Sudah,15,14.23,85.77
+508,Kalimantan Utara,Kabupaten Tana Tidung,Controlled Landfill,1,0,0.05,0,0,0.00,Tidak Ada,Sudah,12,68.53,31.47
+509,Papua,Kabupaten Supiori,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,10,0.00,100.00
+510,Aceh,Kabupaten Simeulue,,,,0.00,,,0.00,,Sudah,0,13.00,87.00

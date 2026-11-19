@@ -1,0 +1,1314 @@
+[
+  {
+    "terminologi": "Sampah",
+    "klasifikasi": ["Class"],
+    "makna": "Objek utama pengelolaan sampah. Dalam sumber ini cakupannya dibatasi pada sampah rumah tangga dan sampah sejenis sampah rumah tangga.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [1, 2, 3, 4, 5, 7, 12, 14, 15, 16]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 2, 3, 4, 6, 9, 11, 12]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 4, 11, 91, 92, 94, 98, 103, 117, 125]
+      }
+    ]
+  },
+  {
+    "terminologi": "Sampah rumah tangga",
+    "klasifikasi": ["Class"],
+    "makna": "Sampah yang berasal dari kegiatan sehari-hari dalam rumah tangga, tidak termasuk tinja dan sampah spesifik.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [1, 2, 4, 14, 15]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 2]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [1, 2, 3, 5, 19, 35, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Sampah sejenis sampah rumah tangga",
+    "klasifikasi": ["Class"],
+    "makna": "Sampah rumah tangga yang berasal dari kawasan komersial, kawasan industri, kawasan khusus, fasilitas sosial, fasilitas umum, dan/atau fasilitas lainnya.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [1, 2, 4, 14, 15]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 2]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [1, 2, 3, 5, 19, 35, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Sampah yang mengandung bahan berbahaya dan beracun serta limbah bahan berbahaya dan beracun (Sampah B3)",
+    "klasifikasi": ["Class"],
+    "makna": "Jenis sampah yang mengandung bahan berbahaya dan beracun, misalnya kemasan obat serangga, kemasan oli, kemasan obat-obatan, obat-obatan kadaluarsa, peralatan listrik, dan peralatan elektronik rumah tangga. Label wadah SAMPAH B3, warna merah.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [7, 17]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [6]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 14, 19, 91, 93, 99, 102, 117, 118]
+      }
+    ]
+  },
+  {
+    "terminologi": "Sampah yang mudah terurai (Sampah organik)",
+    "klasifikasi": ["Class"],
+    "makna": "Jenis sampah yang berasal dari tumbuhan, hewan, dan/atau bagian-bagiannya yang dapat terurai oleh makhluk hidup lain dan/atau mikroorganisme, misalnya sampah makanan dan serasah. Label wadah SAMPAH ORGANIK, warna hijau.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [7, 17]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [3, 6]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 17, 24, 91, 93, 95, 99, 102, 117, 125]
+      }
+    ]
+  },
+  {
+    "terminologi": "Sampah yang dapat digunakan kembali (Sampah guna ulang)",
+    "klasifikasi": ["Class"],
+    "makna": "Jenis sampah yang dapat dimanfaatkan kembali tanpa melalui proses pengolahan, misalnya kertas kardus, botol minuman, dan kaleng. Label wadah SAMPAH GUNA ULANG, warna kuning.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [7, 17]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91, 93, 99, 102]
+      }
+    ]
+  },
+  {
+    "terminologi": "Sampah yang dapat didaur ulang (Sampah daur ulang)",
+    "klasifikasi": ["Class"],
+    "makna": "Jenis sampah yang dapat dimanfaatkan kembali setelah melalui proses pengolahan, misalnya sisa kain, plastik, kertas, dan kaca. Label wadah SAMPAH DAUR ULANG, warna biru.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [7, 17]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91, 93, 94, 99, 102, 253]
+      }
+    ]
+  },
+  {
+    "terminologi": "Sampah lainnya (Residu)",
+    "klasifikasi": ["Class"],
+    "makna": "Jenis sampah kelima hasil pemilahan, yaitu residu: sampah yang tidak dapat diolah dengan pemadatan, pengomposan, daur ulang materi, dan/atau daur ulang energi. Residu ditimbun di TPA. Label wadah RESIDU, warna abu-abu.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [7, 17]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [4]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 4, 11, 18, 19, 24, 35, 91, 94, 117]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kemasan obat serangga",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang mengandung B3.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [6]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kemasan oli",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang mengandung B3.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [6]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kemasan obat-obatan",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang mengandung B3.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [6]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Obat-obatan kadaluarsa",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang mengandung B3.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [6]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Peralatan listrik",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang mengandung B3.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [6]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Peralatan elektronik rumah tangga",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang mengandung B3.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [6]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Sampah makanan",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang mudah terurai.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [6]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Serasah",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang mudah terurai, berupa guguran daun dan bagian tumbuhan.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [6]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kertas kardus",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang dapat digunakan kembali.",
+    "sumber": [
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Botol minuman",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang dapat digunakan kembali.",
+    "sumber": [
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kaleng",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang dapat digunakan kembali.",
+    "sumber": [
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91, 267]
+      }
+    ]
+  },
+  {
+    "terminologi": "Sisa kain",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang dapat didaur ulang.",
+    "sumber": [
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "Plastik",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang dapat didaur ulang.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [3]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91, 94, 117, 118]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kertas",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang dapat didaur ulang.",
+    "sumber": [
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 91, 117, 118]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kaca",
+    "klasifikasi": ["Individual"],
+    "makna": "Contoh sampah yang dapat didaur ulang.",
+    "sumber": [
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 59, 91, 117, 199, 254, 321, 342]
+      }
+    ]
+  },
+  {
+    "terminologi": "Wadah sampah",
+    "klasifikasi": ["Class"],
+    "makna": "Tempat untuk menyimpan sampah sementara di sumber sampah. Wadah dibedakan sesuai jenis sampah, diberi label, dibedakan bahan, bentuk, dan/atau warna, serta tertutup.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 8]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 12, 92, 93, 94, 95, 96, 97, 100, 117]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pengelolaan sampah",
+    "klasifikasi": ["Class"],
+    "makna": "Kegiatan yang sistematis, menyeluruh, dan berkesinambungan yang meliputi pengurangan dan penanganan sampah.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [1, 2, 3, 4, 5, 6, 14, 15, 16]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 2, 12]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [1, 2, 17, 24, 28, 94, 98, 103, 117]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pengurangan sampah",
+    "klasifikasi": ["Class"],
+    "makna": "Bagian pengelolaan sampah yang meliputi pembatasan timbulan sampah, pendauran ulang sampah, dan/atau pemanfaatan kembali sampah.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [3, 5, 7]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [37, 48, 49, 50, 56, 229]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pembatasan timbulan sampah",
+    "klasifikasi": ["Class"],
+    "makna": "Upaya meminimalkan timbulan sampah sejak sebelum produk atau kemasan dihasilkan sampai berakhirnya kegunaan produk, misalnya membatasi kantong plastik dan menghindari barang sekali pakai.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [4, 5]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 3]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [6]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pendauran ulang sampah",
+    "klasifikasi": ["Class"],
+    "makna": "Upaya memanfaatkan sampah menjadi barang yang berguna setelah melalui proses pengolahan terlebih dahulu.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 4, 5, 6]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 3]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 4, 6, 21, 24, 117]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pemanfaatan kembali sampah",
+    "klasifikasi": ["Class"],
+    "makna": "Upaya mengguna ulang sampah dengan fungsi sama atau berbeda, atau mengguna ulang bagian sampah yang masih bermanfaat, tanpa proses pengolahan.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 4, 5, 6]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 3]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 6, 117, 200]
+      }
+    ]
+  },
+  {
+    "terminologi": "Penanganan sampah",
+    "klasifikasi": ["Class"],
+    "makna": "Bagian pengelolaan sampah yang meliputi pemilahan, pengumpulan, pengangkutan, pengolahan, dan pemrosesan akhir sampah.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 3, 5, 7, 12, 15]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 11]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [1, 2, 3, 5, 10, 21, 32, 33, 91, 114]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pemilahan",
+    "klasifikasi": ["Class"],
+    "makna": "Kegiatan mengelompokkan dan memisahkan sampah sesuai dengan jenis, dilakukan oleh setiap orang pada sumbernya, pengelola kawasan, dan pemerintah kabupaten/kota.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 4, 7, 8, 17]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 2, 4]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 4, 6, 10, 11, 12, 91, 95, 117, 118]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pengumpulan",
+    "klasifikasi": ["Class"],
+    "makna": "Kegiatan mengambil dan memindahkan sampah dari sumber sampah ke TPS atau TPS 3R.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 4, 7, 8, 9, 12]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 2, 4]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 12, 13, 97, 98, 99, 101, 102, 103, 114]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pengangkutan",
+    "klasifikasi": ["Class"],
+    "makna": "Kegiatan membawa sampah dari sumber atau TPS menuju TPST atau TPA dengan kendaraan yang didesain untuk mengangkut sampah; dilakukan oleh pemerintah kabupaten/kota.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [4, 7, 8, 9, 12]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 2, 4]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 14, 15, 96, 103, 104, 109, 110, 114, 116]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pengolahan",
+    "klasifikasi": ["Class"],
+    "makna": "Kegiatan mengubah karakteristik, komposisi, dan/atau jumlah sampah, meliputi pemadatan, pengomposan, daur ulang materi, dan/atau daur ulang energi.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 4, 7, 9, 10, 11, 12]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 2, 3, 4, 11, 13]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 4, 11, 16, 17, 18, 24, 25, 30, 31]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pemrosesan akhir sampah",
+    "klasifikasi": ["Class"],
+    "makna": "Kegiatan mengembalikan sampah dan/atau residu hasil pengolahan sebelumnya ke media lingkungan secara aman; dilakukan di TPA oleh pemerintah kabupaten/kota.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 4, 7, 10, 11, 12, 13]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 2, 4]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 4, 5, 6, 7, 10, 18, 19, 22, 32]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pemadatan",
+    "klasifikasi": ["Class"],
+    "makna": "Jenis kegiatan pengolahan sampah dengan memadatkan sampah untuk mengurangi volume.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [9]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 4, 16, 18, 19, 25, 97, 102, 108, 112]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pengomposan",
+    "klasifikasi": ["Class"],
+    "makna": "Kegiatan pengolahan sampah organik secara biologi; dilakukan antara lain di TPS 3R dan TPST.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 16, 17, 21, 117, 119, 120, 121, 127]
+      }
+    ]
+  },
+  {
+    "terminologi": "Daur ulang materi",
+    "klasifikasi": ["Class"],
+    "makna": "Kegiatan pengolahan sampah untuk memperoleh kembali bahan dari sampah.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 16]
+      }
+    ]
+  },
+  {
+    "terminologi": "Daur ulang energi",
+    "klasifikasi": ["Class"],
+    "makna": "Kegiatan pengolahan sampah dengan mengubah sampah menjadi sumber energi.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 16]
+      }
+    ]
+  },
+  {
+    "terminologi": "Metode pemrosesan akhir",
+    "klasifikasi": ["Class"],
+    "makna": "Metode yang digunakan dalam pemrosesan akhir sampah, yaitu metode lahan urug terkendali, metode lahan urug saniter, dan/atau teknologi ramah lingkungan.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 18, 20, 24, 25]
+      }
+    ]
+  },
+  {
+    "terminologi": "Metode lahan urug terkendali",
+    "klasifikasi": ["Individual"],
+    "makna": "Metode pemrosesan akhir dengan memadatkan sampah dan menutupnya dengan tanah penutup sekurang-kurangnya setiap tujuh hari; bersifat antara sebelum lahan urug saniter.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 18, 20, 24, 25]
+      }
+    ]
+  },
+  {
+    "terminologi": "Metode lahan urug saniter",
+    "klasifikasi": ["Individual"],
+    "makna": "Metode pemrosesan akhir yang disiapkan dan dioperasikan secara sistematis dengan penyebaran, pemadatan, dan penutupan sampah setiap hari.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 18, 20, 24, 25]
+      }
+    ]
+  },
+  {
+    "terminologi": "Teknologi ramah lingkungan",
+    "klasifikasi": ["Individual"],
+    "makna": "Alternatif metode pemrosesan akhir sampah selain lahan urug.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [10, 14]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [18, 32, 38, 325, 326, 345, 346]
+      }
+    ]
+  },
+  {
+    "terminologi": "Penimbunan terbuka",
+    "klasifikasi": ["Individual"],
+    "makna": "Penimbunan sampah di TPA tanpa pemadatan dan penutupan berkala; tidak termasuk metode pemrosesan akhir menurut ketentuan dan menjadi kriteria penutupan atau rehabilitasi TPA.",
+    "sumber": [
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 29, 32, 50, 54]
+      }
+    ]
+  },
+  {
+    "terminologi": "Fasilitas pengelolaan sampah",
+    "klasifikasi": ["Class"],
+    "makna": "Tempat yang disediakan untuk kegiatan penanganan sampah, yaitu TPS, TPS 3R, TPST, SPA, dan TPA.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [10, 11, 15]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 5, 17, 22, 28, 121, 223, 244]
+      }
+    ]
+  },
+  {
+    "terminologi": "Tempat penampungan sementara (TPS)",
+    "klasifikasi": ["Class"],
+    "makna": "Tempat sebelum sampah diangkut ke tempat pendauran ulang, pengolahan, dan/atau TPST; luas sampai dengan 200 m2 dan tersedia sarana untuk 5 jenis sampah.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 8, 9]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [4]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 13, 14, 99, 106, 113, 114, 115, 116, 117]
+      }
+    ]
+  },
+  {
+    "terminologi": "Tempat pengolahan sampah dengan prinsip 3R (TPS 3R)",
+    "klasifikasi": ["Class"],
+    "makna": "Tempat dilaksanakannya pengumpulan, pemilahan, penggunaan ulang, dan pendauran ulang skala kawasan; luas lebih dari 200 m2 dan radius pelayanan tidak lebih dari 1 km.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 8, 9, 10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [4]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 13, 14, 15, 17, 24, 99, 117, 118, 127]
+      }
+    ]
+  },
+  {
+    "terminologi": "Tempat pengolahan sampah terpadu (TPST)",
+    "klasifikasi": ["Class"],
+    "makna": "Tempat dilaksanakannya pengumpulan, pemilahan, penggunaan ulang, pendauran ulang, pengolahan, dan pemrosesan akhir; luas lebih dari 20.000 m2.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 9, 10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [4, 11]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 4, 14, 15, 17, 18, 23, 24, 103, 115]
+      }
+    ]
+  },
+  {
+    "terminologi": "Stasiun peralihan antara (SPA)",
+    "klasifikasi": ["Class"],
+    "makna": "Sarana pemindahan sampah dari alat angkut kecil ke alat angkut lebih besar, diperlukan jika jarak TPA lebih dari 25 km.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [9, 10]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 15, 17, 18, 23, 24, 103]
+      }
+    ]
+  },
+  {
+    "terminologi": "Tempat pemrosesan akhir (TPA)",
+    "klasifikasi": ["Class"],
+    "makna": "Tempat untuk memproses dan mengembalikan sampah ke media lingkungan; tempat penimbunan sampah yang tidak dapat diolah; wajib disediakan dan dioperasikan oleh pemerintah kabupaten/kota.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 9, 10, 11, 12]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [2, 4, 10, 11]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 14, 19, 20, 21, 29, 30, 32, 115, 116]
+      }
+    ]
+  },
+  {
+    "terminologi": "Alat pengumpul",
+    "klasifikasi": ["Class"],
+    "makna": "Sarana pengumpulan sampah terpilah, antara lain motor sampah, gerobak sampah, dan sepeda sampah.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [8]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [12, 13, 31, 92, 98, 99, 100, 101, 102]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kontainer",
+    "klasifikasi": ["Data Property"],
+    "makna": "Wadah sampah berkapasitas besar untuk pewadahan komunal; jumlah kontainer dicatat sebagai atribut fasilitas.",
+    "sumber": [
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [95, 98, 104, 105, 106, 108, 109, 110, 113, 115]
+      }
+    ]
+  },
+  {
+    "terminologi": "Sumber sampah",
+    "klasifikasi": ["Class"],
+    "makna": "Asal timbulan sampah.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 14]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [4]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 12, 14, 92, 96, 98, 100, 103]
+      }
+    ]
+  },
+  {
+    "terminologi": "Timbulan sampah",
+    "klasifikasi": ["Data Property"],
+    "makna": "Jumlah sampah yang dihasilkan dari sumber sampah di suatu wilayah, dinyatakan antara lain dalam ton per hari.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 3, 4, 5, 14]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [1, 3]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 6, 15, 18, 20, 96, 97, 99, 102, 113]
+      }
+    ]
+  },
+  {
+    "terminologi": "Rumah tangga",
+    "klasifikasi": ["Class"],
+    "makna": "Sumber sampah rumah tangga, yaitu tempat berlangsungnya kegiatan sehari-hari dalam rumah tangga.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 19, 281]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kawasan permukiman",
+    "klasifikasi": ["Class"],
+    "makna": "Bagian lingkungan hidup di luar kawasan lindung, perkotaan maupun perdesaan, yang berfungsi sebagai tempat tinggal dan tempat kegiatan pendukung perikehidupan.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [7, 8, 9, 10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [5, 6, 8]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 13, 17, 54, 98, 227]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kawasan komersial",
+    "klasifikasi": ["Class"],
+    "makna": "Kawasan seperti pusat perdagangan, pasar, pertokoan, hotel, perkantoran, restoran, dan tempat hiburan.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 7, 8, 9, 10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [5, 7, 8, 9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 11, 13, 17, 98, 227]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kawasan industri",
+    "klasifikasi": ["Class"],
+    "makna": "Kawasan pemusatan kegiatan industri yang dilengkapi prasarana dan sarana penunjang serta dikelola perusahaan kawasan industri berizin.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 7, 8, 9, 10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [5, 7, 8, 9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 11, 13, 17, 47, 61, 98, 124, 227]
+      }
+    ]
+  },
+  {
+    "terminologi": "Kawasan khusus",
+    "klasifikasi": ["Class"],
+    "makna": "Wilayah bersifat khusus untuk kepentingan nasional, misalnya kawasan cagar budaya, taman nasional, pengembangan industri strategis, dan teknologi tinggi.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 7, 8, 9, 10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [5, 7, 8, 9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 11, 13, 17, 98, 227]
+      }
+    ]
+  },
+  {
+    "terminologi": "Fasilitas umum",
+    "klasifikasi": ["Class"],
+    "makna": "Fasilitas seperti terminal, stasiun kereta api, pelabuhan, bandar udara, halte, taman, jalan, dan trotoar.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 7, 8, 9, 10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [5, 7, 8, 9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 11, 13, 17, 96, 98, 99]
+      }
+    ]
+  },
+  {
+    "terminologi": "Fasilitas sosial",
+    "klasifikasi": ["Class"],
+    "makna": "Fasilitas seperti rumah ibadah, panti asuhan, dan panti sosial.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 7, 8, 9, 10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [5, 7, 8, 9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 11, 13, 17, 46, 47, 61, 70, 98, 227]
+      }
+    ]
+  },
+  {
+    "terminologi": "Fasilitas lainnya",
+    "klasifikasi": ["Class"],
+    "makna": "Fasilitas di luar kategori lain, antara lain rumah tahanan, lembaga pemasyarakatan, rumah sakit, klinik, puskesmas, kawasan pendidikan, kawasan pariwisata, kawasan berikat, dan pusat olahraga.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 7, 8, 9, 10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [5, 7, 9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 11, 13, 17, 98, 227, 338, 342, 358]
+      }
+    ]
+  },
+  {
+    "terminologi": "Orang",
+    "klasifikasi": ["Class"],
+    "makna": "Orang perseorangan, kelompok orang, dan/atau badan hukum; setiap orang wajib melakukan pengurangan dan penanganan sampah.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 5, 7, 9, 12, 15, 17]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 11, 17, 32, 35]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pengelola kawasan",
+    "klasifikasi": ["Class"],
+    "makna": "Pengelola kawasan permukiman, kawasan komersial, kawasan industri, kawasan khusus, fasilitas umum, fasilitas sosial, dan fasilitas lainnya yang wajib menyediakan sarana pemilahan, TPS, TPS 3R, dan/atau alat pengumpul.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [7, 8, 9, 10]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 13, 17, 98]
+      }
+    ]
+  },
+  {
+    "terminologi": "Pemerintah kabupaten/kota",
+    "klasifikasi": ["Class"],
+    "makna": "Pemerintah daerah tingkat kabupaten/kota yang melakukan pemilahan, pengumpulan, pengangkutan, pengolahan, dan pemrosesan akhir sampah serta menyediakan TPS, TPS 3R, SPA, TPST, dan TPA.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [3, 4, 7, 8, 9, 10, 11, 12, 13, 17]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [5, 10, 11, 13, 15, 17, 21, 29, 33, 124]
+      }
+    ]
+  },
+  {
+    "terminologi": "Produsen",
+    "klasifikasi": ["Class"],
+    "makna": "Pelaku usaha yang memproduksi atau mendistribusikan barang berkemasan, atau menjual barang dengan wadah yang sulit terurai; wajib melakukan pembatasan timbulan, pendauran ulang, dan pemanfaatan kembali sampah.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 5, 6, 7]
+      }
+    ]
+  },
+  {
+    "terminologi": "berasal dari",
+    "klasifikasi": ["Object Property"],
+    "makna": "Relasi antara sampah dan sumber sampah atau kawasan asal timbulannya.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [6]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 11, 19, 91]
+      }
+    ]
+  },
+  {
+    "terminologi": "ditampung dalam",
+    "klasifikasi": ["Object Property"],
+    "makna": "Relasi antara jenis sampah dan wadah sampah yang menampungnya.",
+    "sumber": [
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 91, 92, 118, 125]
+      }
+    ]
+  },
+  {
+    "terminologi": "dilakukan oleh",
+    "klasifikasi": ["Object Property"],
+    "makna": "Relasi antara kegiatan pengelolaan sampah dan pelaku yang melaksanakannya.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [7, 8, 9, 10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [2]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 13, 15, 17, 34, 95, 98, 124]
+      }
+    ]
+  },
+  {
+    "terminologi": "menyediakan",
+    "klasifikasi": ["Object Property"],
+    "makna": "Relasi antara pelaku dan fasilitas atau alat pengumpul yang wajib disediakan.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [8, 9, 10, 14]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [11, 13, 15, 17, 21, 22, 232]
+      }
+    ]
+  },
+  {
+    "terminologi": "dilaksanakan di",
+    "klasifikasi": ["Object Property"],
+    "makna": "Relasi antara kegiatan dan fasilitas tempat kegiatan itu dilaksanakan, misalnya pengolahan di TPS 3R atau TPST.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 19, 117]
+      }
+    ]
+  },
+  {
+    "terminologi": "diangkut ke",
+    "klasifikasi": ["Object Property"],
+    "makna": "Relasi antara fasilitas asal dan fasilitas tujuan pengangkutan, misalnya dari TPS atau TPS 3R ke TPA atau TPST.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [2, 9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 14, 15, 24, 99, 101, 115, 117]
+      }
+    ]
+  },
+  {
+    "terminologi": "diolah dengan",
+    "klasifikasi": ["Object Property"],
+    "makna": "Relasi antara jenis sampah dan kegiatan pengolahan yang sesuai, misalnya sampah mudah terurai diolah dengan pengomposan.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [12]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [2]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [3, 28, 92, 95, 125]
+      }
+    ]
+  },
+  {
+    "terminologi": "ditimbun di",
+    "klasifikasi": ["Object Property"],
+    "makna": "Relasi antara jenis sampah yang tidak dapat diolah (residu) dan TPA tempat penimbunannya.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [12]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [35, 37, 39, 47, 89, 128, 229, 252, 256]
+      }
+    ]
+  },
+  {
+    "terminologi": "menggunakan metode",
+    "klasifikasi": ["Object Property"],
+    "makna": "Relasi antara TPA atau pemrosesan akhir sampah dan metode pemrosesan akhir yang digunakan.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [10]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [18, 20, 75]
+      }
+    ]
+  },
+  {
+    "terminologi": "label",
+    "klasifikasi": ["Data Property"],
+    "makna": "Tanda tulisan pada wadah sampah sesuai jenis sampah: SAMPAH B3, SAMPAH ORGANIK, SAMPAH GUNA ULANG, SAMPAH DAUR ULANG, dan RESIDU.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [8]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [12, 93]
+      }
+    ]
+  },
+  {
+    "terminologi": "warna wadah",
+    "klasifikasi": ["Data Property"],
+    "makna": "Warna wadah sampah sesuai jenis sampah: merah untuk sampah B3, hijau untuk sampah mudah terurai, kuning untuk sampah guna ulang, biru untuk sampah daur ulang, dan abu-abu untuk residu.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [8]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [12, 93]
+      }
+    ]
+  },
+  {
+    "terminologi": "luas",
+    "klasifikasi": ["Data Property"],
+    "makna": "Luas lahan fasilitas dalam m2, misalnya TPS sampai 200 m2, TPS 3R lebih dari 200 m2, TPST dan SPA skala kota lebih dari 20.000 m2.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [8]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [13, 17, 18, 20, 29, 96, 116, 117, 118, 124]
+      }
+    ]
+  },
+  {
+    "terminologi": "jarak",
+    "klasifikasi": ["Data Property"],
+    "makna": "Jarak atau radius fasilitas dalam meter atau kilometer, misalnya radius pelayanan TPS 3R tidak lebih dari 1 km dan TPA lebih dari 1 km dari permukiman.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012.pdf",
+        "halaman": [10]
+      },
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [10]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [15, 17, 18, 19, 20, 103, 106, 107, 109, 114]
+      }
+    ]
+  },
+  {
+    "terminologi": "frekuensi penutupan tanah",
+    "klasifikasi": ["Data Property"],
+    "makna": "Selang waktu penutupan timbunan sampah dengan tanah di TPA: sekurang-kurangnya setiap tujuh hari untuk lahan urug terkendali dan setiap hari untuk lahan urug saniter.",
+    "sumber": [
+      {
+        "dokumen": "PP_81_2012_Penjelasan.pdf",
+        "halaman": [9]
+      },
+      {
+        "dokumen": "Permen_PU_03_PRT_M_2013.pdf",
+        "halaman": [4, 8, 19, 20, 25, 30, 32]
+      }
+    ]
+  }
+]

@@ -1,0 +1,1037 @@
+{
+  "namespace": {
+    "skema": {
+      "prefix": "sch",
+      "iri": "http://itb.ac.id/ontology/kelompok7/sampah/scheme#"
+    },
+    "individu": {
+      "prefix": "ind",
+      "iri": "http://itb.ac.id/ontology/kelompok7/sampah/individu/"
+    }
+  },
+  "aturan_umum": [
+    "Sampah, WadahSampah, PengelolaanSampah, MetodePemrosesanAkhir, FasilitasPengelolaanSampah, AlatPengumpul, SumberSampah, Orang, dan PemerintahKabupatenKota adalah kelas tingkat atas yang saling disjoint.",
+    "Setiap Class, Object Property, Data Property, dan individu memiliki rdfs:label berbahasa Indonesia sesuai kolom label."
+  ],
+  "class": [
+    {
+      "id": "C-1",
+      "nama_owl": "Sampah",
+      "label": "sampah",
+      "terminologi": ["Sampah"],
+      "rules": [
+        "Setiap Sampah termasuk salah satu dari SampahB3, SampahMudahTerurai, SampahDapatDigunakanKembali, SampahDapatDidaurUlang, atau SampahLainnya.",
+        "SampahB3, SampahMudahTerurai, SampahDapatDigunakanKembali, SampahDapatDidaurUlang, dan SampahLainnya saling disjoint."
+      ]
+    },
+    {
+      "id": "C-2",
+      "nama_owl": "SampahRumahTangga",
+      "label": "sampah rumah tangga",
+      "terminologi": ["Sampah rumah tangga"],
+      "rules": [
+        "SampahRumahTangga equivalent dengan Sampah yang berasalDari sedikitnya satu RumahTangga."
+      ]
+    },
+    {
+      "id": "C-3",
+      "nama_owl": "SampahSejenisSampahRumahTangga",
+      "label": "sampah sejenis sampah rumah tangga",
+      "terminologi": ["Sampah sejenis sampah rumah tangga"],
+      "rules": [
+        "SampahSejenisSampahRumahTangga equivalent dengan Sampah yang berasalDari sedikitnya satu KawasanKomersial, KawasanIndustri, KawasanKhusus, FasilitasSosial, FasilitasUmum, atau FasilitasLainnya."
+      ]
+    },
+    {
+      "id": "C-4",
+      "nama_owl": "SampahB3",
+      "label": "sampah B3",
+      "terminologi": ["Sampah yang mengandung bahan berbahaya dan beracun serta limbah bahan berbahaya dan beracun (Sampah B3)"],
+      "rules": [
+        "SampahB3 adalah subclass dari Sampah.",
+        "Setiap SampahB3 ditampungDalam individu WadahSampahB3."
+      ]
+    },
+    {
+      "id": "C-5",
+      "nama_owl": "SampahMudahTerurai",
+      "label": "sampah yang mudah terurai",
+      "terminologi": ["Sampah yang mudah terurai (Sampah organik)"],
+      "rules": [
+        "SampahMudahTerurai adalah subclass dari Sampah.",
+        "Setiap SampahMudahTerurai ditampungDalam individu WadahSampahOrganik.",
+        "Setiap SampahMudahTerurai diolahDengan sedikitnya satu Pengomposan."
+      ]
+    },
+    {
+      "id": "C-6",
+      "nama_owl": "SampahDapatDigunakanKembali",
+      "label": "sampah yang dapat digunakan kembali",
+      "terminologi": ["Sampah yang dapat digunakan kembali (Sampah guna ulang)"],
+      "rules": [
+        "SampahDapatDigunakanKembali adalah subclass dari Sampah.",
+        "Setiap SampahDapatDigunakanKembali ditampungDalam individu WadahSampahGunaUlang."
+      ]
+    },
+    {
+      "id": "C-7",
+      "nama_owl": "SampahDapatDidaurUlang",
+      "label": "sampah yang dapat didaur ulang",
+      "terminologi": ["Sampah yang dapat didaur ulang (Sampah daur ulang)"],
+      "rules": [
+        "SampahDapatDidaurUlang adalah subclass dari Sampah.",
+        "Setiap SampahDapatDidaurUlang ditampungDalam individu WadahSampahDaurUlang.",
+        "Setiap SampahDapatDidaurUlang diolahDengan sedikitnya satu DaurUlangMateri."
+      ]
+    },
+    {
+      "id": "C-8",
+      "nama_owl": "SampahLainnya",
+      "label": "sampah lainnya (residu)",
+      "terminologi": ["Sampah lainnya (Residu)"],
+      "rules": [
+        "SampahLainnya adalah subclass dari Sampah.",
+        "Setiap SampahLainnya ditampungDalam individu WadahResidu.",
+        "Setiap SampahLainnya ditimbunDi sedikitnya satu TempatPemrosesanAkhir.",
+        "SampahLainnya tidak memiliki nilai diolahDengan sama sekali (kardinalitas maksimum 0)."
+      ]
+    },
+    {
+      "id": "C-9",
+      "nama_owl": "WadahSampah",
+      "label": "wadah sampah",
+      "terminologi": ["Wadah sampah"],
+      "rules": [
+        "Setiap WadahSampah memiliki tepat satu labelWadah.",
+        "Setiap WadahSampah memiliki tepat satu warnaWadah."
+      ]
+    },
+    {
+      "id": "C-10",
+      "nama_owl": "PengelolaanSampah",
+      "label": "pengelolaan sampah",
+      "terminologi": ["Pengelolaan sampah"],
+      "rules": [
+        "Setiap PengelolaanSampah adalah PenguranganSampah atau PenangananSampah.",
+        "PenguranganSampah dan PenangananSampah saling disjoint."
+      ]
+    },
+    {
+      "id": "C-11",
+      "nama_owl": "PenguranganSampah",
+      "label": "pengurangan sampah",
+      "terminologi": ["Pengurangan sampah"],
+      "rules": [
+        "PenguranganSampah adalah subclass dari PengelolaanSampah.",
+        "Setiap PenguranganSampah adalah PembatasanTimbulanSampah, PendauranUlangSampah, atau PemanfaatanKembaliSampah.",
+        "PembatasanTimbulanSampah, PendauranUlangSampah, dan PemanfaatanKembaliSampah saling disjoint."
+      ]
+    },
+    {
+      "id": "C-12",
+      "nama_owl": "PembatasanTimbulanSampah",
+      "label": "pembatasan timbulan sampah",
+      "terminologi": ["Pembatasan timbulan sampah"],
+      "rules": [
+        "PembatasanTimbulanSampah adalah subclass dari PenguranganSampah."
+      ]
+    },
+    {
+      "id": "C-13",
+      "nama_owl": "PendauranUlangSampah",
+      "label": "pendauran ulang sampah",
+      "terminologi": ["Pendauran ulang sampah"],
+      "rules": [
+        "PendauranUlangSampah adalah subclass dari PenguranganSampah."
+      ]
+    },
+    {
+      "id": "C-14",
+      "nama_owl": "PemanfaatanKembaliSampah",
+      "label": "pemanfaatan kembali sampah",
+      "terminologi": ["Pemanfaatan kembali sampah"],
+      "rules": [
+        "PemanfaatanKembaliSampah adalah subclass dari PenguranganSampah."
+      ]
+    },
+    {
+      "id": "C-15",
+      "nama_owl": "PenangananSampah",
+      "label": "penanganan sampah",
+      "terminologi": ["Penanganan sampah"],
+      "rules": [
+        "PenangananSampah adalah subclass dari PengelolaanSampah.",
+        "Setiap PenangananSampah adalah Pemilahan, Pengumpulan, Pengangkutan, Pengolahan, atau PemrosesanAkhirSampah.",
+        "Pemilahan, Pengumpulan, Pengangkutan, Pengolahan, dan PemrosesanAkhirSampah saling disjoint."
+      ]
+    },
+    {
+      "id": "C-16",
+      "nama_owl": "Pemilahan",
+      "label": "pemilahan",
+      "terminologi": ["Pemilahan"],
+      "rules": [
+        "Pemilahan adalah subclass dari PenangananSampah."
+      ]
+    },
+    {
+      "id": "C-17",
+      "nama_owl": "Pengumpulan",
+      "label": "pengumpulan",
+      "terminologi": ["Pengumpulan"],
+      "rules": [
+        "Pengumpulan adalah subclass dari PenangananSampah."
+      ]
+    },
+    {
+      "id": "C-18",
+      "nama_owl": "Pengangkutan",
+      "label": "pengangkutan",
+      "terminologi": ["Pengangkutan"],
+      "rules": [
+        "Pengangkutan adalah subclass dari PenangananSampah."
+      ]
+    },
+    {
+      "id": "C-19",
+      "nama_owl": "Pengolahan",
+      "label": "pengolahan",
+      "terminologi": ["Pengolahan"],
+      "rules": [
+        "Pengolahan adalah subclass dari PenangananSampah.",
+        "Setiap Pengolahan adalah Pemadatan, Pengomposan, DaurUlangMateri, atau DaurUlangEnergi.",
+        "Pemadatan, Pengomposan, DaurUlangMateri, dan DaurUlangEnergi saling disjoint."
+      ]
+    },
+    {
+      "id": "C-20",
+      "nama_owl": "PemrosesanAkhirSampah",
+      "label": "pemrosesan akhir sampah",
+      "terminologi": ["Pemrosesan akhir sampah"],
+      "rules": [
+        "PemrosesanAkhirSampah adalah subclass dari PenangananSampah."
+      ]
+    },
+    {
+      "id": "C-21",
+      "nama_owl": "MetodePemrosesanAkhir",
+      "label": "metode pemrosesan akhir",
+      "terminologi": ["Metode pemrosesan akhir"],
+      "rules": [
+        "MetodePemrosesanAkhir adalah kelas tingkat atas yang disjoint dengan kelas tingkat atas lainnya.",
+        "Setiap MetodePemrosesanAkhir memiliki tepat satu nilai sesuaiKetentuan."
+      ]
+    },
+    {
+      "id": "C-22",
+      "nama_owl": "FasilitasPengelolaanSampah",
+      "label": "fasilitas pengelolaan sampah",
+      "terminologi": ["Fasilitas pengelolaan sampah"],
+      "rules": [
+        "TempatPenampunganSementara, TempatPengolahanSampah3R, TempatPengolahanSampahTerpadu, StasiunPeralihanAntara, dan TempatPemrosesanAkhir saling disjoint."
+      ]
+    },
+    {
+      "id": "C-23",
+      "nama_owl": "TempatPenampunganSementara",
+      "label": "tempat penampungan sementara (TPS)",
+      "terminologi": ["Tempat penampungan sementara (TPS)"],
+      "rules": [
+        "TempatPenampunganSementara adalah subclass dari FasilitasPengelolaanSampah.",
+        "Setiap TempatPenampunganSementara memiliki luasMaksimum bernilai 200 (m2).",
+        "Setiap TempatPenampunganSementara menjadi tempatDilaksanakannya sedikitnya satu Pengumpulan.",
+        "Setiap TempatPenampunganSementara diangkutKe sedikitnya satu TempatPemrosesanAkhir atau TempatPengolahanSampahTerpadu."
+      ]
+    },
+    {
+      "id": "C-24",
+      "nama_owl": "TempatPengolahanSampah3R",
+      "label": "tempat pengolahan sampah dengan prinsip 3R (TPS 3R)",
+      "terminologi": ["Tempat pengolahan sampah dengan prinsip 3R (TPS 3R)"],
+      "rules": [
+        "TempatPengolahanSampah3R adalah subclass dari FasilitasPengelolaanSampah.",
+        "Setiap TempatPengolahanSampah3R memiliki luasMinimum bernilai 200 (m2).",
+        "Setiap TempatPengolahanSampah3R memiliki radiusPelayananMaksimum bernilai 1000 (m).",
+        "Setiap TempatPengolahanSampah3R menjadi tempatDilaksanakannya sedikitnya satu Pengumpulan, satu Pemilahan, satu PemanfaatanKembaliSampah, dan satu PendauranUlangSampah.",
+        "Setiap TempatPengolahanSampah3R menjadi tempatDilaksanakannya sedikitnya satu Pengomposan.",
+        "Setiap TempatPengolahanSampah3R diangkutKe sedikitnya satu TempatPemrosesanAkhir atau TempatPengolahanSampahTerpadu."
+      ]
+    },
+    {
+      "id": "C-25",
+      "nama_owl": "TempatPengolahanSampahTerpadu",
+      "label": "tempat pengolahan sampah terpadu (TPST)",
+      "terminologi": ["Tempat pengolahan sampah terpadu (TPST)"],
+      "rules": [
+        "TempatPengolahanSampahTerpadu adalah subclass dari FasilitasPengelolaanSampah.",
+        "Setiap TempatPengolahanSampahTerpadu memiliki luasMinimum bernilai 20000 (m2).",
+        "Setiap TempatPengolahanSampahTerpadu menjadi tempatDilaksanakannya sedikitnya satu Pengumpulan, satu Pemilahan, satu PemanfaatanKembaliSampah, satu PendauranUlangSampah, satu Pengolahan, dan satu PemrosesanAkhirSampah.",
+        "Setiap TempatPengolahanSampahTerpadu menjadi tempatDilaksanakannya sedikitnya satu Pengomposan."
+      ]
+    },
+    {
+      "id": "C-26",
+      "nama_owl": "StasiunPeralihanAntara",
+      "label": "stasiun peralihan antara (SPA)",
+      "terminologi": ["Stasiun peralihan antara (SPA)"],
+      "rules": [
+        "StasiunPeralihanAntara adalah subclass dari FasilitasPengelolaanSampah.",
+        "Setiap StasiunPeralihanAntara diangkutKe sedikitnya satu TempatPemrosesanAkhir atau TempatPengolahanSampahTerpadu."
+      ]
+    },
+    {
+      "id": "C-27",
+      "nama_owl": "TempatPemrosesanAkhir",
+      "label": "tempat pemrosesan akhir (TPA)",
+      "terminologi": ["Tempat pemrosesan akhir (TPA)"],
+      "rules": [
+        "TempatPemrosesanAkhir adalah subclass dari FasilitasPengelolaanSampah.",
+        "Setiap TempatPemrosesanAkhir menjadi tempatDilaksanakannya sedikitnya satu PemrosesanAkhirSampah.",
+        "Setiap TempatPemrosesanAkhir menggunakanMetode sedikitnya satu MetodePemrosesanAkhir."
+      ]
+    },
+    {
+      "id": "C-28",
+      "nama_owl": "AlatPengumpul",
+      "label": "alat pengumpul",
+      "terminologi": ["Alat pengumpul"],
+      "rules": [
+        "AlatPengumpul adalah kelas tingkat atas yang disjoint dengan kelas tingkat atas lainnya, termasuk FasilitasPengelolaanSampah."
+      ]
+    },
+    {
+      "id": "C-29",
+      "nama_owl": "SumberSampah",
+      "label": "sumber sampah",
+      "terminologi": ["Sumber sampah"],
+      "rules": [
+        "SumberSampah adalah kelas tingkat atas yang disjoint dengan kelas tingkat atas lainnya.",
+        "RumahTangga, KawasanPermukiman, KawasanKomersial, KawasanIndustri, KawasanKhusus, FasilitasUmum, FasilitasSosial, dan FasilitasLainnya saling disjoint."
+      ]
+    },
+    {
+      "id": "C-30",
+      "nama_owl": "Orang",
+      "label": "orang",
+      "terminologi": ["Orang"],
+      "rules": [
+        "Setiap Orang melakukan sedikitnya satu PenguranganSampah dan satu PenangananSampah.",
+        "Setiap Orang melakukan sedikitnya satu Pemilahan dan satu Pengolahan."
+      ]
+    },
+    {
+      "id": "C-31",
+      "nama_owl": "PengelolaKawasan",
+      "label": "pengelola kawasan",
+      "terminologi": ["Pengelola kawasan"],
+      "rules": [
+        "PengelolaKawasan adalah subclass dari Orang.",
+        "Setiap PengelolaKawasan melakukan sedikitnya satu Pemilahan, satu Pengumpulan, dan satu Pengolahan.",
+        "Setiap PengelolaKawasan menyediakan sedikitnya satu TempatPenampunganSementara, TempatPengolahanSampah3R, atau AlatPengumpul."
+      ]
+    },
+    {
+      "id": "C-32",
+      "nama_owl": "PemerintahKabupatenKota",
+      "label": "pemerintah kabupaten/kota",
+      "terminologi": ["Pemerintah kabupaten/kota"],
+      "rules": [
+        "Setiap PemerintahKabupatenKota melakukan sedikitnya satu Pemilahan, satu Pengumpulan, satu Pengangkutan, satu Pengolahan, dan satu PemrosesanAkhirSampah.",
+        "Setiap PemerintahKabupatenKota menyediakan sedikitnya satu TempatPenampunganSementara atau TempatPengolahanSampah3R.",
+        "Setiap PemerintahKabupatenKota menyediakan sedikitnya satu TempatPemrosesanAkhir."
+      ]
+    },
+    {
+      "id": "C-33",
+      "nama_owl": "Produsen",
+      "label": "produsen",
+      "terminologi": ["Produsen"],
+      "rules": [
+        "Produsen adalah subclass dari Orang.",
+        "Setiap Produsen melakukan sedikitnya satu PembatasanTimbulanSampah, satu PendauranUlangSampah, dan satu PemanfaatanKembaliSampah."
+      ]
+    },
+    {
+      "id": "C-34",
+      "nama_owl": "Pemadatan",
+      "label": "pemadatan",
+      "terminologi": ["Pemadatan"],
+      "rules": [
+        "Pemadatan adalah subclass dari Pengolahan."
+      ]
+    },
+    {
+      "id": "C-35",
+      "nama_owl": "Pengomposan",
+      "label": "pengomposan",
+      "terminologi": ["Pengomposan"],
+      "rules": [
+        "Pengomposan adalah subclass dari Pengolahan."
+      ]
+    },
+    {
+      "id": "C-36",
+      "nama_owl": "DaurUlangMateri",
+      "label": "daur ulang materi",
+      "terminologi": ["Daur ulang materi"],
+      "rules": [
+        "DaurUlangMateri adalah subclass dari Pengolahan."
+      ]
+    },
+    {
+      "id": "C-37",
+      "nama_owl": "DaurUlangEnergi",
+      "label": "daur ulang energi",
+      "terminologi": ["Daur ulang energi"],
+      "rules": [
+        "DaurUlangEnergi adalah subclass dari Pengolahan."
+      ]
+    },
+    {
+      "id": "C-38",
+      "nama_owl": "RumahTangga",
+      "label": "rumah tangga",
+      "terminologi": ["Rumah tangga"],
+      "rules": [
+        "RumahTangga adalah subclass dari SumberSampah."
+      ]
+    },
+    {
+      "id": "C-39",
+      "nama_owl": "KawasanPermukiman",
+      "label": "kawasan permukiman",
+      "terminologi": ["Kawasan permukiman"],
+      "rules": [
+        "KawasanPermukiman adalah subclass dari SumberSampah."
+      ]
+    },
+    {
+      "id": "C-40",
+      "nama_owl": "KawasanKomersial",
+      "label": "kawasan komersial",
+      "terminologi": ["Kawasan komersial"],
+      "rules": [
+        "KawasanKomersial adalah subclass dari SumberSampah."
+      ]
+    },
+    {
+      "id": "C-41",
+      "nama_owl": "KawasanIndustri",
+      "label": "kawasan industri",
+      "terminologi": ["Kawasan industri"],
+      "rules": [
+        "KawasanIndustri adalah subclass dari SumberSampah."
+      ]
+    },
+    {
+      "id": "C-42",
+      "nama_owl": "KawasanKhusus",
+      "label": "kawasan khusus",
+      "terminologi": ["Kawasan khusus"],
+      "rules": [
+        "KawasanKhusus adalah subclass dari SumberSampah."
+      ]
+    },
+    {
+      "id": "C-43",
+      "nama_owl": "FasilitasUmum",
+      "label": "fasilitas umum",
+      "terminologi": ["Fasilitas umum"],
+      "rules": [
+        "FasilitasUmum adalah subclass dari SumberSampah."
+      ]
+    },
+    {
+      "id": "C-44",
+      "nama_owl": "FasilitasSosial",
+      "label": "fasilitas sosial",
+      "terminologi": ["Fasilitas sosial"],
+      "rules": [
+        "FasilitasSosial adalah subclass dari SumberSampah."
+      ]
+    },
+    {
+      "id": "C-45",
+      "nama_owl": "FasilitasLainnya",
+      "label": "fasilitas lainnya",
+      "terminologi": ["Fasilitas lainnya"],
+      "rules": [
+        "FasilitasLainnya adalah subclass dari SumberSampah."
+      ]
+    }
+  ],
+  "object_property": [
+    {
+      "id": "OP-1",
+      "nama_owl": "berasalDari",
+      "label": "berasal dari",
+      "terminologi": ["berasal dari"],
+      "rules": [
+        "Domain dari berasalDari adalah Sampah.",
+        "Range dari berasalDari adalah SumberSampah."
+      ]
+    },
+    {
+      "id": "OP-2",
+      "nama_owl": "ditampungDalam",
+      "label": "ditampung dalam",
+      "terminologi": ["ditampung dalam"],
+      "rules": [
+        "Domain dari ditampungDalam adalah Sampah.",
+        "Range dari ditampungDalam adalah WadahSampah.",
+        "ditampungDalam adalah functional property."
+      ]
+    },
+    {
+      "id": "OP-3",
+      "nama_owl": "melakukan",
+      "label": "melakukan",
+      "terminologi": ["dilakukan oleh"],
+      "rules": [
+        "Domain dari melakukan adalah gabungan Orang dan PemerintahKabupatenKota.",
+        "Range dari melakukan adalah PengelolaanSampah."
+      ]
+    },
+    {
+      "id": "OP-4",
+      "nama_owl": "dilakukanOleh",
+      "label": "dilakukan oleh",
+      "terminologi": ["dilakukan oleh"],
+      "rules": [
+        "dilakukanOleh adalah inverse dari melakukan.",
+        "Domain dari dilakukanOleh adalah PengelolaanSampah.",
+        "Range dari dilakukanOleh adalah gabungan Orang dan PemerintahKabupatenKota."
+      ]
+    },
+    {
+      "id": "OP-5",
+      "nama_owl": "menyediakan",
+      "label": "menyediakan",
+      "terminologi": ["menyediakan"],
+      "rules": [
+        "Domain dari menyediakan adalah gabungan Orang dan PemerintahKabupatenKota.",
+        "Range dari menyediakan adalah gabungan FasilitasPengelolaanSampah dan AlatPengumpul."
+      ]
+    },
+    {
+      "id": "OP-6",
+      "nama_owl": "tempatDilaksanakannya",
+      "label": "tempat dilaksanakannya",
+      "terminologi": ["dilaksanakan di"],
+      "rules": [
+        "Domain dari tempatDilaksanakannya adalah FasilitasPengelolaanSampah.",
+        "Range dari tempatDilaksanakannya adalah PengelolaanSampah."
+      ]
+    },
+    {
+      "id": "OP-7",
+      "nama_owl": "dilaksanakanDi",
+      "label": "dilaksanakan di",
+      "terminologi": ["dilaksanakan di"],
+      "rules": [
+        "dilaksanakanDi adalah inverse dari tempatDilaksanakannya.",
+        "Domain dari dilaksanakanDi adalah PengelolaanSampah.",
+        "Range dari dilaksanakanDi adalah FasilitasPengelolaanSampah."
+      ]
+    },
+    {
+      "id": "OP-8",
+      "nama_owl": "diangkutKe",
+      "label": "diangkut ke",
+      "terminologi": ["diangkut ke"],
+      "rules": [
+        "Domain dari diangkutKe adalah FasilitasPengelolaanSampah.",
+        "Range dari diangkutKe adalah FasilitasPengelolaanSampah.",
+        "diangkutKe adalah asymmetric property."
+      ]
+    },
+    {
+      "id": "OP-9",
+      "nama_owl": "diolahDengan",
+      "label": "diolah dengan",
+      "terminologi": ["diolah dengan"],
+      "rules": [
+        "Domain dari diolahDengan adalah Sampah.",
+        "Range dari diolahDengan adalah Pengolahan."
+      ]
+    },
+    {
+      "id": "OP-10",
+      "nama_owl": "ditimbunDi",
+      "label": "ditimbun di",
+      "terminologi": ["ditimbun di"],
+      "rules": [
+        "Domain dari ditimbunDi adalah Sampah.",
+        "Range dari ditimbunDi adalah TempatPemrosesanAkhir."
+      ]
+    },
+    {
+      "id": "OP-11",
+      "nama_owl": "menggunakanMetode",
+      "label": "menggunakan metode",
+      "terminologi": ["menggunakan metode"],
+      "rules": [
+        "Domain dari menggunakanMetode adalah TempatPemrosesanAkhir.",
+        "Range dari menggunakanMetode adalah MetodePemrosesanAkhir."
+      ]
+    },
+    {
+      "id": "OP-12",
+      "nama_owl": "menghasilkan",
+      "label": "menghasilkan",
+      "terminologi": ["berasal dari"],
+      "rules": [
+        "menghasilkan adalah inverse dari berasalDari.",
+        "Domain dari menghasilkan adalah SumberSampah.",
+        "Range dari menghasilkan adalah Sampah."
+      ]
+    },
+    {
+      "id": "OP-13",
+      "nama_owl": "menerimaSampahDari",
+      "label": "menerima sampah dari",
+      "terminologi": ["diangkut ke"],
+      "rules": [
+        "menerimaSampahDari adalah inverse dari diangkutKe.",
+        "Domain dari menerimaSampahDari adalah FasilitasPengelolaanSampah.",
+        "Range dari menerimaSampahDari adalah FasilitasPengelolaanSampah."
+      ]
+    },
+    {
+      "id": "OP-14",
+      "nama_owl": "mengolah",
+      "label": "mengolah",
+      "terminologi": ["diolah dengan"],
+      "rules": [
+        "mengolah adalah inverse dari diolahDengan.",
+        "Domain dari mengolah adalah Pengolahan.",
+        "Range dari mengolah adalah Sampah."
+      ]
+    },
+    {
+      "id": "OP-15",
+      "nama_owl": "menampung",
+      "label": "menampung",
+      "terminologi": ["ditampung dalam"],
+      "rules": [
+        "menampung adalah inverse dari ditampungDalam.",
+        "Domain dari menampung adalah WadahSampah.",
+        "Range dari menampung adalah Sampah."
+      ]
+    },
+    {
+      "id": "OP-16",
+      "nama_owl": "menimbun",
+      "label": "menimbun",
+      "terminologi": ["ditimbun di"],
+      "rules": [
+        "menimbun adalah inverse dari ditimbunDi.",
+        "Domain dari menimbun adalah TempatPemrosesanAkhir.",
+        "Range dari menimbun adalah Sampah."
+      ]
+    },
+    {
+      "id": "OP-17",
+      "nama_owl": "digunakanDi",
+      "label": "digunakan di",
+      "terminologi": ["menggunakan metode"],
+      "rules": [
+        "digunakanDi adalah inverse dari menggunakanMetode.",
+        "Domain dari digunakanDi adalah MetodePemrosesanAkhir.",
+        "Range dari digunakanDi adalah TempatPemrosesanAkhir."
+      ]
+    },
+    {
+      "id": "OP-18",
+      "nama_owl": "disediakanOleh",
+      "label": "disediakan oleh",
+      "terminologi": ["menyediakan"],
+      "rules": [
+        "disediakanOleh adalah inverse dari menyediakan.",
+        "Domain dari disediakanOleh adalah gabungan AlatPengumpul dan FasilitasPengelolaanSampah.",
+        "Range dari disediakanOleh adalah gabungan Orang dan PemerintahKabupatenKota."
+      ]
+    }
+  ],
+  "data_property": [
+    {
+      "id": "DP-1",
+      "nama_owl": "labelWadah",
+      "label": "label wadah",
+      "terminologi": ["label"],
+      "rules": [
+        "Domain dari labelWadah adalah WadahSampah.",
+        "Range dari labelWadah adalah xsd:string.",
+        "labelWadah adalah functional property."
+      ]
+    },
+    {
+      "id": "DP-2",
+      "nama_owl": "warnaWadah",
+      "label": "warna wadah",
+      "terminologi": ["warna wadah"],
+      "rules": [
+        "Domain dari warnaWadah adalah WadahSampah.",
+        "Range dari warnaWadah adalah xsd:string.",
+        "warnaWadah adalah functional property."
+      ]
+    },
+    {
+      "id": "DP-3",
+      "nama_owl": "luasMinimum",
+      "label": "luas minimum (m2)",
+      "terminologi": ["luas"],
+      "rules": [
+        "Domain dari luasMinimum adalah FasilitasPengelolaanSampah.",
+        "Range dari luasMinimum adalah xsd:decimal dalam satuan m2.",
+        "luasMinimum adalah functional property."
+      ]
+    },
+    {
+      "id": "DP-4",
+      "nama_owl": "luasMaksimum",
+      "label": "luas maksimum (m2)",
+      "terminologi": ["luas"],
+      "rules": [
+        "Domain dari luasMaksimum adalah FasilitasPengelolaanSampah.",
+        "Range dari luasMaksimum adalah xsd:decimal dalam satuan m2.",
+        "luasMaksimum adalah functional property."
+      ]
+    },
+    {
+      "id": "DP-5",
+      "nama_owl": "radiusPelayananMaksimum",
+      "label": "radius pelayanan maksimum (m)",
+      "terminologi": ["jarak"],
+      "rules": [
+        "Domain dari radiusPelayananMaksimum adalah FasilitasPengelolaanSampah.",
+        "Range dari radiusPelayananMaksimum adalah xsd:decimal dalam satuan meter.",
+        "radiusPelayananMaksimum adalah functional property."
+      ]
+    },
+    {
+      "id": "DP-6",
+      "nama_owl": "frekuensiPenutupanTanah",
+      "label": "frekuensi penutupan tanah (hari)",
+      "terminologi": ["frekuensi penutupan tanah"],
+      "rules": [
+        "Domain dari frekuensiPenutupanTanah adalah MetodePemrosesanAkhir.",
+        "Range dari frekuensiPenutupanTanah adalah xsd:integer yang menyatakan selang maksimum penutupan tanah dalam hari.",
+        "frekuensiPenutupanTanah adalah functional property."
+      ]
+    },
+    {
+      "id": "DP-7",
+      "nama_owl": "sesuaiKetentuan",
+      "label": "sesuai ketentuan",
+      "terminologi": ["Penimbunan terbuka"],
+      "rules": [
+        "Domain dari sesuaiKetentuan adalah MetodePemrosesanAkhir.",
+        "Range dari sesuaiKetentuan adalah xsd:boolean bernilai true jika metode termasuk metode pemrosesan akhir menurut ketentuan.",
+        "sesuaiKetentuan adalah functional property."
+      ]
+    },
+    {
+      "id": "DP-8",
+      "nama_owl": "provinsi",
+      "label": "provinsi",
+      "terminologi": [],
+      "sumber_data": "sipsn_statistik_pengelolaan_sampah.csv kolom provinsi",
+      "rules": [
+        "Domain dari provinsi adalah PemerintahKabupatenKota.",
+        "Range dari provinsi adalah xsd:string.",
+        "provinsi adalah functional property."
+      ]
+    },
+    {
+      "id": "DP-9",
+      "nama_owl": "timbulanSampah",
+      "label": "timbulan sampah (ton/hari)",
+      "terminologi": ["Timbulan sampah"],
+      "sumber_data": "sipsn_statistik_pengelolaan_sampah.csv kolom timbulan_tpd",
+      "rules": [
+        "Domain dari timbulanSampah adalah PemerintahKabupatenKota.",
+        "Range dari timbulanSampah adalah xsd:decimal dalam satuan ton per hari untuk wilayah layanannya.",
+        "timbulanSampah adalah functional property."
+      ]
+    },
+    {
+      "id": "DP-10",
+      "nama_owl": "persentaseSampahTerkelola",
+      "label": "persentase sampah terkelola (%)",
+      "terminologi": [],
+      "sumber_data": "sipsn_statistik_pengelolaan_sampah.csv kolom persen_terkelola",
+      "rules": [
+        "Domain dari persentaseSampahTerkelola adalah PemerintahKabupatenKota.",
+        "Range dari persentaseSampahTerkelola adalah xsd:decimal dalam persen.",
+        "persentaseSampahTerkelola adalah functional property."
+      ]
+    },
+    {
+      "id": "DP-11",
+      "nama_owl": "kecamatan",
+      "label": "kecamatan",
+      "terminologi": [],
+      "sumber_data": "probolinggo_tps_2022.csv kolom kecamatan_lokasi",
+      "rules": [
+        "Domain dari kecamatan adalah FasilitasPengelolaanSampah.",
+        "Range dari kecamatan adalah xsd:string.",
+        "kecamatan adalah functional property."
+      ]
+    },
+    {
+      "id": "DP-12",
+      "nama_owl": "jumlahKontainer",
+      "label": "jumlah kontainer",
+      "terminologi": ["Kontainer"],
+      "sumber_data": "probolinggo_tps_2022.csv kolom jumlah_kontainer",
+      "rules": [
+        "Domain dari jumlahKontainer adalah FasilitasPengelolaanSampah.",
+        "Range dari jumlahKontainer adalah xsd:integer.",
+        "jumlahKontainer adalah functional property."
+      ]
+    }
+  ],
+  "individual": [
+    {
+      "id": "I-1",
+      "nama_owl": "WadahSampahB3",
+      "label": "wadah sampah B3",
+      "terminologi": ["Wadah sampah", "label", "warna wadah"],
+      "rules": [
+        "Bertipe WadahSampah.",
+        "labelWadah bernilai 'SAMPAH B3'.",
+        "warnaWadah bernilai 'merah'."
+      ]
+    },
+    {
+      "id": "I-2",
+      "nama_owl": "WadahSampahOrganik",
+      "label": "wadah sampah organik",
+      "terminologi": ["Wadah sampah", "label", "warna wadah"],
+      "rules": [
+        "Bertipe WadahSampah.",
+        "labelWadah bernilai 'SAMPAH ORGANIK'.",
+        "warnaWadah bernilai 'hijau'."
+      ]
+    },
+    {
+      "id": "I-3",
+      "nama_owl": "WadahSampahGunaUlang",
+      "label": "wadah sampah guna ulang",
+      "terminologi": ["Wadah sampah", "label", "warna wadah"],
+      "rules": [
+        "Bertipe WadahSampah.",
+        "labelWadah bernilai 'SAMPAH GUNA ULANG'.",
+        "warnaWadah bernilai 'kuning'."
+      ]
+    },
+    {
+      "id": "I-4",
+      "nama_owl": "WadahSampahDaurUlang",
+      "label": "wadah sampah daur ulang",
+      "terminologi": ["Wadah sampah", "label", "warna wadah"],
+      "rules": [
+        "Bertipe WadahSampah.",
+        "labelWadah bernilai 'SAMPAH DAUR ULANG'.",
+        "warnaWadah bernilai 'biru'."
+      ]
+    },
+    {
+      "id": "I-5",
+      "nama_owl": "WadahResidu",
+      "label": "wadah residu",
+      "terminologi": ["Wadah sampah", "label", "warna wadah"],
+      "rules": [
+        "Bertipe WadahSampah.",
+        "labelWadah bernilai 'RESIDU'.",
+        "warnaWadah bernilai 'abu-abu'."
+      ]
+    },
+    {
+      "id": "I-6",
+      "nama_owl": "KemasanObatSerangga",
+      "label": "kemasan obat serangga",
+      "terminologi": ["Kemasan obat serangga"],
+      "rules": [
+        "Bertipe SampahB3."
+      ]
+    },
+    {
+      "id": "I-7",
+      "nama_owl": "KemasanOli",
+      "label": "kemasan oli",
+      "terminologi": ["Kemasan oli"],
+      "rules": [
+        "Bertipe SampahB3."
+      ]
+    },
+    {
+      "id": "I-8",
+      "nama_owl": "KemasanObatObatan",
+      "label": "kemasan obat-obatan",
+      "terminologi": ["Kemasan obat-obatan"],
+      "rules": [
+        "Bertipe SampahB3."
+      ]
+    },
+    {
+      "id": "I-9",
+      "nama_owl": "ObatObatanKadaluarsa",
+      "label": "obat-obatan kadaluarsa",
+      "terminologi": ["Obat-obatan kadaluarsa"],
+      "rules": [
+        "Bertipe SampahB3."
+      ]
+    },
+    {
+      "id": "I-10",
+      "nama_owl": "PeralatanListrik",
+      "label": "peralatan listrik",
+      "terminologi": ["Peralatan listrik"],
+      "rules": [
+        "Bertipe SampahB3."
+      ]
+    },
+    {
+      "id": "I-11",
+      "nama_owl": "PeralatanElektronikRumahTangga",
+      "label": "peralatan elektronik rumah tangga",
+      "terminologi": ["Peralatan elektronik rumah tangga"],
+      "rules": [
+        "Bertipe SampahB3."
+      ]
+    },
+    {
+      "id": "I-12",
+      "nama_owl": "SampahMakanan",
+      "label": "sampah makanan",
+      "terminologi": ["Sampah makanan"],
+      "rules": [
+        "Bertipe SampahMudahTerurai."
+      ]
+    },
+    {
+      "id": "I-13",
+      "nama_owl": "Serasah",
+      "label": "serasah",
+      "terminologi": ["Serasah"],
+      "rules": [
+        "Bertipe SampahMudahTerurai."
+      ]
+    },
+    {
+      "id": "I-14",
+      "nama_owl": "KertasKardus",
+      "label": "kertas kardus",
+      "terminologi": ["Kertas kardus"],
+      "rules": [
+        "Bertipe SampahDapatDigunakanKembali."
+      ]
+    },
+    {
+      "id": "I-15",
+      "nama_owl": "BotolMinuman",
+      "label": "botol minuman",
+      "terminologi": ["Botol minuman"],
+      "rules": [
+        "Bertipe SampahDapatDigunakanKembali."
+      ]
+    },
+    {
+      "id": "I-16",
+      "nama_owl": "Kaleng",
+      "label": "kaleng",
+      "terminologi": ["Kaleng"],
+      "rules": [
+        "Bertipe SampahDapatDigunakanKembali."
+      ]
+    },
+    {
+      "id": "I-17",
+      "nama_owl": "SisaKain",
+      "label": "sisa kain",
+      "terminologi": ["Sisa kain"],
+      "rules": [
+        "Bertipe SampahDapatDidaurUlang."
+      ]
+    },
+    {
+      "id": "I-18",
+      "nama_owl": "Plastik",
+      "label": "plastik",
+      "terminologi": ["Plastik"],
+      "rules": [
+        "Bertipe SampahDapatDidaurUlang."
+      ]
+    },
+    {
+      "id": "I-19",
+      "nama_owl": "Kertas",
+      "label": "kertas",
+      "terminologi": ["Kertas"],
+      "rules": [
+        "Bertipe SampahDapatDidaurUlang."
+      ]
+    },
+    {
+      "id": "I-20",
+      "nama_owl": "Kaca",
+      "label": "kaca",
+      "terminologi": ["Kaca"],
+      "rules": [
+        "Bertipe SampahDapatDidaurUlang."
+      ]
+    },
+    {
+      "id": "I-21",
+      "nama_owl": "MetodeLahanUrugTerkendali",
+      "label": "metode lahan urug terkendali",
+      "terminologi": ["Metode lahan urug terkendali"],
+      "rules": [
+        "Bertipe MetodePemrosesanAkhir.",
+        "frekuensiPenutupanTanah bernilai 7.",
+        "sesuaiKetentuan bernilai true."
+      ]
+    },
+    {
+      "id": "I-22",
+      "nama_owl": "MetodeLahanUrugSaniter",
+      "label": "metode lahan urug saniter",
+      "terminologi": ["Metode lahan urug saniter"],
+      "rules": [
+        "Bertipe MetodePemrosesanAkhir.",
+        "frekuensiPenutupanTanah bernilai 1.",
+        "sesuaiKetentuan bernilai true."
+      ]
+    },
+    {
+      "id": "I-23",
+      "nama_owl": "TeknologiRamahLingkungan",
+      "label": "teknologi ramah lingkungan",
+      "terminologi": ["Teknologi ramah lingkungan"],
+      "rules": [
+        "Bertipe MetodePemrosesanAkhir.",
+        "sesuaiKetentuan bernilai true."
+      ]
+    },
+    {
+      "id": "I-24",
+      "nama_owl": "MetodePenimbunanTerbuka",
+      "label": "penimbunan terbuka (open dumping)",
+      "terminologi": ["Penimbunan terbuka"],
+      "rules": [
+        "Bertipe MetodePemrosesanAkhir.",
+        "sesuaiKetentuan bernilai false."
+      ]
+    }
+  ],
+  "catatan_versi": [
+    "Versi B adalah hasil audit Class dan individu dari versi A.",
+    "Jenis kegiatan pengolahan dan kategori sumber sampah menjadi Class karena keduanya kategori yang dapat memiliki banyak anggota.",
+    "Wadah sampah, contoh barang sampah, dan metode pemrosesan akhir tetap individu karena berperan sebagai nilai rujukan.",
+    "Individu MetodePenimbunanTerbuka dan Data Property berlabel sumber_data ditambahkan untuk menampung dataset di folder data.",
+    "Kolom terminologi merujuk ke versi_b/terminologi_reduced.json.",
+    "Perbaikan hasil OOPS! (P11, P13, P20) dicatat di versi_b/oops_pitfall.md."
+  ]
+}
