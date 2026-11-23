@@ -1,0 +1,395 @@
+@base <http://itb.ac.id/ontology/kelompok7/sampah/individu/> .
+@prefix sch: <http://itb.ac.id/ontology/kelompok7/sampah/scheme#> .
+@prefix ind: <http://itb.ac.id/ontology/kelompok7/sampah/individu/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ind:TPS_Probolinggo_1_PasarLamaPaiton a sch:TempatPenampunganSementara;
+  rdfs:label "Pasar Lama Paiton";
+  sch:kecamatan "Kecamatan Paiton ";
+  sch:jumlahKontainer 1 .
+
+ind:KabupatenProbolinggo sch:menyediaakan ind:TPS_Probolinggo_1_PasarLamaPaiton, ind:TPS_Probolinggo_2_DepanSPBURanduMerak,
+    ind:TPS_Probolinggo_3_DepoMakamPahlawan, ind:TPS_Probolinggo_4_PasarKebunAgung, ind:TPS_Probolinggo_5_SPBUKebonagung,
+    ind:TPS_Probolinggo_6_PasarKraksaanWetan, ind:TPS_Probolinggo_7_DekatMakam, ind:TPS_Probolinggo_8_RilTimurSungaiKapuran,
+    ind:TPS_Probolinggo_9_Sidopekso, ind:TPS_Probolinggo_10_DepanPRSampoerna, ind:TPS_Probolinggo_11_DepanMakamUmum,
+    ind:TPS_Probolinggo_12_SampingYayasanYatimPiatu, ind:TPS_Probolinggo_13_SarangBurung,
+    ind:TPS_Probolinggo_14_PertigaanPatokan, ind:TPS_Probolinggo_15_DesaKalibuntu, ind:TPS_Probolinggo_16_PasarSemampir,
+    ind:TPS_Probolinggo_17_DepanHSipul, ind:TPS_Probolinggo_18_DepanRumahKades, ind:TPS_Probolinggo_19_DepanPAUD,
+    ind:TPS_Probolinggo_20_PerempatanBulu, ind:TPS_Probolinggo_21_KuburanSidomukti, ind:TPS_Probolinggo_22_Dekatpencucian,
+    ind:TPS_Probolinggo_23_PonpesSAQO, ind:TPS_Probolinggo_24_DesaWangkal, ind:TPS_Probolinggo_25_PasarLamaMaron,
+    ind:TPS_Probolinggo_26_PekalenDam8, ind:TPS_Probolinggo_27_SelatanPPZahaGenggong,
+    ind:TPS_Probolinggo_28_DekatMTSNKaranggeger, ind:TPS_Probolinggo_29_TimurKSUDwiRejeki,
+    ind:TPS_Probolinggo_30_DepanPabrikKayu, ind:TPS_Probolinggo_31_UtaraSDNKarangpranti,
+    ind:TPS_Probolinggo_32_PuskesmasGending, ind:TPS_Probolinggo_33_BaratIndomaret, ind:TPS_Probolinggo_34_TimurPabrikTahu,
+    ind:TPS_Probolinggo_35_PomBensinMaroko, ind:TPS_Probolinggo_36_DepanPondok, ind:TPS_Probolinggo_37_DesaDringuLingkarUtara,
+    ind:TPS_Probolinggo_38_DesaKalisalam, ind:TPS_Probolinggo_39_DepanRinjani, ind:TPS_Probolinggo_40_DepanKantorDiklat,
+    ind:TPS_Probolinggo_41_PasarDringu, ind:TPS_Probolinggo_42_RSUWonolangan, ind:TPS_Probolinggo_43_PerumKalirejo,
+    ind:TPS_Probolinggo_44_DesaPabeanPramuka, ind:TPS_Probolinggo_45_RumahDinasBupati,
+    ind:TPS_Probolinggo_46_RumahDinasWakilBupati, ind:TPS_Probolinggo_47_KecamatanLeces,
+    ind:TPS_Probolinggo_48_DepoPasarLeces, ind:TPS_Probolinggo_49_TerminalJorongan, ind:TPS_Probolinggo_50_Timurkantordesa,
+    ind:TPS_Probolinggo_51_DepanSMPNSumberbulu, ind:TPS_Probolinggo_52_JalankeJorongan,
+    ind:TPS_Probolinggo_53_TimurJembatanJorongan, ind:TPS_Probolinggo_54_BatasKotaProbolinggo,
+    ind:TPS_Probolinggo_55_DepanPomBanjarsari, ind:TPS_Probolinggo_56_PasarTongas, ind:TPS_Probolinggo_57_DepanRSUTongas,
+    ind:TPS_Probolinggo_58_PasarSukapura, ind:TPS_Probolinggo_59_DepanPombensin, ind:TPS_Probolinggo_60_DepanKantorPos,
+    ind:TPS_Probolinggo_61_DepanSMAN1Sukapura, ind:TPS_Probolinggo_62_RestAreaSukapura,
+    ind:TPS_Probolinggo_63_DesaWonotoro, ind:TPS_Probolinggo_64_HotelBanana, ind:TPS_Probolinggo_65_CemaraIndah,
+    ind:TPS_Probolinggo_66_LavaView, ind:TPS_Probolinggo_67_CafLava, ind:TPS_Probolinggo_68_BaratLavaView,
+    ind:TPS_Probolinggo_69_TamanNasional, ind:TPS_Probolinggo_70_Lumbang, ind:TPS_Probolinggo_71_DesaBantaran,
+    ind:TPS_Probolinggo_72_PPUmmulQuro .
+
+ind:TPS_Probolinggo_2_DepanSPBURanduMerak a sch:TempatPenampunganSementara;
+  rdfs:label "Depan SPBU Randu Merak";
+  sch:kecamatan "Kecamatan Paiton ";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_3_DepoMakamPahlawan a sch:TempatPenampunganSementara;
+  rdfs:label "Depo Makam Pahlawan";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_4_PasarKebunAgung a sch:TempatPenampunganSementara;
+  rdfs:label "Pasar Kebun Agung";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_5_SPBUKebonagung a sch:TempatPenampunganSementara;
+  rdfs:label "SPBU Kebonagung";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_6_PasarKraksaanWetan a sch:TempatPenampunganSementara;
+  rdfs:label "Pasar Kraksaan Wetan";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_7_DekatMakam a sch:TempatPenampunganSementara;
+  rdfs:label "Dekat Makam";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_8_RilTimurSungaiKapuran a sch:TempatPenampunganSementara;
+  rdfs:label "Ril Timur Sungai/ Kapuran";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_9_Sidopekso a sch:TempatPenampunganSementara;
+  rdfs:label "Sidopekso";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_10_DepanPRSampoerna a sch:TempatPenampunganSementara;
+  rdfs:label "Depan PR. Sampoerna";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_11_DepanMakamUmum a sch:TempatPenampunganSementara;
+  rdfs:label "Depan Makam Umum";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_12_SampingYayasanYatimPiatu a sch:TempatPenampunganSementara;
+  rdfs:label "Samping Yayasan Yatim Piatu";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_13_SarangBurung a sch:TempatPenampunganSementara;
+  rdfs:label "Sarang Burung";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_14_PertigaanPatokan a sch:TempatPenampunganSementara;
+  rdfs:label "Pertigaan Patokan";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_15_DesaKalibuntu a sch:TempatPenampunganSementara;
+  rdfs:label "Desa Kalibuntu";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_16_PasarSemampir a sch:TempatPenampunganSementara;
+  rdfs:label "Pasar Semampir";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_17_DepanHSipul a sch:TempatPenampunganSementara;
+  rdfs:label "Depan H. Sipul";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_18_DepanRumahKades a sch:TempatPenampunganSementara;
+  rdfs:label "Depan Rumah Kades";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_19_DepanPAUD a sch:TempatPenampunganSementara;
+  rdfs:label "Depan PAUD";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_20_PerempatanBulu a sch:TempatPenampunganSementara;
+  rdfs:label "Perempatan Bulu";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_21_KuburanSidomukti a sch:TempatPenampunganSementara;
+  rdfs:label "Kuburan Sidomukti";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_22_Dekatpencucian a sch:TempatPenampunganSementara;
+  rdfs:label "Dekat pencucian";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_23_PonpesSAQO a sch:TempatPenampunganSementara;
+  rdfs:label "Ponpes SAQO";
+  sch:kecamatan "Kecamatan Kraksaan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_24_DesaWangkal a sch:TempatPenampunganSementara;
+  rdfs:label "Desa Wangkal";
+  sch:kecamatan "Kecamatan Gading";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_25_PasarLamaMaron a sch:TempatPenampunganSementara;
+  rdfs:label "Pasar Lama Maron";
+  sch:kecamatan "Kecamatan Maron ";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_26_PekalenDam8 a sch:TempatPenampunganSementara;
+  rdfs:label "Pekalen/ Dam 8";
+  sch:kecamatan "Kecamatan Maron ";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_27_SelatanPPZahaGenggong a sch:TempatPenampunganSementara;
+  rdfs:label "Selatan PP Zaha Genggong";
+  sch:kecamatan "Kecamatan Pajarakan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_28_DekatMTSNKaranggeger a sch:TempatPenampunganSementara;
+  rdfs:label "Dekat MTSN Karanggeger";
+  sch:kecamatan "Kecamatan Pajarakan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_29_TimurKSUDwiRejeki a sch:TempatPenampunganSementara;
+  rdfs:label "Timur KSU. Dwi Rejeki";
+  sch:kecamatan "Kecamatan Pajarakan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_30_DepanPabrikKayu a sch:TempatPenampunganSementara;
+  rdfs:label "Depan Pabrik Kayu";
+  sch:kecamatan "Kecamatan Pajarakan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_31_UtaraSDNKarangpranti a sch:TempatPenampunganSementara;
+  rdfs:label "Utara SDN Karangpranti";
+  sch:kecamatan "Kecamatan Pajarakan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_32_PuskesmasGending a sch:TempatPenampunganSementara;
+  rdfs:label "Puskesmas Gending";
+  sch:kecamatan "Kecamatan Gending ";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_33_BaratIndomaret a sch:TempatPenampunganSementara;
+  rdfs:label "Barat Indomaret";
+  sch:kecamatan "Kecamatan Gending ";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_34_TimurPabrikTahu a sch:TempatPenampunganSementara;
+  rdfs:label "Timur Pabrik Tahu";
+  sch:kecamatan "Kecamatan Gending ";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_35_PomBensinMaroko a sch:TempatPenampunganSementara;
+  rdfs:label "Pom Bensin Maroko";
+  sch:kecamatan "Kecamatan Gending ";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_36_DepanPondok a sch:TempatPenampunganSementara;
+  rdfs:label "Depan Pondok";
+  sch:kecamatan "Kecamatan Gending ";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_37_DesaDringuLingkarUtara a sch:TempatPenampunganSementara;
+  rdfs:label "Desa Dringu Lingkar Utara";
+  sch:kecamatan "Kecamatan Dringu";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_38_DesaKalisalam a sch:TempatPenampunganSementara;
+  rdfs:label "Desa Kalisalam";
+  sch:kecamatan "Kecamatan Dringu";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_39_DepanRinjani a sch:TempatPenampunganSementara;
+  rdfs:label "Depan Rinjani";
+  sch:kecamatan "Kecamatan Dringu";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_40_DepanKantorDiklat a sch:TempatPenampunganSementara;
+  rdfs:label "Depan Kantor Diklat";
+  sch:kecamatan "Kecamatan Dringu";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_41_PasarDringu a sch:TempatPenampunganSementara;
+  rdfs:label "Pasar Dringu";
+  sch:kecamatan "Kecamatan Dringu";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_42_RSUWonolangan a sch:TempatPenampunganSementara;
+  rdfs:label "RSU Wonolangan";
+  sch:kecamatan "Kecamatan Dringu";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_43_PerumKalirejo a sch:TempatPenampunganSementara;
+  rdfs:label "Perum Kalirejo";
+  sch:kecamatan "Kecamatan Dringu";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_44_DesaPabeanPramuka a sch:TempatPenampunganSementara;
+  rdfs:label "Desa Pabean (Pramuka)";
+  sch:kecamatan "Kecamatan Dringu";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_45_RumahDinasBupati a sch:TempatPenampunganSementara;
+  rdfs:label "Rumah Dinas Bupati";
+  sch:kecamatan "Kecamatan Dringu";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_46_RumahDinasWakilBupati a sch:TempatPenampunganSementara;
+  rdfs:label "Rumah Dinas Wakil Bupati";
+  sch:kecamatan "Kecamatan Dringu";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_47_KecamatanLeces a sch:TempatPenampunganSementara;
+  rdfs:label "Kecamatan Leces";
+  sch:kecamatan "Kecamatan Leces";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_48_DepoPasarLeces a sch:TempatPenampunganSementara;
+  rdfs:label "Depo Pasar Leces";
+  sch:kecamatan "Kecamatan Leces";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_49_TerminalJorongan a sch:TempatPenampunganSementara;
+  rdfs:label "Terminal Jorongan";
+  sch:kecamatan "Kecamatan Leces";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_50_Timurkantordesa a sch:TempatPenampunganSementara;
+  rdfs:label "Timur kantor desa ";
+  sch:kecamatan "Kecamatan Leces";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_51_DepanSMPNSumberbulu a sch:TempatPenampunganSementara;
+  rdfs:label "Depan SMPN Sumberbulu";
+  sch:kecamatan "Kecamatan Tegalsiwalan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_52_JalankeJorongan a sch:TempatPenampunganSementara;
+  rdfs:label "Jalan ke Jorongan";
+  sch:kecamatan "Kecamatan Tegalsiwalan";
+  sch:jumlahKontainer 2 .
+
+ind:TPS_Probolinggo_53_TimurJembatanJorongan a sch:TempatPenampunganSementara;
+  rdfs:label "Timur Jembatan Jorongan";
+  sch:kecamatan "Kecamatan Tegalsiwalan";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_54_BatasKotaProbolinggo a sch:TempatPenampunganSementara;
+  rdfs:label "Batas Kota Probolinggo";
+  sch:kecamatan "Kecamatan Sumberasih";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_55_DepanPomBanjarsari a sch:TempatPenampunganSementara;
+  rdfs:label "Depan Pom Banjarsari";
+  sch:kecamatan "Kecamatan Sumberasih";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_56_PasarTongas a sch:TempatPenampunganSementara;
+  rdfs:label "Pasar Tongas";
+  sch:kecamatan "Kecamatan Tongas";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_57_DepanRSUTongas a sch:TempatPenampunganSementara;
+  rdfs:label "Depan RSU Tongas";
+  sch:kecamatan "Kecamatan Tongas";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_58_PasarSukapura a sch:TempatPenampunganSementara;
+  rdfs:label "Pasar Sukapura";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_59_DepanPombensin a sch:TempatPenampunganSementara;
+  rdfs:label "Depan Pom bensin";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_60_DepanKantorPos a sch:TempatPenampunganSementara;
+  rdfs:label "Depan Kantor Pos";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_61_DepanSMAN1Sukapura a sch:TempatPenampunganSementara;
+  rdfs:label "Depan SMAN 1 Sukapura";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_62_RestAreaSukapura a sch:TempatPenampunganSementara;
+  rdfs:label "Rest Area Sukapura";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_63_DesaWonotoro a sch:TempatPenampunganSementara;
+  rdfs:label "Desa Wonotoro";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_64_HotelBanana a sch:TempatPenampunganSementara;
+  rdfs:label "Hotel Banana";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_65_CemaraIndah a sch:TempatPenampunganSementara;
+  rdfs:label "Cemara Indah";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_66_LavaView a sch:TempatPenampunganSementara;
+  rdfs:label "Lava View";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_67_CafLava a sch:TempatPenampunganSementara;
+  rdfs:label "Caf� Lava";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_68_BaratLavaView a sch:TempatPenampunganSementara;
+  rdfs:label "Barat Lava View";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_69_TamanNasional a sch:TempatPenampunganSementara;
+  rdfs:label "Taman Nasional";
+  sch:kecamatan "Kecamatan Sukapura";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_70_Lumbang a sch:TempatPenampunganSementara;
+  rdfs:label "Lumbang";
+  sch:kecamatan "Kecamatan Lumbang";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_71_DesaBantaran a sch:TempatPenampunganSementara;
+  rdfs:label "Desa Bantaran";
+  sch:kecamatan "Kecamatan Bantaran";
+  sch:jumlahKontainer 1 .
+
+ind:TPS_Probolinggo_72_PPUmmulQuro a sch:TempatPenampunganSementara;
+  rdfs:label "PP Ummul Quro";
+  sch:kecamatan "Kecamatan Bantaran";
+  sch:jumlahKontainer 1 .

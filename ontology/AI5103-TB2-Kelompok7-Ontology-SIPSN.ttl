@@ -1,0 +1,4766 @@
+@base <http://itb.ac.id/ontology/kelompok7/sampah/individu/> .
+@prefix sch: <http://itb.ac.id/ontology/kelompok7/sampah/scheme#> .
+@prefix ind: <http://itb.ac.id/ontology/kelompok7/sampah/individu/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ind:KabupatenBogor a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bogor";
+  sch:timbulanSampah 2784.0;
+  sch:persentaseSampahTerkelola 22.1;
+  sch:menyediakan ind:TPA_KabupatenBogor .
+
+ind:TPA_KabupatenBogor a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bogor;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTangerang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tangerang";
+  sch:timbulanSampah 2663.0;
+  sch:persentaseSampahTerkelola 4.38;
+  sch:menyediakan ind:TPA_KabupatenTangerang .
+
+ind:TPA_KabupatenTangerang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tangerang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaJakartaTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Jakarta Timur";
+  sch:timbulanSampah 2455.0;
+  sch:persentaseSampahTerkelola 16.28;
+  sch:menyediakan ind:TPA_KotaJakartaTimur .
+
+ind:TPA_KotaJakartaTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Jakarta%20Timur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBekasi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bekasi";
+  sch:timbulanSampah 2404.0;
+  sch:persentaseSampahTerkelola 2.58;
+  sch:menyediakan ind:TPA_KabupatenBekasi .
+
+ind:TPA_KabupatenBekasi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bekasi;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaJakartaSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Jakarta Selatan";
+  sch:timbulanSampah 2005.0;
+  sch:persentaseSampahTerkelola 19.97;
+  sch:menyediakan ind:TPA_KotaJakartaSelatan .
+
+ind:TPA_KotaJakartaSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Jakarta%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaJakartaBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Jakarta Barat";
+  sch:timbulanSampah 1943.0;
+  sch:persentaseSampahTerkelola 25.94;
+  sch:menyediakan ind:TPA_KotaJakartaBarat .
+
+ind:TPA_KotaJakartaBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Jakarta%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaSurabaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Surabaya";
+  sch:timbulanSampah 1811.0;
+  sch:persentaseSampahTerkelola 98.26;
+  sch:menyediakan ind:TPA_KotaSurabaya .
+
+ind:TPA_KotaSurabaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Surabaya;
+  sch:menggunakanMetode ind:MetodeLahanUrugSaniter .
+
+ind:KotaBekasi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Bekasi";
+  sch:timbulanSampah 1801.0;
+  sch:persentaseSampahTerkelola 5.52;
+  sch:menyediakan ind:TPA_KotaBekasi .
+
+ind:TPA_KotaBekasi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Bekasi;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBandung a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bandung";
+  sch:timbulanSampah 1762.0;
+  sch:persentaseSampahTerkelola 7.77;
+  sch:menyediakan ind:TPA_KabupatenBandung .
+
+ind:TPA_KabupatenBandung a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bandung;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaMedan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Medan";
+  sch:timbulanSampah 1740.0;
+  sch:persentaseSampahTerkelola 71.37;
+  sch:menyediakan ind:TPA_KotaMedan .
+
+ind:TPA_KotaMedan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Medan;
+  sch:menggunakanMetode ind:MetodeLahanUrugSaniter .
+
+ind:KotaBandung a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Bandung";
+  sch:timbulanSampah 1574.0;
+  sch:persentaseSampahTerkelola 22.18;
+  sch:menyediakan ind:TPA_KotaBandung .
+
+ind:TPA_KotaBandung a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Bandung;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaJakartaUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Jakarta Utara";
+  sch:timbulanSampah 1411.0;
+  sch:persentaseSampahTerkelola 21.49;
+  sch:menyediakan ind:TPA_KotaJakartaUtara .
+
+ind:TPA_KotaJakartaUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Jakarta%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaTangerang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Tangerang";
+  sch:timbulanSampah 1370.0;
+  sch:persentaseSampahTerkelola 11.09;
+  sch:menyediakan ind:TPA_KotaTangerang .
+
+ind:TPA_KotaTangerang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Tangerang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenCianjur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Cianjur";
+  sch:timbulanSampah 1305.0;
+  sch:persentaseSampahTerkelola 2.67;
+  sch:menyediakan ind:TPA_KabupatenCianjur .
+
+ind:TPA_KabupatenCianjur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Cianjur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaDepok a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Depok";
+  sch:timbulanSampah 1277.0;
+  sch:persentaseSampahTerkelola 17.36;
+  sch:menyediakan ind:TPA_KotaDepok .
+
+ind:TPA_KotaDepok a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Depok;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaPalembang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Palembang";
+  sch:timbulanSampah 1261.0;
+  sch:persentaseSampahTerkelola 21.18;
+  sch:menyediakan ind:TPA_KotaPalembang .
+
+ind:TPA_KotaPalembang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Palembang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenCirebon a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Cirebon";
+  sch:timbulanSampah 1250.0;
+  sch:persentaseSampahTerkelola 3.18;
+  sch:menyediakan ind:TPA_KabupatenCirebon .
+
+ind:TPA_KabupatenCirebon a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Cirebon;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSerang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Serang";
+  sch:timbulanSampah 1191.0;
+  sch:persentaseSampahTerkelola 0.99 .
+
+ind:KotaSemarang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Semarang";
+  sch:timbulanSampah 1190.0;
+  sch:persentaseSampahTerkelola 8.27;
+  sch:menyediakan ind:TPA_KotaSemarang .
+
+ind:TPA_KotaSemarang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Semarang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaBatam a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Batam";
+  sch:timbulanSampah 1161.0;
+  sch:persentaseSampahTerkelola 5.45;
+  sch:menyediakan ind:TPA_KotaBatam .
+
+ind:TPA_KotaBatam a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Batam;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenGarut a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Garut";
+  sch:timbulanSampah 1141.0;
+  sch:persentaseSampahTerkelola 13.98;
+  sch:menyediakan ind:TPA_KabupatenGarut .
+
+ind:TPA_KabupatenGarut a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Garut;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSukabumi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sukabumi";
+  sch:timbulanSampah 1128.0;
+  sch:persentaseSampahTerkelola 23.94;
+  sch:menyediakan ind:TPA_KabupatenSukabumi .
+
+ind:TPA_KabupatenSukabumi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sukabumi;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenIndramayu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Indramayu";
+  sch:timbulanSampah 1122.0;
+  sch:persentaseSampahTerkelola 8.59;
+  sch:menyediakan ind:TPA_KabupatenIndramayu .
+
+ind:TPA_KabupatenIndramayu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Indramayu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMalang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Malang";
+  sch:timbulanSampah 1094.0;
+  sch:persentaseSampahTerkelola 48.88;
+  sch:menyediakan ind:TPA_KabupatenMalang .
+
+ind:TPA_KabupatenMalang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Malang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKarawang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Karawang";
+  sch:timbulanSampah 1067.0;
+  sch:persentaseSampahTerkelola 3.69;
+  sch:menyediakan ind:TPA_KabupatenKarawang .
+
+ind:TPA_KabupatenKarawang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Karawang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaPekanbaru a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Pekanbaru";
+  sch:timbulanSampah 1051.0;
+  sch:persentaseSampahTerkelola 22.05;
+  sch:menyediakan ind:TPA_KotaPekanbaru .
+
+ind:TPA_KotaPekanbaru a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Pekanbaru;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenJember a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Jember";
+  sch:timbulanSampah 1046.0;
+  sch:persentaseSampahTerkelola 1.89;
+  sch:menyediakan ind:TPA_KabupatenJember .
+
+ind:TPA_KabupatenJember a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Jember;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaMakassar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Makassar";
+  sch:timbulanSampah 1034.0;
+  sch:persentaseSampahTerkelola 7.84;
+  sch:menyediakan ind:TPA_KotaMakassar .
+
+ind:TPA_KotaMakassar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Makassar;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBrebes a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Brebes";
+  sch:timbulanSampah 1033.0;
+  sch:persentaseSampahTerkelola 2.32;
+  sch:menyediakan ind:TPA_KabupatenBrebes .
+
+ind:TPA_KabupatenBrebes a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Brebes;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaDenpasar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Denpasar";
+  sch:timbulanSampah 1033.0;
+  sch:persentaseSampahTerkelola 10.73;
+  sch:menyediakan ind:TPA_KotaDenpasar .
+
+ind:TPA_KotaDenpasar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Denpasar;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaTangerangSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Tangerang Selatan";
+  sch:timbulanSampah 1029.0;
+  sch:persentaseSampahTerkelola 58.46;
+  sch:menyediakan ind:TPA_KotaTangerangSelatan .
+
+ind:TPA_KotaTangerangSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Tangerang%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenDeliSerdang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Deli Serdang";
+  sch:timbulanSampah 1024.0;
+  sch:persentaseSampahTerkelola 22.9 .
+
+ind:KabupatenCilacap a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Cilacap";
+  sch:timbulanSampah 964.0;
+  sch:persentaseSampahTerkelola 18.39;
+  sch:menyediakan ind:TPA_KabupatenCilacap .
+
+ind:TPA_KabupatenCilacap a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Cilacap;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenMajalengka a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Majalengka";
+  sch:timbulanSampah 938.0;
+  sch:persentaseSampahTerkelola 1.53 .
+
+ind:KabupatenSidoarjo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sidoarjo";
+  sch:timbulanSampah 892.0;
+  sch:persentaseSampahTerkelola 90.3;
+  sch:menyediakan ind:TPA_KabupatenSidoarjo .
+
+ind:TPA_KabupatenSidoarjo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sidoarjo;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenBadung a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Badung";
+  sch:timbulanSampah 876.0;
+  sch:persentaseSampahTerkelola 17.03;
+  sch:menyediakan ind:TPA_KabupatenBadung .
+
+ind:TPA_KabupatenBadung a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Badung;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenGrobogan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Grobogan";
+  sch:timbulanSampah 859.0;
+  sch:persentaseSampahTerkelola 52.5;
+  sch:menyediakan ind:TPA_KabupatenGrobogan .
+
+ind:TPA_KabupatenGrobogan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Grobogan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaJakartaPusat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Jakarta Pusat";
+  sch:timbulanSampah 858.0;
+  sch:persentaseSampahTerkelola 17.68;
+  sch:menyediakan ind:TPA_KotaJakartaPusat .
+
+ind:TPA_KotaJakartaPusat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Jakarta%20Pusat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBanyuwangi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Banyuwangi";
+  sch:timbulanSampah 839.0;
+  sch:persentaseSampahTerkelola 47.88;
+  sch:menyediakan ind:TPA_KabupatenBanyuwangi .
+
+ind:TPA_KabupatenBanyuwangi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Banyuwangi;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPasuruan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pasuruan";
+  sch:timbulanSampah 834.0;
+  sch:persentaseSampahTerkelola 30.61;
+  sch:menyediakan ind:TPA_KabupatenPasuruan .
+
+ind:TPA_KabupatenPasuruan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pasuruan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTasikmalaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tasikmalaya";
+  sch:timbulanSampah 798.0;
+  sch:persentaseSampahTerkelola 0.96;
+  sch:menyediakan ind:TPA_KabupatenTasikmalaya .
+
+ind:TPA_KabupatenTasikmalaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tasikmalaya;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLampungSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lampung Selatan";
+  sch:timbulanSampah 787.0;
+  sch:persentaseSampahTerkelola 90.77;
+  sch:menyediakan ind:TPA_KabupatenLampungSelatan .
+
+ind:TPA_KabupatenLampungSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lampung%20Selatan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenBandungBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bandung Barat";
+  sch:timbulanSampah 763.0;
+  sch:persentaseSampahTerkelola 6.88;
+  sch:menyediakan ind:TPA_KabupatenBandungBarat .
+
+ind:TPA_KabupatenBandungBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bandung%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLangkat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Langkat";
+  sch:timbulanSampah 763.0;
+  sch:persentaseSampahTerkelola 0.07;
+  sch:menyediakan ind:TPA_KabupatenLangkat .
+
+ind:TPA_KabupatenLangkat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Langkat;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaBogor a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Bogor";
+  sch:timbulanSampah 755.0;
+  sch:persentaseSampahTerkelola 25.32;
+  sch:menyediakan ind:TPA_KotaBogor .
+
+ind:TPA_KotaBogor a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Bogor;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenNganjuk a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Nganjuk";
+  sch:timbulanSampah 744.0;
+  sch:persentaseSampahTerkelola 49.42;
+  sch:menyediakan ind:TPA_KabupatenNganjuk .
+
+ind:TPA_KabupatenNganjuk a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Nganjuk;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBanyumas a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Banyumas";
+  sch:timbulanSampah 731.0;
+  sch:persentaseSampahTerkelola 70.6;
+  sch:menyediakan ind:TPA_KabupatenBanyumas .
+
+ind:TPA_KabupatenBanyumas a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Banyumas;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaMalang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Malang";
+  sch:timbulanSampah 731.0;
+  sch:persentaseSampahTerkelola 99.11;
+  sch:menyediakan ind:TPA_KotaMalang .
+
+ind:TPA_KotaMalang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Malang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaBandarLampung a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Bandar Lampung";
+  sch:timbulanSampah 700.0;
+  sch:persentaseSampahTerkelola 7.3;
+  sch:menyediakan ind:TPA_KotaBandarLampung .
+
+ind:TPA_KotaBandarLampung a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Bandar%20Lampung;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKebumen a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kebumen";
+  sch:timbulanSampah 699.0;
+  sch:persentaseSampahTerkelola 36.5;
+  sch:menyediakan ind:TPA_KabupatenKebumen .
+
+ind:TPA_KabupatenKebumen a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kebumen;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLampungTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lampung Tengah";
+  sch:timbulanSampah 694.0;
+  sch:persentaseSampahTerkelola 9.79;
+  sch:menyediakan ind:TPA_KabupatenLampungTengah .
+
+ind:TPA_KabupatenLampungTengah a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lampung%20Tengah;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPati a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pati";
+  sch:timbulanSampah 691.0;
+  sch:persentaseSampahTerkelola 16.9;
+  sch:menyediakan ind:TPA_KabupatenPati .
+
+ind:TPA_KabupatenPati a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pati;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKediri a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kediri";
+  sch:timbulanSampah 677.0;
+  sch:persentaseSampahTerkelola 59.8;
+  sch:menyediakan ind:TPA_KabupatenKediri .
+
+ind:TPA_KabupatenKediri a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kediri;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenMagelang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Magelang";
+  sch:timbulanSampah 671.0;
+  sch:persentaseSampahTerkelola 54.21;
+  sch:menyediakan ind:TPA_KabupatenMagelang .
+
+ind:TPA_KabupatenMagelang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Magelang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaPadang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Padang";
+  sch:timbulanSampah 669.0;
+  sch:persentaseSampahTerkelola 98.94;
+  sch:menyediakan ind:TPA_KotaPadang .
+
+ind:TPA_KotaPadang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Padang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTegal a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tegal";
+  sch:timbulanSampah 662.0;
+  sch:persentaseSampahTerkelola 11.22;
+  sch:menyediakan ind:TPA_KabupatenTegal .
+
+ind:TPA_KabupatenTegal a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tegal;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSubang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Subang";
+  sch:timbulanSampah 660.0;
+  sch:persentaseSampahTerkelola 3.63;
+  sch:menyediakan ind:TPA_KabupatenSubang .
+
+ind:TPA_KabupatenSubang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Subang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKlaten a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Klaten";
+  sch:timbulanSampah 650.0;
+  sch:persentaseSampahTerkelola 25.61;
+  sch:menyediakan ind:TPA_KabupatenKlaten .
+
+ind:TPA_KabupatenKlaten a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Klaten;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenDemak a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Demak";
+  sch:timbulanSampah 626.0;
+  sch:persentaseSampahTerkelola 29.82;
+  sch:menyediakan ind:TPA_KabupatenDemak .
+
+ind:TPA_KabupatenDemak a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Demak;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLebak a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lebak";
+  sch:timbulanSampah 613.0;
+  sch:persentaseSampahTerkelola 22.93;
+  sch:menyediakan ind:TPA_KabupatenLebak .
+
+ind:TPA_KabupatenLebak a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lebak;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaSamarinda a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Samarinda";
+  sch:timbulanSampah 608.0;
+  sch:persentaseSampahTerkelola 0.36;
+  sch:menyediakan ind:TPA_KotaSamarinda .
+
+ind:TPA_KotaSamarinda a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Samarinda;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSleman a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sleman";
+  sch:timbulanSampah 585.0;
+  sch:persentaseSampahTerkelola 22.24;
+  sch:menyediakan ind:TPA_KabupatenSleman .
+
+ind:TPA_KabupatenSleman a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sleman;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenLombokTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lombok Timur";
+  sch:timbulanSampah 583.0;
+  sch:persentaseSampahTerkelola 25.31;
+  sch:menyediakan ind:TPA_KabupatenLombokTimur .
+
+ind:TPA_KabupatenLombokTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lombok%20Timur;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenLampungTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lampung Timur";
+  sch:timbulanSampah 571.0;
+  sch:persentaseSampahTerkelola 4.66;
+  sch:menyediakan ind:TPA_KabupatenLampungTimur .
+
+ind:TPA_KabupatenLampungTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lampung%20Timur;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPandeglang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pandeglang";
+  sch:timbulanSampah 566.0;
+  sch:persentaseSampahTerkelola 2.88;
+  sch:menyediakan ind:TPA_KabupatenPandeglang .
+
+ind:TPA_KabupatenPandeglang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pandeglang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenGianyar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Gianyar";
+  sch:timbulanSampah 562.0;
+  sch:persentaseSampahTerkelola 30.67;
+  sch:menyediakan ind:TPA_KabupatenGianyar .
+
+ind:TPA_KabupatenGianyar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Gianyar;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLamongan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lamongan";
+  sch:timbulanSampah 555.0;
+  sch:persentaseSampahTerkelola 35.31;
+  sch:menyediakan ind:TPA_KabupatenLamongan .
+
+ind:TPA_KabupatenLamongan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lamongan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLumajang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lumajang";
+  sch:timbulanSampah 553.0;
+  sch:persentaseSampahTerkelola 58.36;
+  sch:menyediakan ind:TPA_KabupatenLumajang .
+
+ind:TPA_KabupatenLumajang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lumajang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSemarang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Semarang";
+  sch:timbulanSampah 544.0;
+  sch:persentaseSampahTerkelola 13.07;
+  sch:menyediakan ind:TPA_KabupatenSemarang .
+
+ind:TPA_KabupatenSemarang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Semarang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaBalikpapan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Balikpapan";
+  sch:timbulanSampah 541.0;
+  sch:persentaseSampahTerkelola 99.46;
+  sch:menyediakan ind:TPA_KotaBalikpapan .
+
+ind:TPA_KotaBalikpapan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Balikpapan;
+  sch:menggunakanMetode ind:MetodeLahanUrugSaniter .
+
+ind:KabupatenKampar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kampar";
+  sch:timbulanSampah 539.0;
+  sch:persentaseSampahTerkelola 8.84 .
+
+ind:KabupatenBanyuasin a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Banyuasin";
+  sch:timbulanSampah 533.0;
+  sch:persentaseSampahTerkelola 0.06;
+  sch:menyediakan ind:TPA_KabupatenBanyuasin .
+
+ind:TPA_KabupatenBanyuasin a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Banyuasin;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenJombang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Jombang";
+  sch:timbulanSampah 531.0;
+  sch:persentaseSampahTerkelola 69.36;
+  sch:menyediakan ind:TPA_KabupatenJombang .
+
+ind:TPA_KabupatenJombang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Jombang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTuban a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tuban";
+  sch:timbulanSampah 529.0;
+  sch:persentaseSampahTerkelola 66.37;
+  sch:menyediakan ind:TPA_KabupatenTuban .
+
+ind:TPA_KabupatenTuban a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tuban;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPurbalingga a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Purbalingga";
+  sch:timbulanSampah 524.0;
+  sch:persentaseSampahTerkelola 30.66;
+  sch:menyediakan ind:TPA_KabupatenPurbalingga .
+
+ind:TPA_KabupatenPurbalingga a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Purbalingga;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaSerang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Serang";
+  sch:timbulanSampah 521.0;
+  sch:persentaseSampahTerkelola 79.9;
+  sch:menyediakan ind:TPA_KotaSerang .
+
+ind:TPA_KotaSerang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Serang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSimalungun a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Simalungun";
+  sch:timbulanSampah 518.0;
+  sch:persentaseSampahTerkelola 0.31;
+  sch:menyediakan ind:TPA_KabupatenSimalungun .
+
+ind:TPA_KabupatenSimalungun a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Simalungun;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenCiamis a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Ciamis";
+  sch:timbulanSampah 501.0;
+  sch:persentaseSampahTerkelola 80.17;
+  sch:menyediakan ind:TPA_KabupatenCiamis .
+
+ind:TPA_KabupatenCiamis a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Ciamis;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSumedang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sumedang";
+  sch:timbulanSampah 491.0;
+  sch:persentaseSampahTerkelola 14.32;
+  sch:menyediakan ind:TPA_KabupatenSumedang .
+
+ind:TPA_KabupatenSumedang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sumedang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKuningan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kuningan";
+  sch:timbulanSampah 486.0;
+  sch:persentaseSampahTerkelola 12.11;
+  sch:menyediakan ind:TPA_KabupatenKuningan .
+
+ind:TPA_KabupatenKuningan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kuningan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaBanjarmasin a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Banjarmasin";
+  sch:timbulanSampah 477.0;
+  sch:persentaseSampahTerkelola 2.2;
+  sch:menyediakan ind:TPA_KotaBanjarmasin .
+
+ind:TPA_KotaBanjarmasin a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Banjarmasin;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenProbolinggo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Probolinggo";
+  sch:timbulanSampah 477.0;
+  sch:persentaseSampahTerkelola 4.32;
+  sch:menyediakan ind:TPA_KabupatenProbolinggo .
+
+ind:TPA_KabupatenProbolinggo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Probolinggo;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBatang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Batang";
+  sch:timbulanSampah 472.0;
+  sch:persentaseSampahTerkelola 5.02;
+  sch:menyediakan ind:TPA_KabupatenBatang .
+
+ind:TPA_KabupatenBatang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Batang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPemalang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pemalang";
+  sch:timbulanSampah 468.0;
+  sch:persentaseSampahTerkelola 33.92;
+  sch:menyediakan ind:TPA_KabupatenPemalang .
+
+ind:TPA_KabupatenPemalang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pemalang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTulungagung a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tulungagung";
+  sch:timbulanSampah 455.0;
+  sch:persentaseSampahTerkelola 7.97;
+  sch:menyediakan ind:TPA_KabupatenTulungagung .
+
+ind:TPA_KabupatenTulungagung a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tulungagung;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLombokTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lombok Tengah";
+  sch:timbulanSampah 451.0;
+  sch:persentaseSampahTerkelola 38.75;
+  sch:menyediakan ind:TPA_KabupatenLombokTengah .
+
+ind:TPA_KabupatenLombokTengah a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lombok%20Tengah;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenMojokerto a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mojokerto";
+  sch:timbulanSampah 450.0;
+  sch:persentaseSampahTerkelola 53.1;
+  sch:menyediakan ind:TPA_KabupatenMojokerto .
+
+ind:TPA_KabupatenMojokerto a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Mojokerto;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaJambi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Jambi";
+  sch:timbulanSampah 447.0;
+  sch:persentaseSampahTerkelola 94.26;
+  sch:menyediakan ind:TPA_KotaJambi .
+
+ind:TPA_KotaJambi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Jambi;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKubuRaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kubu Raya";
+  sch:timbulanSampah 443.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenKubuRaya .
+
+ind:TPA_KabupatenKubuRaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kubu%20Raya;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKudus a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kudus";
+  sch:timbulanSampah 440.0;
+  sch:persentaseSampahTerkelola 29.59;
+  sch:menyediakan ind:TPA_KabupatenKudus .
+
+ind:TPA_KabupatenKudus a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kudus;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKendal a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kendal";
+  sch:timbulanSampah 437.0;
+  sch:persentaseSampahTerkelola 2.81;
+  sch:menyediakan ind:TPA_KabupatenKendal .
+
+ind:TPA_KabupatenKendal a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kendal;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenJepara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Jepara";
+  sch:timbulanSampah 433.0;
+  sch:persentaseSampahTerkelola 55.41;
+  sch:menyediakan ind:TPA_KabupatenJepara .
+
+ind:TPA_KabupatenJepara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Jepara;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenBanjarnegara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Banjarnegara";
+  sch:timbulanSampah 429.0;
+  sch:persentaseSampahTerkelola 24.29;
+  sch:menyediakan ind:TPA_KabupatenBanjarnegara .
+
+ind:TPA_KabupatenBanjarnegara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Banjarnegara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenWonogiri a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Wonogiri";
+  sch:timbulanSampah 422.0;
+  sch:persentaseSampahTerkelola 6.2;
+  sch:menyediakan ind:TPA_KabupatenWonogiri .
+
+ind:TPA_KabupatenWonogiri a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Wonogiri;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBantul a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bantul";
+  sch:timbulanSampah 422.0;
+  sch:persentaseSampahTerkelola 44.29;
+  sch:menyediakan ind:TPA_KabupatenBantul .
+
+ind:TPA_KabupatenBantul a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bantul;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPurwakarta a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Purwakarta";
+  sch:timbulanSampah 420.0;
+  sch:persentaseSampahTerkelola 7.46 .
+
+ind:KabupatenBangkalan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bangkalan";
+  sch:timbulanSampah 418.0;
+  sch:persentaseSampahTerkelola 22.74 .
+
+ind:KabupatenBlitar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Blitar";
+  sch:timbulanSampah 417.0;
+  sch:persentaseSampahTerkelola 2.65;
+  sch:menyediakan ind:TPA_KabupatenBlitar .
+
+ind:TPA_KabupatenBlitar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Blitar;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBuleleng a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Buleleng";
+  sch:timbulanSampah 414.0;
+  sch:persentaseSampahTerkelola 12.68;
+  sch:menyediakan ind:TPA_KabupatenBuleleng .
+
+ind:TPA_KabupatenBuleleng a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Buleleng;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBone a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bone";
+  sch:timbulanSampah 414.0;
+  sch:persentaseSampahTerkelola 73.1;
+  sch:menyediakan ind:TPA_KabupatenBone .
+
+ind:TPA_KabupatenBone a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bone;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaPontianak a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Pontianak";
+  sch:timbulanSampah 412.0;
+  sch:persentaseSampahTerkelola 25.19;
+  sch:menyediakan ind:TPA_KotaPontianak .
+
+ind:TPA_KotaPontianak a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Pontianak;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTemanggung a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Temanggung";
+  sch:timbulanSampah 411.0;
+  sch:persentaseSampahTerkelola 32.28;
+  sch:menyediakan ind:TPA_KabupatenTemanggung .
+
+ind:TPA_KabupatenTemanggung a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Temanggung;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenAsahan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Asahan";
+  sch:timbulanSampah 407.0;
+  sch:persentaseSampahTerkelola 5.63;
+  sch:menyediakan ind:TPA_KabupatenAsahan .
+
+ind:TPA_KabupatenAsahan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Asahan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenGowa a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Gowa";
+  sch:timbulanSampah 403.0;
+  sch:persentaseSampahTerkelola 0.25;
+  sch:menyediakan ind:TPA_KabupatenGowa .
+
+ind:TPA_KabupatenGowa a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Gowa;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPekalongan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pekalongan";
+  sch:timbulanSampah 403.0;
+  sch:persentaseSampahTerkelola 26.33;
+  sch:menyediakan ind:TPA_KabupatenPekalongan .
+
+ind:TPA_KabupatenPekalongan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pekalongan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSragen a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sragen";
+  sch:timbulanSampah 402.0;
+  sch:persentaseSampahTerkelola 17.64;
+  sch:menyediakan ind:TPA_KabupatenSragen .
+
+ind:TPA_KabupatenSragen a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sragen;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBlora a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Blora";
+  sch:timbulanSampah 402.0;
+  sch:persentaseSampahTerkelola 23.79;
+  sch:menyediakan ind:TPA_KabupatenBlora .
+
+ind:TPA_KabupatenBlora a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Blora;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenGresik a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Gresik";
+  sch:timbulanSampah 401.0;
+  sch:persentaseSampahTerkelola 75.42;
+  sch:menyediakan ind:TPA_KabupatenGresik .
+
+ind:TPA_KabupatenGresik a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Gresik;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPonorogo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Ponorogo";
+  sch:timbulanSampah 391.0;
+  sch:persentaseSampahTerkelola 28.7;
+  sch:menyediakan ind:TPA_KabupatenPonorogo .
+
+ind:TPA_KabupatenPonorogo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Ponorogo;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKaranganyar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Karanganyar";
+  sch:timbulanSampah 382.0;
+  sch:persentaseSampahTerkelola 2.65;
+  sch:menyediakan ind:TPA_KabupatenKaranganyar .
+
+ind:TPA_KabupatenKaranganyar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Karanganyar;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTanggamus a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tanggamus";
+  sch:timbulanSampah 374.0;
+  sch:persentaseSampahTerkelola 12.0;
+  sch:menyediakan ind:TPA_KabupatenTanggamus .
+
+ind:TPA_KabupatenTanggamus a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tanggamus;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKutaiKartanegara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kutai Kartanegara";
+  sch:timbulanSampah 373.0;
+  sch:persentaseSampahTerkelola 7.31;
+  sch:menyediakan ind:TPA_KabupatenKutaiKartanegara .
+
+ind:TPA_KabupatenKutaiKartanegara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kutai%20Kartanegara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenNgawi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Ngawi";
+  sch:timbulanSampah 372.0;
+  sch:persentaseSampahTerkelola 27.46;
+  sch:menyediakan ind:TPA_KabupatenNgawi .
+
+ind:TPA_KabupatenNgawi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Ngawi;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenGunungKidul a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Gunung Kidul";
+  sch:timbulanSampah 369.0;
+  sch:persentaseSampahTerkelola 38.16;
+  sch:menyediakan ind:TPA_KabupatenGunungKidul .
+
+ind:TPA_KabupatenGunungKidul a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Gunung%20Kidul;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenWonosobo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Wonosobo";
+  sch:timbulanSampah 368.0;
+  sch:persentaseSampahTerkelola 69.7;
+  sch:menyediakan ind:TPA_KabupatenWonosobo .
+
+ind:TPA_KabupatenWonosobo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Wonosobo;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenBojonegoro a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bojonegoro";
+  sch:timbulanSampah 368.0;
+  sch:persentaseSampahTerkelola 31.6;
+  sch:menyediakan ind:TPA_KabupatenBojonegoro .
+
+ind:TPA_KabupatenBojonegoro a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bojonegoro;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSukoharjo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sukoharjo";
+  sch:timbulanSampah 367.0;
+  sch:persentaseSampahTerkelola 16.3;
+  sch:menyediakan ind:TPA_KabupatenSukoharjo .
+
+ind:TPA_KabupatenSukoharjo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sukoharjo;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBanjar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Banjar";
+  sch:timbulanSampah 365.0;
+  sch:persentaseSampahTerkelola 51.3;
+  sch:menyediakan ind:TPA_KabupatenBanjar .
+
+ind:TPA_KabupatenBanjar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Banjar;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSumenep a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sumenep";
+  sch:timbulanSampah 361.0;
+  sch:persentaseSampahTerkelola 17.3 .
+
+ind:KabupatenIndragiriHilir a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Indragiri Hilir";
+  sch:timbulanSampah 348.0;
+  sch:persentaseSampahTerkelola 18.71;
+  sch:menyediakan ind:TPA_KabupatenIndragiriHilir .
+
+ind:TPA_KabupatenIndragiriHilir a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Indragiri%20Hilir;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenRokanHilir a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Rokan Hilir";
+  sch:timbulanSampah 347.0;
+  sch:persentaseSampahTerkelola 16.06;
+  sch:menyediakan ind:TPA_KabupatenRokanHilir .
+
+ind:TPA_KabupatenRokanHilir a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Rokan%20Hilir;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaCilegon a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Cilegon";
+  sch:timbulanSampah 336.0;
+  sch:persentaseSampahTerkelola 9.4;
+  sch:menyediakan ind:TPA_KotaCilegon .
+
+ind:TPA_KotaCilegon a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Cilegon;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaTasikmalaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Tasikmalaya";
+  sch:timbulanSampah 333.0;
+  sch:persentaseSampahTerkelola 17.71;
+  sch:menyediakan ind:TPA_KotaTasikmalaya .
+
+ind:TPA_KotaTasikmalaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Tasikmalaya;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaYogyakarta a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Yogyakarta";
+  sch:timbulanSampah 332.0;
+  sch:persentaseSampahTerkelola 56.6;
+  sch:menyediakan ind:TPA_KotaYogyakarta .
+
+ind:TPA_KotaYogyakarta a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Yogyakarta;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSambas a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sambas";
+  sch:timbulanSampah 329.0;
+  sch:persentaseSampahTerkelola 2.07;
+  sch:menyediakan ind:TPA_KabupatenSambas .
+
+ind:TPA_KabupatenSambas a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sambas;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPurworejo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Purworejo";
+  sch:timbulanSampah 324.0;
+  sch:persentaseSampahTerkelola 73.21;
+  sch:menyediakan ind:TPA_KabupatenPurworejo .
+
+ind:TPA_KabupatenPurworejo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Purworejo;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenOganKomeringIlir a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Ogan Komering Ilir";
+  sch:timbulanSampah 324.0;
+  sch:persentaseSampahTerkelola 5.4 .
+
+ind:KabupatenBondowoso a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bondowoso";
+  sch:timbulanSampah 315.0;
+  sch:persentaseSampahTerkelola 0.13;
+  sch:menyediakan ind:TPA_KabupatenBondowoso .
+
+ind:TPA_KabupatenBondowoso a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bondowoso;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLombokBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lombok Barat";
+  sch:timbulanSampah 305.0;
+  sch:persentaseSampahTerkelola 28.88;
+  sch:menyediakan ind:TPA_KabupatenLombokBarat .
+
+ind:TPA_KabupatenLombokBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lombok%20Barat;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaMataram a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Mataram";
+  sch:timbulanSampah 305.0;
+  sch:persentaseSampahTerkelola 93.35;
+  sch:menyediakan ind:TPA_KotaMataram .
+
+ind:TPA_KotaMataram a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Mataram;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTrenggalek a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Trenggalek";
+  sch:timbulanSampah 302.0;
+  sch:persentaseSampahTerkelola 52.83;
+  sch:menyediakan ind:TPA_KabupatenTrenggalek .
+
+ind:TPA_KabupatenTrenggalek a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Trenggalek;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenBoyolali a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Boyolali";
+  sch:timbulanSampah 301.0;
+  sch:persentaseSampahTerkelola 13.26;
+  sch:menyediakan ind:TPA_KabupatenBoyolali .
+
+ind:TPA_KabupatenBoyolali a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Boyolali;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPacitan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pacitan";
+  sch:timbulanSampah 300.0;
+  sch:persentaseSampahTerkelola 31.44;
+  sch:menyediakan ind:TPA_KabupatenPacitan .
+
+ind:TPA_KabupatenPacitan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pacitan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKetapang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Ketapang";
+  sch:timbulanSampah 296.0;
+  sch:persentaseSampahTerkelola 0.64;
+  sch:menyediakan ind:TPA_KabupatenKetapang .
+
+ind:TPA_KabupatenKetapang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Ketapang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaManado a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Manado";
+  sch:timbulanSampah 296.0;
+  sch:persentaseSampahTerkelola 4.57;
+  sch:menyediakan ind:TPA_KotaManado .
+
+ind:TPA_KotaManado a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Manado;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMadiun a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Madiun";
+  sch:timbulanSampah 295.0;
+  sch:persentaseSampahTerkelola 61.23;
+  sch:menyediakan ind:TPA_KabupatenMadiun .
+
+ind:TPA_KabupatenMadiun a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Madiun;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSumbawa a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sumbawa";
+  sch:timbulanSampah 290.0;
+  sch:persentaseSampahTerkelola 3.09;
+  sch:menyediakan ind:TPA_KabupatenSumbawa .
+
+ind:TPA_KabupatenSumbawa a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sumbawa;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenRokanHulu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Rokan Hulu";
+  sch:timbulanSampah 283.0;
+  sch:persentaseSampahTerkelola 7.11;
+  sch:menyediakan ind:TPA_KabupatenRokanHulu .
+
+ind:TPA_KabupatenRokanHulu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Rokan%20Hulu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKarangasem a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Karangasem";
+  sch:timbulanSampah 281.0;
+  sch:persentaseSampahTerkelola 23.48;
+  sch:menyediakan ind:TPA_KabupatenKarangasem .
+
+ind:TPA_KabupatenKarangasem a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Karangasem;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPamekasan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pamekasan";
+  sch:timbulanSampah 281.0;
+  sch:persentaseSampahTerkelola 61.23;
+  sch:menyediakan ind:TPA_KabupatenPamekasan .
+
+ind:TPA_KabupatenPamekasan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pamekasan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSerdangBedagai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Serdang Bedagai";
+  sch:timbulanSampah 279.0;
+  sch:persentaseSampahTerkelola 0.01;
+  sch:menyediakan ind:TPA_KabupatenSerdangBedagai .
+
+ind:TPA_KabupatenSerdangBedagai a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Serdang%20Bedagai;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenOganKomeringUluTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Ogan Komering Ulu Timur";
+  sch:timbulanSampah 278.0;
+  sch:persentaseSampahTerkelola 48.51;
+  sch:menyediakan ind:TPA_KabupatenOganKomeringUluTimur .
+
+ind:TPA_KabupatenOganKomeringUluTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Ogan%20Komering%20Ulu%20Timur;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKaro a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Karo";
+  sch:timbulanSampah 277.0;
+  sch:persentaseSampahTerkelola 0.25;
+  sch:menyediakan ind:TPA_KabupatenKaro .
+
+ind:TPA_KabupatenKaro a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Karo;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMagetan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Magetan";
+  sch:timbulanSampah 277.0;
+  sch:persentaseSampahTerkelola 70.62;
+  sch:menyediakan ind:TPA_KabupatenMagetan .
+
+ind:TPA_KabupatenMagetan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Magetan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenRembang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Rembang";
+  sch:timbulanSampah 273.0;
+  sch:persentaseSampahTerkelola 14.28;
+  sch:menyediakan ind:TPA_KabupatenRembang .
+
+ind:TPA_KabupatenRembang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Rembang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBengkalis a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bengkalis";
+  sch:timbulanSampah 273.0;
+  sch:persentaseSampahTerkelola 17.88;
+  sch:menyediakan ind:TPA_KabupatenBengkalis .
+
+ind:TPA_KabupatenBengkalis a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bengkalis;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenMusiBanyuasin a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Musi Banyuasin";
+  sch:timbulanSampah 270.0;
+  sch:persentaseSampahTerkelola 38.75;
+  sch:menyediakan ind:TPA_KabupatenMusiBanyuasin .
+
+ind:TPA_KabupatenMusiBanyuasin a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Musi%20Banyuasin;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenLampungUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lampung Utara";
+  sch:timbulanSampah 267.0;
+  sch:persentaseSampahTerkelola 8.11;
+  sch:menyediakan ind:TPA_KabupatenLampungUtara .
+
+ind:TPA_KabupatenLampungUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lampung%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLabuhanBatu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Labuhan Batu";
+  sch:timbulanSampah 260.0;
+  sch:persentaseSampahTerkelola 3.98;
+  sch:menyediakan ind:TPA_KabupatenLabuhanBatu .
+
+ind:TPA_KabupatenLabuhanBatu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Labuhan%20Batu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaBandaAceh a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Banda Aceh";
+  sch:timbulanSampah 259.0;
+  sch:persentaseSampahTerkelola 2.63;
+  sch:menyediakan ind:TPA_KotaBandaAceh .
+
+ind:TPA_KotaBandaAceh a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Banda%20Aceh;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSitubondo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Situbondo";
+  sch:timbulanSampah 257.0;
+  sch:persentaseSampahTerkelola 72.69;
+  sch:menyediakan ind:TPA_KabupatenSitubondo .
+
+ind:TPA_KabupatenSitubondo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Situbondo;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKarimun a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Karimun";
+  sch:timbulanSampah 254.0;
+  sch:persentaseSampahTerkelola 10.01;
+  sch:menyediakan ind:TPA_KabupatenKarimun .
+
+ind:TPA_KabupatenKarimun a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Karimun;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSanggau a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sanggau";
+  sch:timbulanSampah 254.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenSanggau .
+
+ind:TPA_KabupatenSanggau a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sanggau;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenAcehUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Aceh Utara";
+  sch:timbulanSampah 253.0;
+  sch:persentaseSampahTerkelola 4.73;
+  sch:menyediakan ind:TPA_KabupatenAcehUtara .
+
+ind:TPA_KabupatenAcehUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Aceh%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPadangPariaman a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Padang Pariaman";
+  sch:timbulanSampah 248.0;
+  sch:persentaseSampahTerkelola 9.81;
+  sch:menyediakan ind:TPA_KabupatenPadangPariaman .
+
+ind:TPA_KabupatenPadangPariaman a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Padang%20Pariaman;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaAmbon a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Ambon";
+  sch:timbulanSampah 248.0;
+  sch:persentaseSampahTerkelola 4.41;
+  sch:menyediakan ind:TPA_KotaAmbon .
+
+ind:TPA_KotaAmbon a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Ambon;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPolewaliMandar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Polewali Mandar";
+  sch:timbulanSampah 246.0;
+  sch:persentaseSampahTerkelola 5.41 .
+
+ind:KabupatenKotawaringinTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kotawaringin Timur";
+  sch:timbulanSampah 245.0;
+  sch:persentaseSampahTerkelola 2.67;
+  sch:menyediakan ind:TPA_KabupatenKotawaringinTimur .
+
+ind:TPA_KabupatenKotawaringinTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kotawaringin%20Timur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBima a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bima";
+  sch:timbulanSampah 245.0;
+  sch:persentaseSampahTerkelola 1.47;
+  sch:menyediakan ind:TPA_KabupatenBima .
+
+ind:TPA_KabupatenBima a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bima;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSampang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sampang";
+  sch:timbulanSampah 241.0;
+  sch:persentaseSampahTerkelola 10.58;
+  sch:menyediakan ind:TPA_KabupatenSampang .
+
+ind:TPA_KabupatenSampang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sampang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPinrang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pinrang";
+  sch:timbulanSampah 239.0;
+  sch:persentaseSampahTerkelola 66.8;
+  sch:menyediakan ind:TPA_KabupatenPinrang .
+
+ind:TPA_KabupatenPinrang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pinrang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTabanan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tabanan";
+  sch:timbulanSampah 239.0;
+  sch:persentaseSampahTerkelola 9.39;
+  sch:menyediakan ind:TPA_KabupatenTabanan .
+
+ind:TPA_KabupatenTabanan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tabanan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMuaraEnim a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Muara Enim";
+  sch:timbulanSampah 238.0;
+  sch:persentaseSampahTerkelola 51.62;
+  sch:menyediakan ind:TPA_KabupatenMuaraEnim .
+
+ind:TPA_KabupatenMuaraEnim a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Muara%20Enim;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaKupang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Kupang";
+  sch:timbulanSampah 237.0;
+  sch:persentaseSampahTerkelola 13.32;
+  sch:menyediakan ind:TPA_KotaKupang .
+
+ind:TPA_KotaKupang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Kupang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaCimahi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Cimahi";
+  sch:timbulanSampah 234.0;
+  sch:persentaseSampahTerkelola 49.6;
+  sch:menyediakan ind:TPA_KotaCimahi .
+
+ind:TPA_KotaCimahi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Cimahi;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenAgam a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Agam";
+  sch:timbulanSampah 232.0;
+  sch:persentaseSampahTerkelola 33.79;
+  sch:menyediakan ind:TPA_KabupatenAgam .
+
+ind:TPA_KabupatenAgam a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Agam;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenParigiMoutong a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Parigi Moutong";
+  sch:timbulanSampah 232.0;
+  sch:persentaseSampahTerkelola 12.93;
+  sch:menyediakan ind:TPA_KabupatenParigiMoutong .
+
+ind:TPA_KabupatenParigiMoutong a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Parigi%20Moutong;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKutaiTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kutai Timur";
+  sch:timbulanSampah 224.0;
+  sch:persentaseSampahTerkelola 1.52;
+  sch:menyediakan ind:TPA_KabupatenKutaiTimur .
+
+ind:TPA_KabupatenKutaiTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kutai%20Timur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaPalu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Palu";
+  sch:timbulanSampah 218.0;
+  sch:persentaseSampahTerkelola 96.61;
+  sch:menyediakan ind:TPA_KotaPalu .
+
+ind:TPA_KotaPalu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Palu;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKulonProgo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kulon Progo";
+  sch:timbulanSampah 217.0;
+  sch:persentaseSampahTerkelola 49.3;
+  sch:menyediakan ind:TPA_KabupatenKulonProgo .
+
+ind:TPA_KabupatenKulonProgo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kulon%20Progo;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSintang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sintang";
+  sch:timbulanSampah 217.0;
+  sch:persentaseSampahTerkelola 3.4;
+  sch:menyediakan ind:TPA_KabupatenSintang .
+
+ind:TPA_KabupatenSintang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sintang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaCirebon a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Cirebon";
+  sch:timbulanSampah 216.0;
+  sch:persentaseSampahTerkelola 6.03;
+  sch:menyediakan ind:TPA_KotaCirebon .
+
+ind:TPA_KotaCirebon a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Cirebon;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMalukuTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Maluku Tengah";
+  sch:timbulanSampah 216.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenMalukuTengah .
+
+ind:TPA_KabupatenMalukuTengah a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Maluku%20Tengah;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKapuas a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kapuas";
+  sch:timbulanSampah 215.0;
+  sch:persentaseSampahTerkelola 11.54;
+  sch:menyediakan ind:TPA_KabupatenKapuas .
+
+ind:TPA_KabupatenKapuas a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kapuas;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenMuaroJambi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Muaro Jambi";
+  sch:timbulanSampah 214.0;
+  sch:persentaseSampahTerkelola 11.89;
+  sch:menyediakan ind:TPA_KabupatenMuaroJambi .
+
+ind:TPA_KabupatenMuaroJambi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Muaro%20Jambi;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenJeneponto a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Jeneponto";
+  sch:timbulanSampah 212.0;
+  sch:persentaseSampahTerkelola 0.08;
+  sch:menyediakan ind:TPA_KabupatenJeneponto .
+
+ind:TPA_KabupatenJeneponto a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Jeneponto;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMaros a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Maros";
+  sch:timbulanSampah 207.0;
+  sch:persentaseSampahTerkelola 52.54;
+  sch:menyediakan ind:TPA_KabupatenMaros .
+
+ind:TPA_KabupatenMaros a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Maros;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenWajo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Wajo";
+  sch:timbulanSampah 205.0;
+  sch:persentaseSampahTerkelola 58.75;
+  sch:menyediakan ind:TPA_KabupatenWajo .
+
+ind:TPA_KabupatenWajo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Wajo;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaJayapura a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Jayapura";
+  sch:timbulanSampah 202.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KotaBanjarbaru a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Banjarbaru";
+  sch:timbulanSampah 200.0;
+  sch:persentaseSampahTerkelola 10.97;
+  sch:menyediakan ind:TPA_KotaBanjarbaru .
+
+ind:TPA_KotaBanjarbaru a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Banjarbaru;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMandailingNatal a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mandailing Natal";
+  sch:timbulanSampah 199.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenMandailingNatal .
+
+ind:TPA_KabupatenMandailingNatal a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Mandailing%20Natal;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSiak a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Siak";
+  sch:timbulanSampah 198.0;
+  sch:persentaseSampahTerkelola 0.67;
+  sch:menyediakan ind:TPA_KabupatenSiak .
+
+ind:TPA_KabupatenSiak a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Siak;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenWayKanan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Way Kanan";
+  sch:timbulanSampah 198.0;
+  sch:persentaseSampahTerkelola 12.32;
+  sch:menyediakan ind:TPA_KabupatenWayKanan .
+
+ind:TPA_KabupatenWayKanan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Way%20Kanan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPesawaran a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pesawaran";
+  sch:timbulanSampah 198.0;
+  sch:persentaseSampahTerkelola 7.11;
+  sch:menyediakan ind:TPA_KabupatenPesawaran .
+
+ind:TPA_KabupatenPesawaran a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pesawaran;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTapanuliTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tapanuli Tengah";
+  sch:timbulanSampah 197.0;
+  sch:persentaseSampahTerkelola 0.1;
+  sch:menyediakan ind:TPA_KabupatenTapanuliTengah .
+
+ind:TPA_KabupatenTapanuliTengah a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tapanuli%20Tengah;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMimika a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mimika";
+  sch:timbulanSampah 197.0;
+  sch:persentaseSampahTerkelola 43.75;
+  sch:menyediakan ind:TPA_KabupatenMimika .
+
+ind:TPA_KabupatenMimika a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Mimika;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTimorTengahSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Timor Tengah Selatan";
+  sch:timbulanSampah 196.0;
+  sch:persentaseSampahTerkelola 53.06;
+  sch:menyediakan ind:TPA_KabupatenTimorTengahSelatan .
+
+ind:TPA_KabupatenTimorTengahSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Timor%20Tengah%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenNiasSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Nias Selatan";
+  sch:timbulanSampah 195.0;
+  sch:persentaseSampahTerkelola 0.81;
+  sch:menyediakan ind:TPA_KabupatenNiasSelatan .
+
+ind:TPA_KabupatenNiasSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Nias%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenIndragiriHulu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Indragiri Hulu";
+  sch:timbulanSampah 195.0;
+  sch:persentaseSampahTerkelola 25.01;
+  sch:menyediakan ind:TPA_KabupatenIndragiriHulu .
+
+ind:TPA_KabupatenIndragiriHulu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Indragiri%20Hulu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPadangLawas a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Padang Lawas";
+  sch:timbulanSampah 193.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenPadangLawas .
+
+ind:TPA_KabupatenPadangLawas a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Padang%20Lawas;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBulukumba a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bulukumba";
+  sch:timbulanSampah 192.0;
+  sch:persentaseSampahTerkelola 22.1 .
+
+ind:KabupatenLuwu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Luwu";
+  sch:timbulanSampah 192.0;
+  sch:persentaseSampahTerkelola 0.1;
+  sch:menyediakan ind:TPA_KabupatenLuwu .
+
+ind:TPA_KabupatenLuwu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Luwu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBungo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bungo";
+  sch:timbulanSampah 190.0;
+  sch:persentaseSampahTerkelola 26.33;
+  sch:menyediakan ind:TPA_KabupatenBungo .
+
+ind:TPA_KabupatenBungo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bungo;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenBanggai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Banggai";
+  sch:timbulanSampah 189.0;
+  sch:persentaseSampahTerkelola 0.7;
+  sch:menyediakan ind:TPA_KabupatenBanggai .
+
+ind:TPA_KabupatenBanggai a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Banggai;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaKendari a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Kendari";
+  sch:timbulanSampah 189.0;
+  sch:persentaseSampahTerkelola 53.1;
+  sch:menyediakan ind:TPA_KotaKendari .
+
+ind:TPA_KotaKendari a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Kendari;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMerangin a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Merangin";
+  sch:timbulanSampah 187.0;
+  sch:persentaseSampahTerkelola 0.2;
+  sch:menyediakan ind:TPA_KabupatenMerangin .
+
+ind:TPA_KabupatenMerangin a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Merangin;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaSukabumi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Sukabumi";
+  sch:timbulanSampah 186.0;
+  sch:persentaseSampahTerkelola 14.23;
+  sch:menyediakan ind:TPA_KotaSukabumi .
+
+ind:TPA_KotaSukabumi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Sukabumi;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBengkuluUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bengkulu Utara";
+  sch:timbulanSampah 186.0;
+  sch:persentaseSampahTerkelola 80.34;
+  sch:menyediakan ind:TPA_KabupatenBengkuluUtara .
+
+ind:TPA_KabupatenBengkuluUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bengkulu%20Utara;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPasamanBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pasaman Barat";
+  sch:timbulanSampah 185.0;
+  sch:persentaseSampahTerkelola 5.14;
+  sch:menyediakan ind:TPA_KabupatenPasamanBarat .
+
+ind:TPA_KabupatenPasamanBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pasaman%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenAcehTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Aceh Timur";
+  sch:timbulanSampah 185.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenAcehTimur .
+
+ind:TPA_KabupatenAcehTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Aceh%20Timur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBatuBara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Batu Bara";
+  sch:timbulanSampah 184.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenBatuBara .
+
+ind:TPA_KabupatenBatuBara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Batu%20Bara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaKediri a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Kediri";
+  sch:timbulanSampah 182.0;
+  sch:persentaseSampahTerkelola 8.43;
+  sch:menyediakan ind:TPA_KotaKediri .
+
+ind:TPA_KotaKediri a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Kediri;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBireuen a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bireuen";
+  sch:timbulanSampah 181.0;
+  sch:persentaseSampahTerkelola 33.45;
+  sch:menyediakan ind:TPA_KabupatenBireuen .
+
+ind:TPA_KabupatenBireuen a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bireuen;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPidie a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pidie";
+  sch:timbulanSampah 181.0;
+  sch:persentaseSampahTerkelola 12.34;
+  sch:menyediakan ind:TPA_KabupatenPidie .
+
+ind:TPA_KabupatenPidie a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pidie;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTulangBawang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tulang Bawang";
+  sch:timbulanSampah 180.0;
+  sch:persentaseSampahTerkelola 10.13;
+  sch:menyediakan ind:TPA_KabupatenTulangBawang .
+
+ind:TPA_KabupatenTulangBawang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tulang%20Bawang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenLahat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lahat";
+  sch:timbulanSampah 180.0;
+  sch:persentaseSampahTerkelola 58.37;
+  sch:menyediakan ind:TPA_KabupatenLahat .
+
+ind:TPA_KabupatenLahat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lahat;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaTarakan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Tarakan";
+  sch:timbulanSampah 179.0;
+  sch:persentaseSampahTerkelola 17.88;
+  sch:menyediakan ind:TPA_KotaTarakan .
+
+ind:TPA_KotaTarakan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Tarakan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenOganIlir a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Ogan Ilir";
+  sch:timbulanSampah 178.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenOganIlir .
+
+ind:TPA_KabupatenOganIlir a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Ogan%20Ilir;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPangandaran a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pangandaran";
+  sch:timbulanSampah 178.0;
+  sch:persentaseSampahTerkelola 36.53;
+  sch:menyediakan ind:TPA_KabupatenPangandaran .
+
+ind:TPA_KabupatenPangandaran a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pangandaran;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaDumai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Dumai";
+  sch:timbulanSampah 178.0;
+  sch:persentaseSampahTerkelola 22.92;
+  sch:menyediakan ind:TPA_KotaDumai .
+
+ind:TPA_KotaDumai a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Dumai;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMinahasa a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Minahasa";
+  sch:timbulanSampah 177.0;
+  sch:persentaseSampahTerkelola 0.36;
+  sch:menyediakan ind:TPA_KabupatenMinahasa .
+
+ind:TPA_KabupatenMinahasa a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Minahasa;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaTegal a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Tegal";
+  sch:timbulanSampah 177.0;
+  sch:persentaseSampahTerkelola 32.06;
+  sch:menyediakan ind:TPA_KotaTegal .
+
+ind:TPA_KotaTegal a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Tegal;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTanahBumbu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tanah Bumbu";
+  sch:timbulanSampah 176.0;
+  sch:persentaseSampahTerkelola 73.16;
+  sch:menyediakan ind:TPA_KabupatenTanahBumbu .
+
+ind:TPA_KabupatenTanahBumbu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tanah%20Bumbu;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPringsewu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pringsewu";
+  sch:timbulanSampah 175.0;
+  sch:persentaseSampahTerkelola 7.6;
+  sch:menyediakan ind:TPA_KabupatenPringsewu .
+
+ind:TPA_KabupatenPringsewu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pringsewu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPelalawan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pelalawan";
+  sch:timbulanSampah 174.0;
+  sch:persentaseSampahTerkelola 2.49;
+  sch:menyediakan ind:TPA_KabupatenPelalawan .
+
+ind:TPA_KabupatenPelalawan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pelalawan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMusiRawas a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Musi Rawas";
+  sch:timbulanSampah 172.0;
+  sch:persentaseSampahTerkelola 20.06;
+  sch:menyediakan ind:TPA_KabupatenMusiRawas .
+
+ind:TPA_KabupatenMusiRawas a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Musi%20Rawas;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaSorong a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Sorong";
+  sch:timbulanSampah 172.0;
+  sch:persentaseSampahTerkelola 17.15 .
+
+ind:KabupatenOganKomeringUluSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Ogan Komering Ulu Selatan";
+  sch:timbulanSampah 169.0;
+  sch:persentaseSampahTerkelola 54.76;
+  sch:menyediakan ind:TPA_KabupatenOganKomeringUluSelatan .
+
+ind:TPA_KabupatenOganKomeringUluSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Ogan%20Komering%20Ulu%20Selatan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenGorontalo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Gorontalo";
+  sch:timbulanSampah 169.0;
+  sch:persentaseSampahTerkelola 21.37;
+  sch:menyediakan ind:TPA_KabupatenGorontalo .
+
+ind:TPA_KabupatenGorontalo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Gorontalo;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTanjungJabungBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tanjung Jabung Barat";
+  sch:timbulanSampah 167.0;
+  sch:persentaseSampahTerkelola 0.04;
+  sch:menyediakan ind:TPA_KabupatenTanjungJabungBarat .
+
+ind:TPA_KabupatenTanjungJabungBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tanjung%20Jabung%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLuwuUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Luwu Utara";
+  sch:timbulanSampah 167.0;
+  sch:persentaseSampahTerkelola 1.18;
+  sch:menyediakan ind:TPA_KabupatenLuwuUtara .
+
+ind:TPA_KabupatenLuwuUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Luwu%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLandak a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Landak";
+  sch:timbulanSampah 166.0;
+  sch:persentaseSampahTerkelola 0.45;
+  sch:menyediakan ind:TPA_KabupatenLandak .
+
+ind:TPA_KabupatenLandak a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Landak;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSidenrengRappang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sidenreng Rappang";
+  sch:timbulanSampah 165.0;
+  sch:persentaseSampahTerkelola 71.49;
+  sch:menyediakan ind:TPA_KabupatenSidenrengRappang .
+
+ind:TPA_KabupatenSidenrengRappang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sidenreng%20Rappang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaPadangsidimpuan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Padangsidimpuan";
+  sch:timbulanSampah 165.0;
+  sch:persentaseSampahTerkelola 15.78;
+  sch:menyediakan ind:TPA_KotaPadangsidimpuan .
+
+ind:TPA_KotaPadangsidimpuan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Padangsidimpuan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenDairi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Dairi";
+  sch:timbulanSampah 165.0;
+  sch:persentaseSampahTerkelola 1.51;
+  sch:menyediakan ind:TPA_KabupatenDairi .
+
+ind:TPA_KabupatenDairi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Dairi;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLimaPuluhKota a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lima Puluh Kota";
+  sch:timbulanSampah 164.0;
+  sch:persentaseSampahTerkelola 11.3 .
+
+ind:KabupatenSolok a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Solok";
+  sch:timbulanSampah 164.0;
+  sch:persentaseSampahTerkelola 26.92;
+  sch:menyediakan ind:TPA_KabupatenSolok .
+
+ind:TPA_KabupatenSolok a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Solok;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenJembrana a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Jembrana";
+  sch:timbulanSampah 164.0;
+  sch:persentaseSampahTerkelola 34.59;
+  sch:menyediakan ind:TPA_KabupatenJembrana .
+
+ind:TPA_KabupatenJembrana a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Jembrana;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKonaweSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Konawe Selatan";
+  sch:timbulanSampah 163.0;
+  sch:persentaseSampahTerkelola 9.91;
+  sch:menyediakan ind:TPA_KabupatenKonaweSelatan .
+
+ind:TPA_KabupatenKonaweSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Konawe%20Selatan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaPalangkaRaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Palangka Raya";
+  sch:timbulanSampah 162.0;
+  sch:persentaseSampahTerkelola 75.19;
+  sch:menyediakan ind:TPA_KotaPalangkaRaya .
+
+ind:TPA_KotaPalangkaRaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Palangka%20Raya;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaPekalongan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Pekalongan";
+  sch:timbulanSampah 162.0;
+  sch:persentaseSampahTerkelola 39.85;
+  sch:menyediakan ind:TPA_KotaPekalongan .
+
+ind:TPA_KotaPekalongan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Pekalongan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLuwuTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Luwu Timur";
+  sch:timbulanSampah 162.0;
+  sch:persentaseSampahTerkelola 79.15;
+  sch:menyediakan ind:TPA_KabupatenLuwuTimur .
+
+ind:TPA_KabupatenLuwuTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Luwu%20Timur;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPesisirSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pesisir Selatan";
+  sch:timbulanSampah 162.0;
+  sch:persentaseSampahTerkelola 28.07;
+  sch:menyediakan ind:TPA_KabupatenPesisirSelatan .
+
+ind:TPA_KabupatenPesisirSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pesisir%20Selatan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTapanuliSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tapanuli Selatan";
+  sch:timbulanSampah 161.0;
+  sch:persentaseSampahTerkelola 0.17;
+  sch:menyediakan ind:TPA_KabupatenTapanuliSelatan .
+
+ind:TPA_KabupatenTapanuliSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tapanuli%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaLubuklinggau a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Lubuklinggau";
+  sch:timbulanSampah 161.0;
+  sch:persentaseSampahTerkelola 0.02;
+  sch:menyediakan ind:TPA_KotaLubuklinggau .
+
+ind:TPA_KotaLubuklinggau a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Lubuklinggau;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaPematangSiantar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Pematang Siantar";
+  sch:timbulanSampah 161.0;
+  sch:persentaseSampahTerkelola 7.07;
+  sch:menyediakan ind:TPA_KotaPematangSiantar .
+
+ind:TPA_KotaPematangSiantar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Pematang%20Siantar;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLabuhanBatuUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Labuhan Batu Utara";
+  sch:timbulanSampah 160.0;
+  sch:persentaseSampahTerkelola 3.46;
+  sch:menyediakan ind:TPA_KabupatenLabuhanBatuUtara .
+
+ind:TPA_KabupatenLabuhanBatuUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Labuhan%20Batu%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTakalar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Takalar";
+  sch:timbulanSampah 159.0;
+  sch:persentaseSampahTerkelola 1.07;
+  sch:menyediakan ind:TPA_KabupatenTakalar .
+
+ind:TPA_KabupatenTakalar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Takalar;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaBengkulu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Bengkulu";
+  sch:timbulanSampah 159.0;
+  sch:persentaseSampahTerkelola 1.33;
+  sch:menyediakan ind:TPA_KotaBengkulu .
+
+ind:TPA_KotaBengkulu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Bengkulu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenDonggala a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Donggala";
+  sch:timbulanSampah 157.0;
+  sch:persentaseSampahTerkelola 24.81;
+  sch:menyediakan ind:TPA_KabupatenDonggala .
+
+ind:TPA_KabupatenDonggala a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Donggala;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKupang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kupang";
+  sch:timbulanSampah 156.0;
+  sch:persentaseSampahTerkelola 52.32 .
+
+ind:KabupatenOganKomeringUlu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Ogan Komering Ulu";
+  sch:timbulanSampah 156.0;
+  sch:persentaseSampahTerkelola 0.08;
+  sch:menyediakan ind:TPA_KabupatenOganKomeringUlu .
+
+ind:TPA_KabupatenOganKomeringUlu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Ogan%20Komering%20Ulu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaTanjungPinang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Tanjung Pinang";
+  sch:timbulanSampah 156.0;
+  sch:persentaseSampahTerkelola 29.0;
+  sch:menyediakan ind:TPA_KotaTanjungPinang .
+
+ind:TPA_KotaTanjungPinang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Tanjung%20Pinang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaBinjai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Binjai";
+  sch:timbulanSampah 154.0;
+  sch:persentaseSampahTerkelola 21.43;
+  sch:menyediakan ind:TPA_KotaBinjai .
+
+ind:TPA_KotaBinjai a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Binjai;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBerau a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Berau";
+  sch:timbulanSampah 150.0;
+  sch:persentaseSampahTerkelola 10.86;
+  sch:menyediakan ind:TPA_KabupatenBerau .
+
+ind:TPA_KabupatenBerau a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Berau;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaPasuruan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Pasuruan";
+  sch:timbulanSampah 149.0;
+  sch:persentaseSampahTerkelola 92.82;
+  sch:menyediakan ind:TPA_KotaPasuruan .
+
+ind:TPA_KotaPasuruan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Pasuruan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenAcehBesar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Aceh Besar";
+  sch:timbulanSampah 149.0;
+  sch:persentaseSampahTerkelola 1.9;
+  sch:menyediakan ind:TPA_KabupatenAcehBesar .
+
+ind:TPA_KabupatenAcehBesar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Aceh%20Besar;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenYahukimo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Yahukimo";
+  sch:timbulanSampah 149.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenMamuju a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mamuju";
+  sch:timbulanSampah 149.0;
+  sch:persentaseSampahTerkelola 5.15;
+  sch:menyediakan ind:TPA_KabupatenMamuju .
+
+ind:TPA_KabupatenMamuju a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Mamuju;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKuantanSingingi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kuantan Singingi";
+  sch:timbulanSampah 146.0;
+  sch:persentaseSampahTerkelola 25.34;
+  sch:menyediakan ind:TPA_KabupatenKuantanSingingi .
+
+ind:TPA_KabupatenKuantanSingingi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kuantan%20Singingi;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTanahLaut a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tanah Laut";
+  sch:timbulanSampah 146.0;
+  sch:persentaseSampahTerkelola 28.56;
+  sch:menyediakan ind:TPA_KabupatenTanahLaut .
+
+ind:TPA_KabupatenTanahLaut a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tanah%20Laut;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPangkajeneKepulauan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pangkajene Kepulauan";
+  sch:timbulanSampah 145.0;
+  sch:persentaseSampahTerkelola 52.74;
+  sch:menyediakan ind:TPA_KabupatenPangkajeneKepulauan .
+
+ind:TPA_KabupatenPangkajeneKepulauan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pangkajene%20Kepulauan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenRejangLebong a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Rejang Lebong";
+  sch:timbulanSampah 144.0;
+  sch:persentaseSampahTerkelola 0.42;
+  sch:menyediakan ind:TPA_KabupatenRejangLebong .
+
+ind:TPA_KabupatenRejangLebong a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Rejang%20Lebong;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaGorontalo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Gorontalo";
+  sch:timbulanSampah 143.0;
+  sch:persentaseSampahTerkelola 66.04;
+  sch:menyediakan ind:TPA_KotaGorontalo .
+
+ind:TPA_KotaGorontalo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Gorontalo;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTebo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tebo";
+  sch:timbulanSampah 143.0;
+  sch:persentaseSampahTerkelola 32.82;
+  sch:menyediakan ind:TPA_KabupatenTebo .
+
+ind:TPA_KabupatenTebo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tebo;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKotawaringinBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kotawaringin Barat";
+  sch:timbulanSampah 141.0;
+  sch:persentaseSampahTerkelola 69.67;
+  sch:menyediakan ind:TPA_KabupatenKotawaringinBarat .
+
+ind:TPA_KabupatenKotawaringinBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kotawaringin%20Barat;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSikka a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sikka";
+  sch:timbulanSampah 139.0;
+  sch:persentaseSampahTerkelola 23.14;
+  sch:menyediakan ind:TPA_KabupatenSikka .
+
+ind:TPA_KabupatenSikka a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sikka;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBangka a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bangka";
+  sch:timbulanSampah 139.0;
+  sch:persentaseSampahTerkelola 7.12;
+  sch:menyediakan ind:TPA_KabupatenBangka .
+
+ind:TPA_KabupatenBangka a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bangka;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTabalong a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tabalong";
+  sch:timbulanSampah 139.0;
+  sch:persentaseSampahTerkelola 66.31;
+  sch:menyediakan ind:TPA_KabupatenTabalong .
+
+ind:TPA_KabupatenTabalong a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tabalong;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSigi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sigi";
+  sch:timbulanSampah 139.0;
+  sch:persentaseSampahTerkelola 31.41;
+  sch:menyediakan ind:TPA_KabupatenSigi .
+
+ind:TPA_KabupatenSigi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sigi;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSinjai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sinjai";
+  sch:timbulanSampah 138.0;
+  sch:persentaseSampahTerkelola 9.42;
+  sch:menyediakan ind:TPA_KabupatenSinjai .
+
+ind:TPA_KabupatenSinjai a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sinjai;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaBukittinggi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Bukittinggi";
+  sch:timbulanSampah 136.0;
+  sch:persentaseSampahTerkelola 14.11 .
+
+ind:KabupatenManggarai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Manggarai";
+  sch:timbulanSampah 136.0;
+  sch:persentaseSampahTerkelola 30.61;
+  sch:menyediakan ind:TPA_KabupatenManggarai .
+
+ind:TPA_KabupatenManggarai a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Manggarai;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenHuluSungaiTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Hulu Sungai Tengah";
+  sch:timbulanSampah 135.0;
+  sch:persentaseSampahTerkelola 52.0;
+  sch:menyediakan ind:TPA_KabupatenHuluSungaiTengah .
+
+ind:TPA_KabupatenHuluSungaiTengah a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Hulu%20Sungai%20Tengah;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenEmpatLawang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Empat Lawang";
+  sch:timbulanSampah 135.0;
+  sch:persentaseSampahTerkelola 0.88;
+  sch:menyediakan ind:TPA_KabupatenEmpatLawang .
+
+ind:TPA_KabupatenEmpatLawang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Empat%20Lawang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTorajaUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Toraja Utara";
+  sch:timbulanSampah 133.0;
+  sch:persentaseSampahTerkelola 35.04;
+  sch:menyediakan ind:TPA_KabupatenTorajaUtara .
+
+ind:TPA_KabupatenTorajaUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Toraja%20Utara;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKonawe a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Konawe";
+  sch:timbulanSampah 133.0;
+  sch:persentaseSampahTerkelola 14.09 .
+
+ind:KabupatenTapanuliUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tapanuli Utara";
+  sch:timbulanSampah 132.0;
+  sch:persentaseSampahTerkelola 0.05;
+  sch:menyediakan ind:TPA_KabupatenTapanuliUtara .
+
+ind:TPA_KabupatenTapanuliUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tapanuli%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLabuhanBatuSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Labuhan Batu Selatan";
+  sch:timbulanSampah 132.0;
+  sch:persentaseSampahTerkelola 5.74;
+  sch:menyediakan ind:TPA_KabupatenLabuhanBatuSelatan .
+
+ind:TPA_KabupatenLabuhanBatuSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Labuhan%20Batu%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKotaBaru a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kota Baru";
+  sch:timbulanSampah 132.0;
+  sch:persentaseSampahTerkelola 8.35;
+  sch:menyediakan ind:TPA_KabupatenKotaBaru .
+
+ind:TPA_KabupatenKotaBaru a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kota%20Baru;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTanahDatar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tanah Datar";
+  sch:timbulanSampah 131.0;
+  sch:persentaseSampahTerkelola 58.96;
+  sch:menyediakan ind:TPA_KabupatenTanahDatar .
+
+ind:TPA_KabupatenTanahDatar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tanah%20Datar;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTanaToraja a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tana Toraja";
+  sch:timbulanSampah 129.0;
+  sch:persentaseSampahTerkelola 66.11;
+  sch:menyediakan ind:TPA_KabupatenTanaToraja .
+
+ind:TPA_KabupatenTanaToraja a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tana%20Toraja;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenHalmaheraSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Halmahera Selatan";
+  sch:timbulanSampah 129.0;
+  sch:persentaseSampahTerkelola 1.01;
+  sch:menyediakan ind:TPA_KabupatenHalmaheraSelatan .
+
+ind:TPA_KabupatenHalmaheraSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Halmahera%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSumbaBaratDaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sumba Barat Daya";
+  sch:timbulanSampah 129.0;
+  sch:persentaseSampahTerkelola 32.49;
+  sch:menyediakan ind:TPA_KabupatenSumbaBaratDaya .
+
+ind:TPA_KabupatenSumbaBaratDaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sumba%20Barat%20Daya;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaBitung a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Bitung";
+  sch:timbulanSampah 129.0;
+  sch:persentaseSampahTerkelola 4.94;
+  sch:menyediakan ind:TPA_KotaBitung .
+
+ind:TPA_KotaBitung a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Bitung;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBolaangMongondow a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bolaang Mongondow";
+  sch:timbulanSampah 129.0;
+  sch:persentaseSampahTerkelola 0.89;
+  sch:menyediakan ind:TPA_KabupatenBolaangMongondow .
+
+ind:TPA_KabupatenBolaangMongondow a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bolaang%20Mongondow;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBolaangMongondowTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bolaang Mongondow Timur";
+  sch:timbulanSampah 129.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenPaser a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Paser";
+  sch:timbulanSampah 128.0;
+  sch:persentaseSampahTerkelola 73.49;
+  sch:menyediakan ind:TPA_KabupatenPaser .
+
+ind:TPA_KabupatenPaser a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Paser;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPoso a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Poso";
+  sch:timbulanSampah 128.0;
+  sch:persentaseSampahTerkelola 30.09 .
+
+ind:KabupatenKerinci a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kerinci";
+  sch:timbulanSampah 128.0;
+  sch:persentaseSampahTerkelola 38.91;
+  sch:menyediakan ind:TPA_KabupatenKerinci .
+
+ind:TPA_KabupatenKerinci a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kerinci;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaTebingTinggi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Tebing Tinggi";
+  sch:timbulanSampah 128.0;
+  sch:persentaseSampahTerkelola 96.91;
+  sch:menyediakan ind:TPA_KotaTebingTinggi .
+
+ind:TPA_KotaTebingTinggi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Tebing%20Tinggi;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPasaman a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pasaman";
+  sch:timbulanSampah 127.0;
+  sch:persentaseSampahTerkelola 21.93;
+  sch:menyediakan ind:TPA_KabupatenPasaman .
+
+ind:TPA_KabupatenPasaman a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pasaman;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBatangHari a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Batang Hari";
+  sch:timbulanSampah 127.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenBatangHari .
+
+ind:TPA_KabupatenBatangHari a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Batang%20Hari;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenLampungBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lampung Barat";
+  sch:timbulanSampah 126.0;
+  sch:persentaseSampahTerkelola 28.1;
+  sch:menyediakan ind:TPA_KabupatenLampungBarat .
+
+ind:TPA_KabupatenLampungBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lampung%20Barat;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKolaka a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kolaka";
+  sch:timbulanSampah 126.0;
+  sch:persentaseSampahTerkelola 65.4;
+  sch:menyediakan ind:TPA_KabupatenKolaka .
+
+ind:TPA_KabupatenKolaka a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kolaka;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenAcehTamiang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Aceh Tamiang";
+  sch:timbulanSampah 124.0;
+  sch:persentaseSampahTerkelola 28.12;
+  sch:menyediakan ind:TPA_KabupatenAcehTamiang .
+
+ind:TPA_KabupatenAcehTamiang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Aceh%20Tamiang;
+  sch:menggunakanMetode ind:MetodeLahanUrugSaniter .
+
+ind:KabupatenSarolangun a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sarolangun";
+  sch:timbulanSampah 123.0;
+  sch:persentaseSampahTerkelola 0.93 .
+
+ind:KotaProbolinggo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Probolinggo";
+  sch:timbulanSampah 122.0;
+  sch:persentaseSampahTerkelola 22.88;
+  sch:menyediakan ind:TPA_KotaProbolinggo .
+
+ind:TPA_KotaProbolinggo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Probolinggo;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaBatu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Batu";
+  sch:timbulanSampah 122.0;
+  sch:persentaseSampahTerkelola 59.66;
+  sch:menyediakan ind:TPA_KotaBatu .
+
+ind:TPA_KotaBatu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Batu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenDharmasraya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Dharmasraya";
+  sch:timbulanSampah 122.0;
+  sch:persentaseSampahTerkelola 24.47 .
+
+ind:KabupatenSoppeng a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Soppeng";
+  sch:timbulanSampah 121.0;
+  sch:persentaseSampahTerkelola 70.96;
+  sch:menyediakan ind:TPA_KabupatenSoppeng .
+
+ind:TPA_KabupatenSoppeng a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Soppeng;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenAcehTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Aceh Tengah";
+  sch:timbulanSampah 121.0;
+  sch:persentaseSampahTerkelola 8.76;
+  sch:menyediakan ind:TPA_KabupatenAcehTengah .
+
+ind:TPA_KabupatenAcehTengah a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Aceh%20Tengah;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMinahasaUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Minahasa Utara";
+  sch:timbulanSampah 120.0;
+  sch:persentaseSampahTerkelola 0.66;
+  sch:menyediakan ind:TPA_KabupatenMinahasaUtara .
+
+ind:TPA_KabupatenMinahasaUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Minahasa%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBengkayang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bengkayang";
+  sch:timbulanSampah 120.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenBengkayang .
+
+ind:TPA_KabupatenBengkayang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bengkayang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenHuluSungaiSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Hulu Sungai Selatan";
+  sch:timbulanSampah 119.0;
+  sch:persentaseSampahTerkelola 55.07;
+  sch:menyediakan ind:TPA_KabupatenHuluSungaiSelatan .
+
+ind:TPA_KabupatenHuluSungaiSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Hulu%20Sungai%20Selatan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenHuluSungaiUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Hulu Sungai Utara";
+  sch:timbulanSampah 119.0;
+  sch:persentaseSampahTerkelola 33.69;
+  sch:menyediakan ind:TPA_KabupatenHuluSungaiUtara .
+
+ind:TPA_KabupatenHuluSungaiUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Hulu%20Sungai%20Utara;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTanjungJabungTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tanjung Jabung Timur";
+  sch:timbulanSampah 118.0;
+  sch:persentaseSampahTerkelola 0.34;
+  sch:menyediakan ind:TPA_KabupatenTanjungJabungTimur .
+
+ind:TPA_KabupatenTanjungJabungTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tanjung%20Jabung%20Timur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTulangBawangBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tulang Bawang Barat";
+  sch:timbulanSampah 118.0;
+  sch:persentaseSampahTerkelola 3.27;
+  sch:menyediakan ind:TPA_KabupatenTulangBawangBarat .
+
+ind:TPA_KabupatenTulangBawangBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tulang%20Bawang%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTolitoli a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Toli-toli";
+  sch:timbulanSampah 118.0;
+  sch:persentaseSampahTerkelola 2.03;
+  sch:menyediakan ind:TPA_KabupatenTolitoli .
+
+ind:TPA_KabupatenTolitoli a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Toli-toli;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenManggaraiBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Manggarai Barat";
+  sch:timbulanSampah 118.0;
+  sch:persentaseSampahTerkelola 41.81;
+  sch:menyediakan ind:TPA_KabupatenManggaraiBarat .
+
+ind:TPA_KabupatenManggaraiBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Manggarai%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenManggaraiTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Manggarai Timur";
+  sch:timbulanSampah 118.0;
+  sch:persentaseSampahTerkelola 59.61;
+  sch:menyediakan ind:TPA_KabupatenManggaraiTimur .
+
+ind:TPA_KabupatenManggaraiTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Manggarai%20Timur;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPuncakJaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Puncak Jaya";
+  sch:timbulanSampah 118.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenFloresTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Flores Timur";
+  sch:timbulanSampah 117.0;
+  sch:persentaseSampahTerkelola 36.74;
+  sch:menyediakan ind:TPA_KabupatenFloresTimur .
+
+ind:TPA_KabupatenFloresTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Flores%20Timur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBangkaTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bangka Tengah";
+  sch:timbulanSampah 116.0;
+  sch:persentaseSampahTerkelola 18.6;
+  sch:menyediakan ind:TPA_KabupatenBangkaTengah .
+
+ind:TPA_KabupatenBangkaTengah a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bangka%20Tengah;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenAcehTenggara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Aceh Tenggara";
+  sch:timbulanSampah 116.0;
+  sch:persentaseSampahTerkelola 28.36;
+  sch:menyediakan ind:TPA_KabupatenAcehTenggara .
+
+ind:TPA_KabupatenAcehTenggara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Aceh%20Tenggara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaSalatiga a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Salatiga";
+  sch:timbulanSampah 115.0;
+  sch:persentaseSampahTerkelola 30.78;
+  sch:menyediakan ind:TPA_KotaSalatiga .
+
+ind:TPA_KotaSalatiga a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Salatiga;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMuna a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Muna";
+  sch:timbulanSampah 114.0;
+  sch:persentaseSampahTerkelola 3.8;
+  sch:menyediakan ind:TPA_KabupatenMuna .
+
+ind:TPA_KabupatenMuna a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Muna;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBangli a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bangli";
+  sch:timbulanSampah 114.0;
+  sch:persentaseSampahTerkelola 27.45;
+  sch:menyediakan ind:TPA_KabupatenBangli .
+
+ind:TPA_KabupatenBangli a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bangli;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenEnde a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Ende";
+  sch:timbulanSampah 114.0;
+  sch:persentaseSampahTerkelola 42.98;
+  sch:menyediakan ind:TPA_KabupatenEnde .
+
+ind:TPA_KabupatenEnde a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Ende;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenJayawijaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Jayawijaya";
+  sch:timbulanSampah 113.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenJayawijaya .
+
+ind:TPA_KabupatenJayawijaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Jayawijaya;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenDompu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Dompu";
+  sch:timbulanSampah 113.0;
+  sch:persentaseSampahTerkelola 1.15;
+  sch:menyediakan ind:TPA_KabupatenDompu .
+
+ind:TPA_KabupatenDompu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Dompu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKlungkung a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Klungkung";
+  sch:timbulanSampah 112.0;
+  sch:persentaseSampahTerkelola 58.13;
+  sch:menyediakan ind:TPA_KabupatenKlungkung .
+
+ind:TPA_KabupatenKlungkung a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Klungkung;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaMetro a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Metro";
+  sch:timbulanSampah 112.0;
+  sch:persentaseSampahTerkelola 11.98;
+  sch:menyediakan ind:TPA_KotaMetro .
+
+ind:TPA_KotaMetro a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Metro;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaMadiun a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Madiun";
+  sch:timbulanSampah 111.0;
+  sch:persentaseSampahTerkelola 11.21;
+  sch:menyediakan ind:TPA_KotaMadiun .
+
+ind:TPA_KotaMadiun a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Madiun;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSumbaTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sumba Timur";
+  sch:timbulanSampah 111.0;
+  sch:persentaseSampahTerkelola 22.33;
+  sch:menyediakan ind:TPA_KabupatenSumbaTimur .
+
+ind:TPA_KabupatenSumbaTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sumba%20Timur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKapuasHulu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kapuas Hulu";
+  sch:timbulanSampah 110.0;
+  sch:persentaseSampahTerkelola 0.91;
+  sch:menyediakan ind:TPA_KabupatenKapuasHulu .
+
+ind:TPA_KabupatenKapuasHulu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kapuas%20Hulu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSeramBagianBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Seram Bagian Barat";
+  sch:timbulanSampah 109.0;
+  sch:persentaseSampahTerkelola 0.98;
+  sch:menyediakan ind:TPA_KabupatenSeramBagianBarat .
+
+ind:TPA_KabupatenSeramBagianBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Seram%20Bagian%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBantaeng a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bantaeng";
+  sch:timbulanSampah 109.0;
+  sch:persentaseSampahTerkelola 55.63;
+  sch:menyediakan ind:TPA_KabupatenBantaeng .
+
+ind:TPA_KabupatenBantaeng a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bantaeng;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTobaSamosir a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Toba Samosir";
+  sch:timbulanSampah 108.0;
+  sch:persentaseSampahTerkelola 0.48;
+  sch:menyediakan ind:TPA_KabupatenTobaSamosir .
+
+ind:TPA_KabupatenTobaSamosir a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Toba%20Samosir;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSeluma a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Seluma";
+  sch:timbulanSampah 108.0;
+  sch:persentaseSampahTerkelola 0.47 .
+
+ind:KabupatenTimorTengahUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Timor Tengah Utara";
+  sch:timbulanSampah 106.0;
+  sch:persentaseSampahTerkelola 49.06 .
+
+ind:KotaPangkalPinang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Pangkal Pinang";
+  sch:timbulanSampah 106.0;
+  sch:persentaseSampahTerkelola 4.94;
+  sch:menyediakan ind:TPA_KotaPangkalPinang .
+
+ind:TPA_KotaPangkalPinang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Pangkal%20Pinang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaTernate a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Ternate";
+  sch:timbulanSampah 105.0;
+  sch:persentaseSampahTerkelola 5.74;
+  sch:menyediakan ind:TPA_KotaTernate .
+
+ind:TPA_KotaTernate a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Ternate;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLombokUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lombok Utara";
+  sch:timbulanSampah 105.0;
+  sch:persentaseSampahTerkelola 12.85;
+  sch:menyediakan ind:TPA_KabupatenLombokUtara .
+
+ind:TPA_KabupatenLombokUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lombok%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenAcehBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Aceh Barat";
+  sch:timbulanSampah 105.0;
+  sch:persentaseSampahTerkelola 63.16;
+  sch:menyediakan ind:TPA_KabupatenAcehBarat .
+
+ind:TPA_KabupatenAcehBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Aceh%20Barat;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenManokwari a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Manokwari";
+  sch:timbulanSampah 104.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenHumbangHasundutan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Humbang Hasundutan";
+  sch:timbulanSampah 104.0;
+  sch:persentaseSampahTerkelola 37.89;
+  sch:menyediakan ind:TPA_KabupatenHumbangHasundutan .
+
+ind:TPA_KabupatenHumbangHasundutan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Humbang%20Hasundutan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenHalmaheraUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Halmahera Utara";
+  sch:timbulanSampah 103.0;
+  sch:persentaseSampahTerkelola 14.34;
+  sch:menyediakan ind:TPA_KabupatenHalmaheraUtara .
+
+ind:TPA_KabupatenHalmaheraUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Halmahera%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMerauke a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Merauke";
+  sch:timbulanSampah 102.0;
+  sch:persentaseSampahTerkelola 9.26 .
+
+ind:KotaLhokseumawe a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Lhokseumawe";
+  sch:timbulanSampah 102.0;
+  sch:persentaseSampahTerkelola 12.45;
+  sch:menyediakan ind:TPA_KotaLhokseumawe .
+
+ind:TPA_KotaLhokseumawe a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Lhokseumawe;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenJayapura a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Jayapura";
+  sch:timbulanSampah 102.0;
+  sch:persentaseSampahTerkelola 4.84;
+  sch:menyediakan ind:TPA_KabupatenJayapura .
+
+ind:TPA_KabupatenJayapura a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Jayapura;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaPrabumulih a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Prabumulih";
+  sch:timbulanSampah 102.0;
+  sch:persentaseSampahTerkelola 21.86;
+  sch:menyediakan ind:TPA_KotaPrabumulih .
+
+ind:TPA_KotaPrabumulih a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Prabumulih;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSijunjung a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sijunjung";
+  sch:timbulanSampah 101.0;
+  sch:persentaseSampahTerkelola 47.98;
+  sch:menyediakan ind:TPA_KabupatenSijunjung .
+
+ind:TPA_KabupatenSijunjung a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sijunjung;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPenajamPaserUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Penajam Paser Utara";
+  sch:timbulanSampah 101.0;
+  sch:persentaseSampahTerkelola 69.55;
+  sch:menyediakan ind:TPA_KabupatenPenajamPaserUtara .
+
+ind:TPA_KabupatenPenajamPaserUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Penajam%20Paser%20Utara;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenMukomuko a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mukomuko";
+  sch:timbulanSampah 101.0;
+  sch:persentaseSampahTerkelola 0.05;
+  sch:menyediakan ind:TPA_KabupatenMukomuko .
+
+ind:TPA_KabupatenMukomuko a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Mukomuko;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBaritoKuala a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Barito Kuala";
+  sch:timbulanSampah 100.0;
+  sch:persentaseSampahTerkelola 30.24;
+  sch:menyediakan ind:TPA_KabupatenBaritoKuala .
+
+ind:TPA_KabupatenBaritoKuala a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Barito%20Kuala;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaMojokerto a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Mojokerto";
+  sch:timbulanSampah 99.0;
+  sch:persentaseSampahTerkelola 13.17;
+  sch:menyediakan ind:TPA_KotaMojokerto .
+
+ind:TPA_KotaMojokerto a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Mojokerto;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBelitung a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Belitung";
+  sch:timbulanSampah 99.0;
+  sch:persentaseSampahTerkelola 0.89;
+  sch:menyediakan ind:TPA_KabupatenBelitung .
+
+ind:TPA_KabupatenBelitung a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Belitung;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTolikara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tolikara";
+  sch:timbulanSampah 99.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KotaPayakumbuh a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Payakumbuh";
+  sch:timbulanSampah 98.0;
+  sch:persentaseSampahTerkelola 20.77 .
+
+ind:KabupatenMinahasaSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Minahasa Selatan";
+  sch:timbulanSampah 98.0;
+  sch:persentaseSampahTerkelola 3.06;
+  sch:menyediakan ind:TPA_KabupatenMinahasaSelatan .
+
+ind:TPA_KabupatenMinahasaSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Minahasa%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMesuji a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mesuji";
+  sch:timbulanSampah 98.0;
+  sch:persentaseSampahTerkelola 0.86;
+  sch:menyediakan ind:TPA_KabupatenMesuji .
+
+ind:TPA_KabupatenMesuji a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Mesuji;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMelawi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Melawi";
+  sch:timbulanSampah 97.0;
+  sch:persentaseSampahTerkelola 5.78;
+  sch:menyediakan ind:TPA_KabupatenMelawi .
+
+ind:TPA_KabupatenMelawi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Melawi;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaSingkawang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Singkawang";
+  sch:timbulanSampah 97.0;
+  sch:persentaseSampahTerkelola 11.87;
+  sch:menyediakan ind:TPA_KotaSingkawang .
+
+ind:TPA_KotaSingkawang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Singkawang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenAcehSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Aceh Selatan";
+  sch:timbulanSampah 97.0;
+  sch:persentaseSampahTerkelola 0.55;
+  sch:menyediakan ind:TPA_KabupatenAcehSelatan .
+
+ind:TPA_KabupatenAcehSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Aceh%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaGunungsitoli a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Gunungsitoli";
+  sch:timbulanSampah 97.0;
+  sch:persentaseSampahTerkelola 0.05;
+  sch:menyediakan ind:TPA_KotaGunungsitoli .
+
+ind:TPA_KotaGunungsitoli a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Gunungsitoli;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMajene a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Majene";
+  sch:timbulanSampah 96.0;
+  sch:persentaseSampahTerkelola 1.04;
+  sch:menyediakan ind:TPA_KabupatenMajene .
+
+ind:TPA_KabupatenMajene a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Majene;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaTanjungBalai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Tanjung Balai";
+  sch:timbulanSampah 94.0;
+  sch:persentaseSampahTerkelola 3.81;
+  sch:menyediakan ind:TPA_KotaTanjungBalai .
+
+ind:TPA_KotaTanjungBalai a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Tanjung%20Balai;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBelu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Belu";
+  sch:timbulanSampah 93.0;
+  sch:persentaseSampahTerkelola 31.8;
+  sch:menyediakan ind:TPA_KabupatenBelu .
+
+ind:TPA_KabupatenBelu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Belu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenAlor a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Alor";
+  sch:timbulanSampah 93.0;
+  sch:persentaseSampahTerkelola 25.17;
+  sch:menyediakan ind:TPA_KabupatenAlor .
+
+ind:TPA_KabupatenAlor a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Alor;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKutaiBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kutai Barat";
+  sch:timbulanSampah 93.0;
+  sch:persentaseSampahTerkelola 1.87;
+  sch:menyediakan ind:TPA_KabupatenKutaiBarat .
+
+ind:TPA_KabupatenKutaiBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kutai%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenEnrekang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Enrekang";
+  sch:timbulanSampah 93.0;
+  sch:persentaseSampahTerkelola 43.48;
+  sch:menyediakan ind:TPA_KabupatenEnrekang .
+
+ind:TPA_KabupatenEnrekang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Enrekang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaLangsa a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Langsa";
+  sch:timbulanSampah 92.0;
+  sch:persentaseSampahTerkelola 63.65;
+  sch:menyediakan ind:TPA_KotaLangsa .
+
+ind:TPA_KotaLangsa a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Langsa;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaPalopo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Palopo";
+  sch:timbulanSampah 91.0;
+  sch:persentaseSampahTerkelola 5.69;
+  sch:menyediakan ind:TPA_KotaPalopo .
+
+ind:TPA_KotaPalopo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Palopo;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSekadau a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sekadau";
+  sch:timbulanSampah 90.0;
+  sch:persentaseSampahTerkelola 1.05;
+  sch:menyediakan ind:TPA_KabupatenSekadau .
+
+ind:TPA_KabupatenSekadau a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sekadau;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBulungan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bulungan";
+  sch:timbulanSampah 88.0;
+  sch:persentaseSampahTerkelola 52.3;
+  sch:menyediakan ind:TPA_KabupatenBulungan .
+
+ind:TPA_KabupatenBulungan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bulungan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSeruyan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Seruyan";
+  sch:timbulanSampah 87.0;
+  sch:persentaseSampahTerkelola 0.07;
+  sch:menyediakan ind:TPA_KabupatenSeruyan .
+
+ind:TPA_KabupatenSeruyan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Seruyan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBengkuluSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bengkulu Selatan";
+  sch:timbulanSampah 87.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenBengkuluSelatan .
+
+ind:TPA_KabupatenBengkuluSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bengkulu%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMorowali a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Morowali";
+  sch:timbulanSampah 87.0;
+  sch:persentaseSampahTerkelola 89.72;
+  sch:menyediakan ind:TPA_KabupatenMorowali .
+
+ind:TPA_KabupatenMorowali a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Morowali;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenBangkaSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bangka Selatan";
+  sch:timbulanSampah 86.0;
+  sch:persentaseSampahTerkelola 65.79;
+  sch:menyediakan ind:TPA_KabupatenBangkaSelatan .
+
+ind:TPA_KabupatenBangkaSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bangka%20Selatan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenTojoUnauna a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tojo Una-una";
+  sch:timbulanSampah 86.0;
+  sch:persentaseSampahTerkelola 11.88;
+  sch:menyediakan ind:TPA_KabupatenTojoUnauna .
+
+ind:TPA_KabupatenTojoUnauna a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tojo%20Una-una;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKepulauanMeranti a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kepulauan Meranti";
+  sch:timbulanSampah 85.0;
+  sch:persentaseSampahTerkelola 1.74;
+  sch:menyediakan ind:TPA_KabupatenKepulauanMeranti .
+
+ind:TPA_KabupatenKepulauanMeranti a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kepulauan%20Meranti;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBangkaBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bangka Barat";
+  sch:timbulanSampah 85.0;
+  sch:persentaseSampahTerkelola 0.63;
+  sch:menyediakan ind:TPA_KabupatenBangkaBarat .
+
+ind:TPA_KabupatenBangkaBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bangka%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaMagelang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Magelang";
+  sch:timbulanSampah 85.0;
+  sch:persentaseSampahTerkelola 7.02;
+  sch:menyediakan ind:TPA_KotaMagelang .
+
+ind:TPA_KotaMagelang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Magelang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBombana a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bombana";
+  sch:timbulanSampah 84.0;
+  sch:persentaseSampahTerkelola 25.35;
+  sch:menyediakan ind:TPA_KabupatenBombana .
+
+ind:TPA_KabupatenBombana a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bombana;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaBanjar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Banjar";
+  sch:timbulanSampah 84.0;
+  sch:persentaseSampahTerkelola 89.37;
+  sch:menyediakan ind:TPA_KotaBanjar .
+
+ind:TPA_KotaBanjar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Banjar;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPenukalAbabLematangIlir a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Penukal Abab Lematang Ilir";
+  sch:timbulanSampah 84.0;
+  sch:persentaseSampahTerkelola 4.17;
+  sch:menyediakan ind:TPA_KabupatenPenukalAbabLematangIlir .
+
+ind:TPA_KabupatenPenukalAbabLematangIlir a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Penukal%20Abab%20Lematang%20Ilir;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMamasa a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mamasa";
+  sch:timbulanSampah 84.0;
+  sch:persentaseSampahTerkelola 0.29;
+  sch:menyediakan ind:TPA_KabupatenMamasa .
+
+ind:TPA_KabupatenMamasa a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Mamasa;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLannyJaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lanny Jaya";
+  sch:timbulanSampah 83.0;
+  sch:persentaseSampahTerkelola 90.28;
+  sch:menyediakan ind:TPA_KabupatenLannyJaya .
+
+ind:TPA_KabupatenLannyJaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lanny%20Jaya;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaBima a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Bima";
+  sch:timbulanSampah 83.0;
+  sch:persentaseSampahTerkelola 15.14;
+  sch:menyediakan ind:TPA_KotaBima .
+
+ind:TPA_KotaBima a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Bima;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMempawah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mempawah";
+  sch:timbulanSampah 82.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenMempawah .
+
+ind:TPA_KabupatenMempawah a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Mempawah;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaBaubau a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Baubau";
+  sch:timbulanSampah 82.0;
+  sch:persentaseSampahTerkelola 98.77;
+  sch:menyediakan ind:TPA_KotaBaubau .
+
+ind:TPA_KotaBaubau a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Baubau;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPasangkayu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pasangkayu";
+  sch:timbulanSampah 82.0;
+  sch:persentaseSampahTerkelola 20.59;
+  sch:menyediakan ind:TPA_KabupatenPasangkayu .
+
+ind:TPA_KabupatenPasangkayu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pasangkayu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaParepare a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Parepare";
+  sch:timbulanSampah 82.0;
+  sch:persentaseSampahTerkelola 98.57;
+  sch:menyediakan ind:TPA_KotaParepare .
+
+ind:TPA_KotaParepare a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Parepare;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenMusiRawasUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Musi Rawas Utara";
+  sch:timbulanSampah 81.0;
+  sch:persentaseSampahTerkelola 1.84;
+  sch:menyediakan ind:TPA_KabupatenMusiRawasUtara .
+
+ind:TPA_KabupatenMusiRawasUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Musi%20Rawas%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBarru a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Barru";
+  sch:timbulanSampah 79.0;
+  sch:persentaseSampahTerkelola 63.28;
+  sch:menyediakan ind:TPA_KabupatenBarru .
+
+ind:TPA_KabupatenBarru a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Barru;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaPagarAlam a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Pagar Alam";
+  sch:timbulanSampah 78.0;
+  sch:persentaseSampahTerkelola 62.73;
+  sch:menyediakan ind:TPA_KotaPagarAlam .
+
+ind:TPA_KotaPagarAlam a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Pagar%20Alam;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSumbaBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sumba Barat";
+  sch:timbulanSampah 78.0;
+  sch:persentaseSampahTerkelola 16.1;
+  sch:menyediakan ind:TPA_KabupatenSumbaBarat .
+
+ind:TPA_KabupatenSumbaBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sumba%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenAcehBaratDaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Aceh Barat Daya";
+  sch:timbulanSampah 78.0;
+  sch:persentaseSampahTerkelola 13.56;
+  sch:menyediakan ind:TPA_KabupatenAcehBaratDaya .
+
+ind:TPA_KabupatenAcehBaratDaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Aceh%20Barat%20Daya;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaBlitar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Blitar";
+  sch:timbulanSampah 77.0;
+  sch:persentaseSampahTerkelola 97.7 .
+
+ind:KabupatenMalaka a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Malaka";
+  sch:timbulanSampah 77.0;
+  sch:persentaseSampahTerkelola 32.0;
+  sch:menyediakan ind:TPA_KabupatenMalaka .
+
+ind:TPA_KabupatenMalaka a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Malaka;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBuol a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Buol";
+  sch:timbulanSampah 77.0;
+  sch:persentaseSampahTerkelola 2.13;
+  sch:menyediakan ind:TPA_KabupatenBuol .
+
+ind:TPA_KabupatenBuol a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Buol;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTapin a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tapin";
+  sch:timbulanSampah 76.0;
+  sch:persentaseSampahTerkelola 3.77;
+  sch:menyediakan ind:TPA_KabupatenTapin .
+
+ind:TPA_KabupatenTapin a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tapin;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBoalemo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Boalemo";
+  sch:timbulanSampah 76.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenBoalemo .
+
+ind:TPA_KabupatenBoalemo a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Boalemo;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMorowaliUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Morowali Utara";
+  sch:timbulanSampah 75.0;
+  sch:persentaseSampahTerkelola 0.39 .
+
+ind:KabupatenBaritoTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Barito Timur";
+  sch:timbulanSampah 73.0;
+  sch:persentaseSampahTerkelola 2.33;
+  sch:menyediakan ind:TPA_KabupatenBaritoTimur .
+
+ind:TPA_KabupatenBaritoTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Barito%20Timur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenNaganRaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Nagan Raya";
+  sch:timbulanSampah 72.0;
+  sch:persentaseSampahTerkelola 73.23;
+  sch:menyediakan ind:TPA_KabupatenNaganRaya .
+
+ind:TPA_KabupatenNaganRaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Nagan%20Raya;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPulangPisau a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pulang Pisau";
+  sch:timbulanSampah 72.0;
+  sch:persentaseSampahTerkelola 0.9;
+  sch:menyediakan ind:TPA_KabupatenPulangPisau .
+
+ind:TPA_KabupatenPulangPisau a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pulang%20Pisau;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenIntanJaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Intan Jaya";
+  sch:timbulanSampah 72.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenKolakaUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kolaka Utara";
+  sch:timbulanSampah 72.0;
+  sch:persentaseSampahTerkelola 22.17;
+  sch:menyediakan ind:TPA_KabupatenKolakaUtara .
+
+ind:TPA_KabupatenKolakaUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kolaka%20Utara;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenMamujuTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mamuju Tengah";
+  sch:timbulanSampah 72.0;
+  sch:persentaseSampahTerkelola 27.71;
+  sch:menyediakan ind:TPA_KabupatenMamujuTengah .
+
+ind:TPA_KabupatenMamujuTengah a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Mamuju%20Tengah;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKepulauanSelayar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kepulauan Selayar";
+  sch:timbulanSampah 72.0;
+  sch:persentaseSampahTerkelola 1.45;
+  sch:menyediakan ind:TPA_KabupatenKepulauanSelayar .
+
+ind:TPA_KabupatenKepulauanSelayar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kepulauan%20Selayar;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenNabire a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Nabire";
+  sch:timbulanSampah 71.0;
+  sch:persentaseSampahTerkelola 2.25;
+  sch:menyediakan ind:TPA_KabupatenNabire .
+
+ind:TPA_KabupatenNabire a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Nabire;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBuru a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Buru";
+  sch:timbulanSampah 71.0;
+  sch:persentaseSampahTerkelola 8.15;
+  sch:menyediakan ind:TPA_KabupatenBuru .
+
+ind:TPA_KabupatenBuru a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Buru;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSeramBagianTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Seram Bagian Timur";
+  sch:timbulanSampah 70.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenSeramBagianTimur .
+
+ind:TPA_KabupatenSeramBagianTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Seram%20Bagian%20Timur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenHalmaheraBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Halmahera Barat";
+  sch:timbulanSampah 70.0;
+  sch:persentaseSampahTerkelola 1.24;
+  sch:menyediakan ind:TPA_KabupatenHalmaheraBarat .
+
+ind:TPA_KabupatenHalmaheraBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Halmahera%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenNgada a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Ngada";
+  sch:timbulanSampah 70.0;
+  sch:persentaseSampahTerkelola 68.35;
+  sch:menyediakan ind:TPA_KabupatenNgada .
+
+ind:TPA_KabupatenNgada a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Ngada;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenBalangan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Balangan";
+  sch:timbulanSampah 69.0;
+  sch:persentaseSampahTerkelola 66.68;
+  sch:menyediakan ind:TPA_KabupatenBalangan .
+
+ind:TPA_KabupatenBalangan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Balangan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenPesisirBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pesisir Barat";
+  sch:timbulanSampah 69.0;
+  sch:persentaseSampahTerkelola 0.4;
+  sch:menyediakan ind:TPA_KabupatenPesisirBarat .
+
+ind:TPA_KabupatenPesisirBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pesisir%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBenerMeriah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bener Meriah";
+  sch:timbulanSampah 69.0;
+  sch:persentaseSampahTerkelola 13.82;
+  sch:menyediakan ind:TPA_KabupatenBenerMeriah .
+
+ind:TPA_KabupatenBenerMeriah a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bener%20Meriah;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBaritoSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Barito Selatan";
+  sch:timbulanSampah 68.0;
+  sch:persentaseSampahTerkelola 1.89;
+  sch:menyediakan ind:TPA_KabupatenBaritoSelatan .
+
+ind:TPA_KabupatenBaritoSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Barito%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKatingan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Katingan";
+  sch:timbulanSampah 68.0;
+  sch:persentaseSampahTerkelola 1.31;
+  sch:menyediakan ind:TPA_KabupatenKatingan .
+
+ind:TPA_KabupatenKatingan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Katingan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKayongUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kayong Utara";
+  sch:timbulanSampah 68.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenKayongUtara .
+
+ind:TPA_KabupatenKayongUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kayong%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenGorontaloUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Gorontalo Utara";
+  sch:timbulanSampah 67.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenGorontaloUtara .
+
+ind:TPA_KabupatenGorontaloUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Gorontalo%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenGunungMas a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Gunung Mas";
+  sch:timbulanSampah 67.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenGunungMas .
+
+ind:TPA_KabupatenGunungMas a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Gunung%20Mas;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSolokSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Solok Selatan";
+  sch:timbulanSampah 67.0;
+  sch:persentaseSampahTerkelola 27.7;
+  sch:menyediakan ind:TPA_KabupatenSolokSelatan .
+
+ind:TPA_KabupatenSolokSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Solok%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenNagekeo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Nagekeo";
+  sch:timbulanSampah 66.0;
+  sch:persentaseSampahTerkelola 58.78 .
+
+ind:KabupatenPidieJaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pidie Jaya";
+  sch:timbulanSampah 66.0;
+  sch:persentaseSampahTerkelola 1.51;
+  sch:menyediakan ind:TPA_KabupatenPidieJaya .
+
+ind:TPA_KabupatenPidieJaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pidie%20Jaya;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBaritoUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Barito Utara";
+  sch:timbulanSampah 65.0;
+  sch:persentaseSampahTerkelola 1.68;
+  sch:menyediakan ind:TPA_KabupatenBaritoUtara .
+
+ind:TPA_KabupatenBaritoUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Barito%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaKotamobagu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Kotamobagu";
+  sch:timbulanSampah 65.0;
+  sch:persentaseSampahTerkelola 5.05;
+  sch:menyediakan ind:TPA_KotaKotamobagu .
+
+ind:TPA_KotaKotamobagu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Kotamobagu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTanimbar a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tanimbar";
+  sch:timbulanSampah 65.0;
+  sch:persentaseSampahTerkelola 0.12;
+  sch:menyediakan ind:TPA_KabupatenTanimbar .
+
+ind:TPA_KabupatenTanimbar a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tanimbar;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKolakaTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kolaka Timur";
+  sch:timbulanSampah 65.0;
+  sch:persentaseSampahTerkelola 9.26;
+  sch:menyediakan ind:TPA_KabupatenKolakaTimur .
+
+ind:TPA_KabupatenKolakaTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kolaka%20Timur;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenMalukuTenggara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Maluku Tenggara";
+  sch:timbulanSampah 65.0;
+  sch:persentaseSampahTerkelola 0.77;
+  sch:menyediakan ind:TPA_KabupatenMalukuTenggara .
+
+ind:TPA_KabupatenMalukuTenggara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Maluku%20Tenggara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSumbawaBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sumbawa Barat";
+  sch:timbulanSampah 64.0;
+  sch:persentaseSampahTerkelola 12.15;
+  sch:menyediakan ind:TPA_KabupatenSumbawaBarat .
+
+ind:TPA_KabupatenSumbawaBarat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sumbawa%20Barat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPohuwato a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pohuwato";
+  sch:timbulanSampah 64.0;
+  sch:persentaseSampahTerkelola 46.17;
+  sch:menyediakan ind:TPA_KabupatenPohuwato .
+
+ind:TPA_KabupatenPohuwato a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pohuwato;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenNiasUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Nias Utara";
+  sch:timbulanSampah 63.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenDogiyai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Dogiyai";
+  sch:timbulanSampah 63.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenKepahiang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kepahiang";
+  sch:timbulanSampah 62.0;
+  sch:persentaseSampahTerkelola 1.29;
+  sch:menyediakan ind:TPA_KabupatenKepahiang .
+
+ind:TPA_KabupatenKepahiang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kepahiang;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMurungRaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Murung Raya";
+  sch:timbulanSampah 62.0;
+  sch:persentaseSampahTerkelola 21.09;
+  sch:menyediakan ind:TPA_KabupatenMurungRaya .
+
+ind:TPA_KabupatenMurungRaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Murung%20Raya;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenBengkuluTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bengkulu Tengah";
+  sch:timbulanSampah 61.0;
+  sch:persentaseSampahTerkelola 1.57 .
+
+ind:KabupatenPuncak a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Puncak";
+  sch:timbulanSampah 61.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenButon a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Buton";
+  sch:timbulanSampah 61.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenButon .
+
+ind:TPA_KabupatenButon a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Buton;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaTidoreKepulauan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Tidore Kepulauan";
+  sch:timbulanSampah 61.0;
+  sch:persentaseSampahTerkelola 51.64;
+  sch:menyediakan ind:TPA_KotaTidoreKepulauan .
+
+ind:TPA_KotaTidoreKepulauan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Tidore%20Kepulauan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenBanggaiKepulauan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Banggai Kepulauan";
+  sch:timbulanSampah 61.0;
+  sch:persentaseSampahTerkelola 0.05;
+  sch:menyediakan ind:TPA_KabupatenBanggaiKepulauan .
+
+ind:TPA_KabupatenBanggaiKepulauan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Banggai%20Kepulauan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLembata a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lembata";
+  sch:timbulanSampah 61.0;
+  sch:persentaseSampahTerkelola 40.18;
+  sch:menyediakan ind:TPA_KabupatenLembata .
+
+ind:TPA_KabupatenLembata a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lembata;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenButonTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Buton Tengah";
+  sch:timbulanSampah 60.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenRoteNdao a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Rote Ndao";
+  sch:timbulanSampah 60.0;
+  sch:persentaseSampahTerkelola 30.13;
+  sch:menyediakan ind:TPA_KabupatenRoteNdao .
+
+ind:TPA_KabupatenRoteNdao a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Rote%20Ndao;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBiakNumfor a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Biak Numfor";
+  sch:timbulanSampah 60.0;
+  sch:persentaseSampahTerkelola 16.16;
+  sch:menyediakan ind:TPA_KabupatenBiakNumfor .
+
+ind:TPA_KabupatenBiakNumfor a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Biak%20Numfor;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBintan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bintan";
+  sch:timbulanSampah 60.0;
+  sch:persentaseSampahTerkelola 82.78;
+  sch:menyediakan ind:TPA_KabupatenBintan .
+
+ind:TPA_KabupatenBintan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bintan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenWakatobi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Wakatobi";
+  sch:timbulanSampah 59.0;
+  sch:persentaseSampahTerkelola 32.04;
+  sch:menyediakan ind:TPA_KabupatenWakatobi .
+
+ind:TPA_KabupatenWakatobi a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Wakatobi;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenNias a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Nias";
+  sch:timbulanSampah 59.0;
+  sch:persentaseSampahTerkelola 0.59;
+  sch:menyediakan ind:TPA_KabupatenNias .
+
+ind:TPA_KabupatenNias a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Nias;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaSolok a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Solok";
+  sch:timbulanSampah 59.0;
+  sch:persentaseSampahTerkelola 84.25;
+  sch:menyediakan ind:TPA_KotaSolok .
+
+ind:TPA_KotaSolok a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Solok;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenAsmat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Asmat";
+  sch:timbulanSampah 58.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenAsmat .
+
+ind:TPA_KabupatenAsmat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Asmat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSamosir a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Samosir";
+  sch:timbulanSampah 57.0;
+  sch:persentaseSampahTerkelola 87.1;
+  sch:menyediakan ind:TPA_KabupatenSamosir .
+
+ind:TPA_KabupatenSamosir a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Samosir;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenBoneBolango a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bone Bolango";
+  sch:timbulanSampah 57.0;
+  sch:persentaseSampahTerkelola 48.65;
+  sch:menyediakan ind:TPA_KabupatenBoneBolango .
+
+ind:TPA_KabupatenBoneBolango a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bone%20Bolango;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKepulauanAru a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kepulauan Aru";
+  sch:timbulanSampah 56.0;
+  sch:persentaseSampahTerkelola 1.6;
+  sch:menyediakan ind:TPA_KabupatenKepulauanAru .
+
+ind:TPA_KabupatenKepulauanAru a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kepulauan%20Aru;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKepulauanSangihe a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kepulauan Sangihe";
+  sch:timbulanSampah 56.0;
+  sch:persentaseSampahTerkelola 46.19;
+  sch:menyediakan ind:TPA_KabupatenKepulauanSangihe .
+
+ind:TPA_KabupatenKepulauanSangihe a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kepulauan%20Sangihe;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenMappi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mappi";
+  sch:timbulanSampah 55.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenAcehSingkil a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Aceh Singkil";
+  sch:timbulanSampah 55.0;
+  sch:persentaseSampahTerkelola 4.35;
+  sch:menyediakan ind:TPA_KabupatenAcehSingkil .
+
+ind:TPA_KabupatenAcehSingkil a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Aceh%20Singkil;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKaur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kaur";
+  sch:timbulanSampah 53.0;
+  sch:persentaseSampahTerkelola 3.94 .
+
+ind:KabupatenHalmaheraTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Halmahera Tengah";
+  sch:timbulanSampah 53.0;
+  sch:persentaseSampahTerkelola 4.64;
+  sch:menyediakan ind:TPA_KabupatenHalmaheraTengah .
+
+ind:TPA_KabupatenHalmaheraTengah a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Halmahera%20Tengah;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenDeiyai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Deiyai";
+  sch:timbulanSampah 53.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenBelitungTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Belitung Timur";
+  sch:timbulanSampah 53.0;
+  sch:persentaseSampahTerkelola 1.08;
+  sch:menyediakan ind:TPA_KabupatenBelitungTimur .
+
+ind:TPA_KabupatenBelitungTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Belitung%20Timur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaSubulussalam a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Subulussalam";
+  sch:timbulanSampah 53.0;
+  sch:persentaseSampahTerkelola 4.17;
+  sch:menyediakan ind:TPA_KotaSubulussalam .
+
+ind:TPA_KotaSubulussalam a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Subulussalam;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKepulauanSula a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kepulauan Sula";
+  sch:timbulanSampah 53.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenKepulauanSula .
+
+ind:TPA_KabupatenKepulauanSula a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kepulauan%20Sula;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaTomohon a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Tomohon";
+  sch:timbulanSampah 52.0;
+  sch:persentaseSampahTerkelola 84.34;
+  sch:menyediakan ind:TPA_KotaTomohon .
+
+ind:TPA_KotaTomohon a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Tomohon;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSorong a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sorong";
+  sch:timbulanSampah 52.0;
+  sch:persentaseSampahTerkelola 13.13 .
+
+ind:KabupatenButonSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Buton Selatan";
+  sch:timbulanSampah 51.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenButonSelatan .
+
+ind:TPA_KabupatenButonSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Buton%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaPadangPanjang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Padang Panjang";
+  sch:timbulanSampah 51.0;
+  sch:persentaseSampahTerkelola 80.97;
+  sch:menyediakan ind:TPA_KotaPadangPanjang .
+
+ind:TPA_KotaPadangPanjang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Padang%20Panjang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KotaSungaiPenuh a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Sungai Penuh";
+  sch:timbulanSampah 51.0;
+  sch:persentaseSampahTerkelola 23.75;
+  sch:menyediakan ind:TPA_KotaSungaiPenuh .
+
+ind:TPA_KotaSungaiPenuh a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Sungai%20Penuh;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLingga a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lingga";
+  sch:timbulanSampah 51.0;
+  sch:persentaseSampahTerkelola 38.68;
+  sch:menyediakan ind:TPA_KabupatenLingga .
+
+ind:TPA_KabupatenLingga a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lingga;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenAcehJaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Aceh Jaya";
+  sch:timbulanSampah 51.0;
+  sch:persentaseSampahTerkelola 1.69;
+  sch:menyediakan ind:TPA_KabupatenAcehJaya .
+
+ind:TPA_KabupatenAcehJaya a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Aceh%20Jaya;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPaniai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Paniai";
+  sch:timbulanSampah 50.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenPaniai .
+
+ind:TPA_KabupatenPaniai a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Paniai;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenHalmaheraTimur a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Halmahera Timur";
+  sch:timbulanSampah 50.0;
+  sch:persentaseSampahTerkelola 4.68;
+  sch:menyediakan ind:TPA_KabupatenHalmaheraTimur .
+
+ind:TPA_KabupatenHalmaheraTimur a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Halmahera%20Timur;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMinahasaTenggara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Minahasa Tenggara";
+  sch:timbulanSampah 48.0;
+  sch:persentaseSampahTerkelola 59.45;
+  sch:menyediakan ind:TPA_KabupatenMinahasaTenggara .
+
+ind:TPA_KabupatenMinahasaTenggara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Minahasa%20Tenggara;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKepulauanYapen a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kepulauan Yapen";
+  sch:timbulanSampah 46.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenKepulauanYapen .
+
+ind:TPA_KabupatenKepulauanYapen a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kepulauan%20Yapen;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenLebong a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lebong";
+  sch:timbulanSampah 46.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenLebong .
+
+ind:TPA_KabupatenLebong a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lebong;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenNunukan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Nunukan";
+  sch:timbulanSampah 46.0;
+  sch:persentaseSampahTerkelola 37.89;
+  sch:menyediakan ind:TPA_KabupatenNunukan .
+
+ind:TPA_KabupatenNunukan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Nunukan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenNduga a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Nduga";
+  sch:timbulanSampah 45.0;
+  sch:persentaseSampahTerkelola 90.36;
+  sch:menyediakan ind:TPA_KabupatenNduga .
+
+ind:TPA_KabupatenNduga a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Nduga;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenLamandau a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Lamandau";
+  sch:timbulanSampah 43.0;
+  sch:persentaseSampahTerkelola 1.12;
+  sch:menyediakan ind:TPA_KabupatenLamandau .
+
+ind:TPA_KabupatenLamandau a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Lamandau;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenYalimo a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Yalimo";
+  sch:timbulanSampah 43.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenGayoLues a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Gayo Lues";
+  sch:timbulanSampah 42.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenGayoLues .
+
+ind:TPA_KabupatenGayoLues a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Gayo%20Lues;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaSibolga a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Sibolga";
+  sch:timbulanSampah 41.0;
+  sch:persentaseSampahTerkelola 0.65;
+  sch:menyediakan ind:TPA_KotaSibolga .
+
+ind:TPA_KotaSibolga a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Sibolga;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KotaPariaman a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Pariaman";
+  sch:timbulanSampah 41.0;
+  sch:persentaseSampahTerkelola 25.66;
+  sch:menyediakan ind:TPA_KotaPariaman .
+
+ind:TPA_KotaPariaman a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Pariaman;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKepulauanTalaud a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kepulauan Talaud";
+  sch:timbulanSampah 40.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenKepulauanTalaud .
+
+ind:TPA_KabupatenKepulauanTalaud a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kepulauan%20Talaud;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenNiasBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Nias Barat";
+  sch:timbulanSampah 39.0;
+  sch:persentaseSampahTerkelola 0.25 .
+
+ind:KabupatenKepulauanMentawai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kepulauan Mentawai";
+  sch:timbulanSampah 39.0;
+  sch:persentaseSampahTerkelola 4.52 .
+
+ind:KabupatenKonaweUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Konawe Utara";
+  sch:timbulanSampah 39.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenKonaweUtara .
+
+ind:TPA_KabupatenKonaweUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Konawe%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMalukuBaratDaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Maluku Barat Daya";
+  sch:timbulanSampah 38.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenFakfak a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Fakfak";
+  sch:timbulanSampah 38.0;
+  sch:persentaseSampahTerkelola 0.32 .
+
+ind:KabupatenSumbaTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sumba Tengah";
+  sch:timbulanSampah 37.0;
+  sch:persentaseSampahTerkelola 38.98 .
+
+ind:KabupatenButonUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Buton Utara";
+  sch:timbulanSampah 37.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenButonUtara .
+
+ind:TPA_KabupatenButonUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Buton%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMunaBarat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Muna Barat";
+  sch:timbulanSampah 37.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KotaTual a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Tual";
+  sch:timbulanSampah 37.0;
+  sch:persentaseSampahTerkelola 0.38;
+  sch:menyediakan ind:TPA_KotaTual .
+
+ind:TPA_KotaTual a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Tual;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenTelukBintuni a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Teluk Bintuni";
+  sch:timbulanSampah 36.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenBolaangMongondowUtara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bolaang Mongondow Utara";
+  sch:timbulanSampah 34.0;
+  sch:persentaseSampahTerkelola 0.44;
+  sch:menyediakan ind:TPA_KabupatenBolaangMongondowUtara .
+
+ind:TPA_KabupatenBolaangMongondowUtara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bolaang%20Mongondow%20Utara;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenMalinau a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Malinau";
+  sch:timbulanSampah 34.0;
+  sch:persentaseSampahTerkelola 0.97;
+  sch:menyediakan ind:TPA_KabupatenMalinau .
+
+ind:TPA_KabupatenMalinau a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Malinau;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPegununganBintang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pegunungan Bintang";
+  sch:timbulanSampah 33.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenNatuna a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Natuna";
+  sch:timbulanSampah 33.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenNatuna .
+
+ind:TPA_KabupatenNatuna a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Natuna;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPulauTaliabu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pulau Taliabu";
+  sch:timbulanSampah 33.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenPulauTaliabu .
+
+ind:TPA_KabupatenPulauTaliabu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pulau%20Taliabu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenPulauMorotai a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pulau Morotai";
+  sch:timbulanSampah 33.0;
+  sch:persentaseSampahTerkelola 3.01;
+  sch:menyediakan ind:TPA_KabupatenPulauMorotai .
+
+ind:TPA_KabupatenPulauMorotai a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pulau%20Morotai;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBuruSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Buru Selatan";
+  sch:timbulanSampah 33.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenBuruSelatan .
+
+ind:TPA_KabupatenBuruSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Buru%20Selatan;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBanggaiLaut a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Banggai Laut";
+  sch:timbulanSampah 31.0;
+  sch:persentaseSampahTerkelola 1.94;
+  sch:menyediakan ind:TPA_KabupatenBanggaiLaut .
+
+ind:TPA_KabupatenBanggaiLaut a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Banggai%20Laut;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenBolaangMongondowSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Bolaang Mongondow Selatan";
+  sch:timbulanSampah 30.0;
+  sch:persentaseSampahTerkelola 10.45;
+  sch:menyediakan ind:TPA_KabupatenBolaangMongondowSelatan .
+
+ind:TPA_KabupatenBolaangMongondowSelatan a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Bolaang%20Mongondow%20Selatan;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKepulauanSeribu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kepulauan Seribu";
+  sch:timbulanSampah 30.0;
+  sch:persentaseSampahTerkelola 32.73;
+  sch:menyediakan ind:TPA_KabupatenKepulauanSeribu .
+
+ind:TPA_KabupatenKepulauanSeribu a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Kepulauan%20Seribu;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenRajaAmpat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Raja Ampat";
+  sch:timbulanSampah 29.0;
+  sch:persentaseSampahTerkelola 7.2 .
+
+ind:KabupatenBovenDigoel a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Boven Digoel";
+  sch:timbulanSampah 29.0;
+  sch:persentaseSampahTerkelola 0.28 .
+
+ind:KabupatenSabuRaijua a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sabu Raijua";
+  sch:timbulanSampah 28.0;
+  sch:persentaseSampahTerkelola 21.17 .
+
+ind:KabupatenSiauTagulandangBiaro a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Siau Tagulandang Biaro";
+  sch:timbulanSampah 28.0;
+  sch:persentaseSampahTerkelola 0.04;
+  sch:menyediakan ind:TPA_KabupatenSiauTagulandangBiaro .
+
+ind:TPA_KabupatenSiauTagulandangBiaro a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Siau%20Tagulandang%20Biaro;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSukamara a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sukamara";
+  sch:timbulanSampah 27.0;
+  sch:persentaseSampahTerkelola 69.58;
+  sch:menyediakan ind:TPA_KabupatenSukamara .
+
+ind:TPA_KabupatenSukamara a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Sukamara;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenKaimana a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kaimana";
+  sch:timbulanSampah 26.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenPakpakBharat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pakpak Bharat";
+  sch:timbulanSampah 23.0;
+  sch:persentaseSampahTerkelola 13.84;
+  sch:menyediakan ind:TPA_KabupatenPakpakBharat .
+
+ind:TPA_KabupatenPakpakBharat a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Pakpak%20Bharat;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenKonaweKepulauan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Konawe Kepulauan";
+  sch:timbulanSampah 22.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenSorongSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sorong Selatan";
+  sch:timbulanSampah 22.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenMamberamoTengah a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mamberamo Tengah";
+  sch:timbulanSampah 21.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KotaSawahLunto a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Sawah Lunto";
+  sch:timbulanSampah 19.0;
+  sch:persentaseSampahTerkelola 93.21;
+  sch:menyediakan ind:TPA_KotaSawahLunto .
+
+ind:TPA_KotaSawahLunto a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Sawah%20Lunto;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenMahakamHulu a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mahakam Hulu";
+  sch:timbulanSampah 19.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenMaybrat a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Maybrat";
+  sch:timbulanSampah 19.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KotaSabang a sch:PemerintahKabupatenKota;
+  rdfs:label "Kota Sabang";
+  sch:timbulanSampah 18.0;
+  sch:persentaseSampahTerkelola 97.11;
+  sch:menyediakan ind:TPA_KotaSabang .
+
+ind:TPA_KotaSabang a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kota%20Sabang;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSarmi a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Sarmi";
+  sch:timbulanSampah 17.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenTelukWondama a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Teluk Wondama";
+  sch:timbulanSampah 16.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenPegununganArfak a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Pegunungan Arfak";
+  sch:timbulanSampah 16.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenTambrauw a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tambrauw";
+  sch:timbulanSampah 16.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenMamberamoRaya a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Mamberamo Raya";
+  sch:timbulanSampah 16.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenManokwariSelatan a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Manokwari Selatan";
+  sch:timbulanSampah 16.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenWaropen a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Waropen";
+  sch:timbulanSampah 15.0;
+  sch:persentaseSampahTerkelola 0.0 .
+
+ind:KabupatenKepulauanAnambas a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Kepulauan Anambas";
+  sch:timbulanSampah 15.0;
+  sch:persentaseSampahTerkelola 14.23 .
+
+ind:KabupatenTanaTidung a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Tana Tidung";
+  sch:timbulanSampah 12.0;
+  sch:persentaseSampahTerkelola 68.53;
+  sch:menyediakan ind:TPA_KabupatenTanaTidung .
+
+ind:TPA_KabupatenTanaTidung a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Tana%20Tidung;
+  sch:menggunakanMetode ind:MetodeLahanUrugTerkendali .
+
+ind:KabupatenSupiori a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Supiori";
+  sch:timbulanSampah 10.0;
+  sch:persentaseSampahTerkelola 0.0;
+  sch:menyediakan ind:TPA_KabupatenSupiori .
+
+ind:TPA_KabupatenSupiori a sch:TempatPemrosesanAkhir;
+  rdfs:label ind:TPA%20Kabupaten%20Supiori;
+  sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+
+ind:KabupatenSimeulue a sch:PemerintahKabupatenKota;
+  rdfs:label "Kabupaten Simeulue";
+  sch:timbulanSampah 0.0;
+  sch:persentaseSampahTerkelola 13.0 .
