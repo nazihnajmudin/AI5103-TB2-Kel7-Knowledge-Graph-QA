@@ -7,12 +7,31 @@
      xmlns:sch="http://itb.ac.id/ontology/kelompok7/sampah/scheme#"
      xmlns:xml="http://www.w3.org/XML/1998/namespace"
      xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
-     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#">
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:dcterms="http://purl.org/dc/terms/">
     <owl:Ontology rdf:about="http://itb.ac.id/ontology/kelompok7/sampah/scheme">
+        <dcterms:license rdf:resource="http://creativecommons.org/licenses/by/4.0/"/>
         <rdfs:comment xml:lang="id">Ontologi klasifikasi dan pengelolaan sampah rumah tangga di Indonesia berdasarkan PP 81/2012 dan Permen PU 03/PRT/M/2013.</rdfs:comment>
         <rdfs:label xml:lang="id">Ontologi Klasifikasi dan Pengelolaan Sampah Rumah Tangga</rdfs:label>
         <owl:versionInfo>2.0</owl:versionInfo>
     </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://purl.org/dc/terms/license -->
+
+    <owl:AnnotationProperty rdf:about="http://purl.org/dc/terms/license"/>
     
 
 

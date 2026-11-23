@@ -6,12 +6,22 @@
 @prefix xml: <http://www.w3.org/XML/1998/namespace> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
 @base <http://itb.ac.id/ontology/kelompok7/sampah/scheme#> .
 
 <http://itb.ac.id/ontology/kelompok7/sampah/scheme> rdf:type owl:Ontology ;
+                                                     dcterms:license <http://creativecommons.org/licenses/by/4.0/> ;
                                                      rdfs:comment "Ontologi klasifikasi dan pengelolaan sampah rumah tangga di Indonesia berdasarkan PP 81/2012 dan Permen PU 03/PRT/M/2013."@id ;
                                                      rdfs:label "Ontologi Klasifikasi dan Pengelolaan Sampah Rumah Tangga"@id ;
                                                      owl:versionInfo "2.0" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/license
+dcterms:license rdf:type owl:AnnotationProperty .
+
 
 #################################################################
 #    Object Properties
