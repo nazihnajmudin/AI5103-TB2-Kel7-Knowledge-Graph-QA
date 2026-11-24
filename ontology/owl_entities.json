@@ -7,11 +7,16 @@
     "individu": {
       "prefix": "ind",
       "iri": "http://itb.ac.id/ontology/kelompok7/sampah/individu/"
+    },
+    "anotasi_lisensi": {
+      "prefix": "dcterms",
+      "iri": "http://purl.org/dc/terms/"
     }
   },
   "aturan_umum": [
     "Sampah, WadahSampah, PengelolaanSampah, MetodePemrosesanAkhir, FasilitasPengelolaanSampah, AlatPengumpul, SumberSampah, Orang, dan PemerintahKabupatenKota adalah kelas tingkat atas yang saling disjoint.",
-    "Setiap Class, Object Property, Data Property, dan individu memiliki rdfs:label berbahasa Indonesia sesuai kolom label."
+    "Setiap Class, Object Property, Data Property, dan individu memiliki rdfs:label berbahasa Indonesia sesuai kolom label.",
+    "Header ontologi memiliki anotasi dcterms:license bernilai http://creativecommons.org/licenses/by/4.0/ (CC BY 4.0)."
   ],
   "class": [
     {
@@ -1032,6 +1037,6 @@
     "Wadah sampah, contoh barang sampah, dan metode pemrosesan akhir tetap individu karena berperan sebagai nilai rujukan.",
     "Individu MetodePenimbunanTerbuka dan Data Property berlabel sumber_data ditambahkan untuk menampung dataset di folder data.",
     "Kolom terminologi merujuk ke versi_b/terminologi_reduced.json.",
-    "Perbaikan hasil OOPS! (P11, P13, P20) dicatat di versi_b/oops_pitfall.md."
+    "Perbaikan hasil OOPS! (P11, P13, P20, P41) dicatat di versi_b/oops_pitfall.md."
   ]
 }
