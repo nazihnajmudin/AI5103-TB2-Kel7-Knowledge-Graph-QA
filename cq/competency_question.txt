@@ -1,0 +1,802 @@
+================================================================================
+SPARQL QUERIES & EXECUTION RESULTS
+Domain Ontologi : Klasifikasi & Pengelolaan Sampah (Kelompok 7)
+================================================================================
+
+--------------------------------------------------------------------------------
+GLOBAL PREFIXES
+--------------------------------------------------------------------------------
+PREFIX :     <http://itb.ac.id/ontology/kelompok7/sampah/scheme>
+PREFIX owl:  <http://www.w3.org/2002/07/owl#>
+PREFIX sch:  <http://itb.ac.id/ontology/kelompok7/sampah/scheme#>
+PREFIX ind:  <http://itb.ac.id/ontology/kelompok7/sampah/individu/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX foaf: <https://xmlns/foaf/0.1>
+
+
+================================================================================
+[CQ-1]
+Question        : Termasuk jenis sampah apa botol minuman?
+Expected Answer : Sampah yang dapat digunakan kembali (sampah guna ulang).
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?jenisSampah ?labelJenis
+WHERE {
+  ind:BotolMinuman rdf:type ?jenisSampah .
+  ?jenisSampah rdfs:subClassOf sch:Sampah .
+  FILTER(?jenisSampah != sch:Sampah)
+  OPTIONAL { 
+    ?jenisSampah rdfs:label ?labelJenis . 
+    FILTER(LANG(?labelJenis) = "id")
+  }
+}
+
+>> RESULT (1 row):
+
++---------------------------------+------------------------------------+
+| jenisSampah                     | labelJenis                         |
++---------------------------------+------------------------------------+
+| :#SampahDapatDigunakanKembali    | "sampah yang dapat digunakan kembali"@id |
++---------------------------------+------------------------------------+
+
+
+================================================================================
+[CQ-2]
+Question        : Apa label dan warna wadah untuk sampah yang mengandung bahan berbahaya dan beracun serta limbah bahan berbahaya dan beracun?
+Expected Answer : Label "SAMPAH B3" dengan wadah berwarna merah.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+SELECT ?wadah ?labelWadah ?warnaWadah
+WHERE {
+  sch:SampahB3 rdfs:subClassOf ?restriction .
+  ?restriction rdf:type owl:Restriction ;
+               owl:onProperty sch:ditampungDalam ;
+               owl:hasValue ?wadah .
+  ?wadah sch:labelWadah ?labelWadah ;
+         sch:warnaWadah ?warnaWadah .
+}
+
+>> RESULT (1 row):
+
++---------------------------------+------------------------------------+---------------------------------+
+| jenisSampah                     | labelJenis                         |warnaWadah                       |
++---------------------------------+------------------------------------+---------------------------------+
+| ind:WadahSampahB3               | "SAMPAH B3"                        | "merah"                         |  
++---------------------------------+------------------------------------+---------------------------------+
+
+
+================================================================================
+[CQ-3]
+Question        : Apa saja contoh sampah yang dapat didaur ulang?
+Expected Answer : Sisa kain, plastik, kertas, dan kaca.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?individuSampah ?labelSampah
+WHERE {
+  ?individuSampah rdf:type sch:SampahDapatDidaurUlang .
+  OPTIONAL {
+    ?individuSampah rdfs:label ?labelSampah .
+    FILTER(LANG(?labelSampah) = "id")
+  }
+}
+
+>> RESULT (4 rows):
+
++--------------------+------------------+
+| individuSampah     | labelSampah      |
++--------------------+------------------+
+| ind:Kaca           | "kaca"@id        |
+| ind:Kertas         | "kertas"@id      |
+| ind:Plastik        | "plastik"@id     |
+| ind:SisaKain       | "sisa kain"@id   |
++--------------------+------------------+
+
+
+================================================================================
+[CQ-4]
+Question        : Apa saja jenis sampah hasil pemilahan beserta warna wadahnya?
+Expected Answer : - Sampah yang mengandung bahan berbahaya dan beracun serta
+                    limbah bahan berbahaya dan beracun: merah.
+                  - Sampah yang mudah terurai: hijau.
+                  - Sampah yang dapat digunakan kembali: kuning.
+                  - Sampah yang dapat didaur ulang: biru.
+                  - Sampah lainnya (residu): abu-abu.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?jenisSampah ?labelSampah ?warnaWadah
+WHERE {
+  ?jenisSampah rdfs:subClassOf sch:Sampah , ?restriction .
+  FILTER(?jenisSampah != sch:Sampah)
+  
+  ?restriction rdf:type owl:Restriction ;
+               owl:onProperty sch:ditampungDalam ;
+               owl:hasValue ?wadah .
+               
+  ?wadah sch:warnaWadah ?warnaWadah .
+  
+  OPTIONAL {
+    ?jenisSampah rdfs:label ?labelSampah .
+    FILTER(LANG(?labelSampah) = "id")
+  }
+}
+
+>> RESULT (5 rows):
+
++-------------------------------+----------------------------------------+-------------+
+| jenisSampah                   | labelSampah                            | warnaWadah  |
++-------------------------------+----------------------------------------+-------------+
+| :#SampahB3                    | "sampah B3"@id                         | "merah"     |
+| :#SampahDapatDidaurUlang      | "sampah yang dapat didaur ulang"@id    | "biru"      |
+| :#SampahDapatDigunakanKembali | "sampah yang dapat digunakan kembali"@id | "kuning"    |
+| :#SampahLainnya               | "sampah lainnya (residu)"@id           | "abu-abu"   |
+| :#SampahMudahTerurai          | "sampah yang mudah terurai"@id         | "hijau"     |
++-------------------------------+----------------------------------------+-------------+
+
+
+================================================================================
+[CQ-5]
+Question        : Kegiatan apa saja yang termasuk penanganan sampah?
+Expected Answer : Pemilahan, pengumpulan, pengangkutan, pengolahan, dan
+                  pemrosesan akhir sampah.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?kegiatan ?labelKegiatan
+WHERE {
+  ?kegiatan rdfs:subClassOf sch:PenangananSampah .
+  FILTER(isIRI(?kegiatan) && ?kegiatan != sch:PenangananSampah)
+  OPTIONAL {
+    ?kegiatan rdfs:label ?labelKegiatan .
+    FILTER(LANG(?labelKegiatan) = "id")
+  }
+}
+
+>> RESULT (9 rows):
+
++---------------------------+-------------------------------+
+| kegiatan                  | labelKegiatan                 |
++---------------------------+-------------------------------+
+| :#Pengolahan              | "pengolahan"@id               |
+| :#DaurUlangEnergi         | "daur ulang energi"@id        |
+| :#DaurUlangMateri         | "daur ulang materi"@id        |
+| :#Pemilahan               | "pemilahan"@id                |
+| :#Pemadatan               | "pemadatan"@id                |
+| :#PemrosesanAkhirSampah   | "pemrosesan akhir sampah"@id  |
+| :#Pengangkutan            | "pengangkutan"@id             |
+| :#Pengumpulan             | "pengumpulan"@id              |
+| :#Pengomposan             | "pengomposan"@id              |
++---------------------------+-------------------------------+
+
+
+================================================================================
+[CQ-6]
+Question        : Siapa saja yang melakukan pemilahan sampah?
+Expected Answer : Setiap orang pada sumbernya; pengelola kawasan permukiman,
+                  kawasan komersial, kawasan industri, kawasan khusus, fasilitas
+                  umum, fasilitas sosial, dan fasilitas lainnya; serta
+                  pemerintah kabupaten/kota.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?pelaku ?labelPelaku ?keterangan
+WHERE {
+  ?pelaku rdfs:subClassOf ?restriction .
+  ?restriction rdf:type owl:Restriction ;
+               owl:onProperty sch:melakukan ;
+               owl:someValuesFrom sch:Pemilahan .
+  FILTER(isIRI(?pelaku))
+  
+  OPTIONAL {
+    ?pelaku rdfs:label ?labelPelaku .
+    FILTER(LANG(?labelPelaku) = "id")
+  }
+  OPTIONAL {
+    ?pelaku rdfs:comment ?keterangan .
+    FILTER(LANG(?keterangan) = "id")
+  }
+}
+
+>> RESULT (5 rows):
+
++-----------------------------+--------------------------------+-------------------------------------------------------------+
+| pelaku                      | labelPelaku                    | keterangan                                                  |
++-----------------------------+--------------------------------+-------------------------------------------------------------+
+| :#Orang                     | "orang"@id                     | "Orang perseorangan, kelompok orang, dan/atau badan hukum."@id |
+| :#PengelolaKawasan          | "pengelola kawasan"@id         | "Pengelola kawasan permukiman, komersial, industri, khusus, fasilitas umum, sosial, dan lainnya."@id |
+| :#Produsen                  | "produsen"@id                  | "Pelaku usaha yang memproduksi, mengimpor, atau menjual barang berkemasan."@id |
+| :#PemerintahKabupatenKota   | "pemerintah kabupaten/kota"@id | "Pemerintah daerah tingkat kabupaten/kota penyelenggara penanganan sampah."@id |
+| :#PengelolaKawasan          | "pengelola kawasan"@id         | "Pengelola kawasan permukiman, komersial, industri, khusus, fasilitas umum, sosial, dan lainnya."@id |
++-----------------------------+--------------------------------+-------------------------------------------------------------+
+
+
+================================================================================
+[CQ-7]
+Question        : Fasilitas apa saja yang wajib disediakan pengelola kawasan
+                  dalam pengumpulan sampah?
+Expected Answer : TPS, TPS 3R, dan/atau alat pengumpul untuk sampah terpilah.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?fasilitasAtauAlat ?label
+WHERE {
+  sch:PengelolaKawasan rdfs:subClassOf ?restriction .
+  ?restriction rdf:type owl:Restriction ;
+               owl:onProperty sch:menyediakan ;
+               owl:someValuesFrom ?unionClass .
+  ?unionClass owl:unionOf ?list .
+  ?list rdf:rest*/rdf:first ?fasilitasAtauAlat .
+  
+  OPTIONAL {
+    ?fasilitasAtauAlat rdfs:label ?label .
+    FILTER(LANG(?label) = "id")
+  }
+}
+
+>> RESULT (3 rows):
+
++------------------------------------+---------------------------------------------------------------+
+| fasilitasAtauAlat                  | label                                                         |
++------------------------------------+---------------------------------------------------------------+
+| :#AlatPengumpul                    | "alat pengumpul"@id                                           |
+| :#TempatPenampunganSementara       | "tempat penampungan sementara (TPS)"@id                       |
+| :#TempatPengolahanSampah3R         | "tempat pengolahan sampah dengan prinsip 3R (TPS 3R)"@id      |
++------------------------------------+---------------------------------------------------------------+
+
+
+================================================================================
+[CQ-8]
+Question        : Ke fasilitas mana sampah dari TPS atau TPS 3R diangkut, dan
+                  siapa yang melakukan pengangkutannya?
+Expected Answer : Sampah diangkut ke TPA atau TPST oleh pemerintah
+                  kabupaten/kota.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT DISTINCT ?fasilitasAsal ?labelAsal ?fasilitasTujuan ?labelTujuan ?pelakuPengangkutan ?labelPelaku
+WHERE {
+  VALUES ?fasilitasAsal { sch:TempatPenampunganSementara sch:TempatPengolahanSampah3R }
+  
+  ?fasilitasAsal rdfs:subClassOf ?restAngkut .
+  ?restAngkut rdf:type owl:Restriction ;
+              owl:onProperty sch:diangkutKe ;
+              owl:someValuesFrom ?unionTujuan .
+  ?unionTujuan owl:unionOf/rdf:rest*/rdf:first ?fasilitasTujuan .
+  
+  ?pelakuPengangkutan rdfs:subClassOf ?restPelaku .
+  ?restPelaku rdf:type owl:Restriction ;
+              owl:onProperty sch:melakukan ;
+              owl:someValuesFrom sch:Pengangkutan .
+  FILTER(isIRI(?pelakuPengangkutan))
+  
+  OPTIONAL { ?fasilitasAsal rdfs:label ?labelAsal . FILTER(LANG(?labelAsal) = "id") }
+  OPTIONAL { ?fasilitasTujuan rdfs:label ?labelTujuan . FILTER(LANG(?labelTujuan) = "id") }
+  OPTIONAL { ?pelakuPengangkutan rdfs:label ?labelPelaku . FILTER(LANG(?labelPelaku) = "id") }
+}
+
+>> RESULT (4 rows):
+
++------------------------------------+---------------------------------------------------------------+------------------------------------+--------------------------------------------------------+----------------------------+--------------------------------+
+| fasilitasAsal                      | labelAsal                                                     | fasilitasTujuan                    | labelTujuan                                            | pelakuPengangkutan         | labelPelaku                    |
++------------------------------------+---------------------------------------------------------------+------------------------------------+--------------------------------------------------------+----------------------------+--------------------------------+
+| :#TempatPenampunganSementara       | "tempat penampungan sementara (TPS)"@id                       | :#TempatPemrosesanAkhir            | "tempat pemrosesan akhir (TPA)"@id                     | :#PemerintahKabupatenKota  | "pemerintah kabupaten/kota"@id |
+| :#TempatPenampunganSementara       | "tempat penampungan sementara (TPS)"@id                       | :#TempatPengolahanSampahTerpadu    | "tempat pengolahan sampah terpadu (TPST)"@id           | :#PemerintahKabupatenKota  | "pemerintah kabupaten/kota"@id |
+| :#TempatPengolahanSampah3R         | "tempat pengolahan sampah dengan prinsip 3R (TPS 3R)"@id      | :#TempatPemrosesanAkhir            | "tempat pemrosesan akhir (TPA)"@id                     | :#PemerintahKabupatenKota  | "pemerintah kabupaten/kota"@id |
+| :#TempatPengolahanSampah3R         | "tempat pengolahan sampah dengan prinsip 3R (TPS 3R)"@id      | :#TempatPengolahanSampahTerpadu    | "tempat pengolahan sampah terpadu (TPST)"@id           | :#PemerintahKabupatenKota  | "pemerintah kabupaten/kota"@id |
++------------------------------------+---------------------------------------------------------------+------------------------------------+--------------------------------------------------------+----------------------------+--------------------------------+
+
+
+================================================================================
+[CQ-9]
+Question        : Kegiatan apa saja yang dilaksanakan di TPST?
+Expected Answer : Pengumpulan, pemilahan, penggunaan ulang, pendauran ulang,
+                  pengolahan, dan pemrosesan akhir.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?kegiatan ?labelKegiatan
+WHERE {
+  sch:TempatPengolahanSampahTerpadu rdfs:subClassOf ?restriction .
+  ?restriction rdf:type owl:Restriction ;
+               owl:onProperty sch:tempatDilaksanakannya ;
+               owl:someValuesFrom ?kegiatan .
+  FILTER(isIRI(?kegiatan))
+  
+  OPTIONAL {
+    ?kegiatan rdfs:label ?labelKegiatan .
+    FILTER(LANG(?labelKegiatan) = "id")
+  }
+}
+
+>> RESULT (7 rows):
+
++-------------------------------+-----------------------------------+
+| kegiatan                      | labelKegiatan                     |
++-------------------------------+-----------------------------------+
+| :#PemanfaatanKembaliSampah    | "pemanfaatan kembali sampah"@id   |
+| :#Pemilahan                   | "pemilahan"@id                    |
+| :#PemrosesanAkhirSampah       | "pemrosesan akhir sampah"@id      |
+| :#PendauranUlangSampah        | "pendauran ulang sampah"@id       |
+| :#Pengolahan                  | "pengolahan"@id                   |
+| :#Pengomposan                 | "pengomposan"@id                  |
+| :#Pengumpulan                 | "pengumpulan"@id                  |
++-------------------------------+-----------------------------------+
+
+
+================================================================================
+[CQ-10]
+Question        : Kegiatan pengolahan apa yang sesuai untuk sampah yang mudah
+                  terurai, dan di fasilitas mana kegiatan itu dilakukan?
+Expected Answer : Pengomposan, yang dilakukan di TPS 3R atau TPST.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?kegiatanPengolahan ?labelPengolahan ?fasilitas ?labelFasilitas
+WHERE {
+  sch:SampahMudahTerurai rdfs:subClassOf ?restOlah .
+  ?restOlah rdf:type owl:Restriction ;
+            owl:onProperty sch:diolahDengan ;
+            owl:someValuesFrom ?kegiatanPengolahan .
+  FILTER(isIRI(?kegiatanPengolahan))
+
+  ?fasilitas rdfs:subClassOf ?restFasilitas .
+  ?restFasilitas rdf:type owl:Restriction ;
+                 owl:onProperty sch:tempatDilaksanakannya ;
+                 owl:someValuesFrom ?kegiatanPengolahan .
+  FILTER(isIRI(?fasilitas))
+
+  OPTIONAL { ?kegiatanPengolahan rdfs:label ?labelPengolahan . FILTER(LANG(?labelPengolahan) = "id") }
+  OPTIONAL { ?fasilitas rdfs:label ?labelFasilitas . FILTER(LANG(?labelFasilitas) = "id") }
+}
+
+>> RESULT (2 rows):
+
++-----------------------+---------------------+-----------------------------------+----------------------------------------------------------+
+| kegiatanPengolahan    | labelPengolahan     | fasilitas                         | labelFasilitas                                           |
++-----------------------+---------------------+-----------------------------------+----------------------------------------------------------+
+| :#Pengomposan         | "pengomposan"@id    | :#TempatPengolahanSampah3R        | "tempat pengolahan sampah dengan prinsip 3R (TPS 3R)"@id |
+| :#Pengomposan         | "pengomposan"@id    | :#TempatPengolahanSampahTerpadu   | "tempat pengolahan sampah terpadu (TPST)"@id             |
++-----------------------+---------------------+-----------------------------------+----------------------------------------------------------+
+
+
+================================================================================
+[CQ-11]
+Question        : Metode pemrosesan akhir sampah apa saja yang sesuai ketentuan,
+                  dan berapa frekuensi penutupan tanahnya?
+Expected Answer : - Metode lahan urug terkendali: penutupan tanah
+                    sekurang-kurangnya setiap tujuh hari.
+                  - Metode lahan urug saniter: penutupan tanah setiap hari.
+                  - Teknologi ramah lingkungan.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?metode ?labelMetode ?frekuensiHari
+WHERE {
+  ?metode rdf:type sch:MetodePemrosesanAkhir ;
+          sch:sesuaiKetentuan true .
+          
+  OPTIONAL {
+    ?metode rdfs:label ?labelMetode .
+    FILTER(LANG(?labelMetode) = "id")
+  }
+  OPTIONAL {
+    ?metode sch:frekuensiPenutupanTanah ?frekuensiHari .
+  }
+}
+
+>> RESULT (3 rows):
+
++------------------------------------+---------------------------------------------------------+--------------------+
+| metode                             | labelMetode                                             | frekuensiHari      |
++------------------------------------+---------------------------------------------------------+--------------------+
+| ind:MetodeLahanUrugSaniter         | "metode lahan urug saniter (sanitary landfill)"@id      | "1"^^xsd:integer   |
+| ind:MetodeLahanUrugTerkendali      | "metode lahan urug terkendali (controlled landfill)"@id | "7"^^xsd:integer   |
+| ind:TeknologiRamahLingkungan       | "teknologi ramah lingkungan"@id                         |                    |
++------------------------------------+---------------------------------------------------------+--------------------+
+
+
+================================================================================
+[CQ-12]
+Question        : Jenis sampah apa yang ditimbun di TPA?
+Expected Answer : Sampah lainnya (residu), yaitu sampah yang tidak dapat diolah
+                  dengan pemadatan, pengomposan, daur ulang materi, dan/atau
+                  daur ulang energi.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?jenisSampah ?labelSampah ?keterangan
+WHERE {
+  ?jenisSampah rdfs:subClassOf ?restTimbun , ?restOlah .
+  
+  ?restTimbun rdf:type owl:Restriction ;
+              owl:onProperty sch:ditimbunDi ;
+              owl:someValuesFrom sch:TempatPemrosesanAkhir .
+              
+  ?restOlah rdf:type owl:Restriction ;
+            owl:onProperty sch:diolahDengan ;
+            owl:maxCardinality "0"^^xsd:nonNegativeInteger .
+            
+  FILTER(isIRI(?jenisSampah))
+  
+  OPTIONAL {
+    ?jenisSampah rdfs:label ?labelSampah .
+    FILTER(LANG(?labelSampah) = "id")
+  }
+  OPTIONAL {
+    ?jenisSampah rdfs:comment ?keterangan .
+    FILTER(LANG(?keterangan) = "id")
+  }
+}
+
+>> RESULT (1 row):
+
++-------------------+----------------------------------+-----------------------------------------------------------------------+
+| jenisSampah       | labelSampah                      | keterangan                                                            |
++-------------------+----------------------------------+-----------------------------------------------------------------------+
+| :#SampahLainnya   | "sampah lainnya (residu)"@id     | "Jenis sampah berupa residu yang tidak dapat diolah dan ditimbun di TPA."@id |
++-------------------+----------------------------------+-----------------------------------------------------------------------+
+
+
+================================================================================
+[CQ-13]
+Question        : Berapa luas lahan dan radius pelayanan TPS 3R?
+Expected Answer : Luas lebih dari 200 m2 dengan radius pelayanan tidak lebih
+                  dari 1 km.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?luasMinimumM2 ?radiusPelayananMaksimumM
+WHERE {
+  sch:TempatPengolahanSampah3R rdfs:subClassOf ?restLuas , ?restRadius .
+  
+  ?restLuas rdf:type owl:Restriction ;
+            owl:onProperty sch:luasMinimum ;
+            owl:hasValue ?luasMinimumM2 .
+            
+  ?restRadius rdf:type owl:Restriction ;
+              owl:onProperty sch:radiusPelayananMaksimum ;
+              owl:hasValue ?radiusPelayananMaksimumM .
+}
+
+>> RESULT (1 row):
+
++----------------------+------------------------------+
+| luasMinimumM2        | radiusPelayananMaksimumM     |
++----------------------+------------------------------+
+| "200"^^xsd:integer   | "1000"^^xsd:integer          |
++----------------------+------------------------------+
+
+
+================================================================================
+[CQ-14]
+Question        : Dari kawasan mana saja sampah sejenis sampah rumah tangga
+                  berasal?
+Expected Answer : Kawasan komersial, kawasan industri, kawasan khusus, fasilitas
+                  sosial, fasilitas umum, dan fasilitas lainnya.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?sumberSampah ?labelSumber
+WHERE {
+  sch:SampahSejenisSampahRumahTangga owl:equivalentClass ?eqClass .
+  ?eqClass owl:intersectionOf/rdf:rest*/rdf:first ?restriction .
+  ?restriction rdf:type owl:Restriction ;
+               owl:onProperty sch:berasalDari ;
+               owl:someValuesFrom ?unionSumber .
+  ?unionSumber owl:unionOf/rdf:rest*/rdf:first ?sumberSampah .
+  
+  OPTIONAL {
+    ?sumberSampah rdfs:label ?labelSumber .
+    FILTER(LANG(?labelSumber) = "id")
+  }
+}
+
+>> RESULT (6 rows):
+
++-----------------------+-----------------------------+
+| sumberSampah          | labelSumber                 |
++-----------------------+-----------------------------+
+| :#FasilitasLainnya    | "fasilitas lainnya"@id      |
+| :#FasilitasSosial     | "fasilitas sosial"@id       |
+| :#FasilitasUmum       | "fasilitas umum"@id         |
+| :#KawasanIndustri     | "kawasan industri"@id       |
+| :#KawasanKhusus       | "kawasan khusus"@id         |
+| :#KawasanKomersial    | "kawasan komersial"@id      |
++-----------------------+-----------------------------+
+
+
+================================================================================
+[CQ-15]
+Question        : Kegiatan pengurangan sampah apa saja yang wajib dilakukan
+                  oleh produsen?
+Expected Answer : Pembatasan timbulan sampah, pendauran ulang sampah, dan
+                  pemanfaatan kembali sampah.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?kegiatanPengurangan ?labelKegiatan
+WHERE {
+  sch:Produsen rdfs:subClassOf ?restriction .
+  ?restriction rdf:type owl:Restriction ;
+               owl:onProperty sch:melakukan ;
+               owl:someValuesFrom ?kegiatanPengurangan .
+  ?kegiatanPengurangan rdfs:subClassOf sch:PenguranganSampah .
+  FILTER(isIRI(?kegiatanPengurangan))
+
+  OPTIONAL {
+    ?kegiatanPengurangan rdfs:label ?labelKegiatan .
+    FILTER(LANG(?labelKegiatan) = "id")
+  }
+}
+
+>> RESULT (4 rows):
+
++-------------------------------+-----------------------------------+
+| kegiatanPengurangan           | labelKegiatan                     |
++-------------------------------+-----------------------------------+
+| :#PenguranganSampah           | "pengurangan sampah"@id           |
+| :#PemanfaatanKembaliSampah    | "pemanfaatan kembali sampah"@id   |
+| :#PembatasanTimbulanSampah    | "pembatasan timbulan sampah"@id   |
+| :#PendauranUlangSampah        | "pendauran ulang sampah"@id       |
++-------------------------------+-----------------------------------+
+
+
+================================================================================
+[CQ-16]
+Question        : Berapa jumlah kabupaten/kota yang TPA-nya masih menggunakan
+                  metode yang tidak sesuai ketentuan?
+Expected Answer : 306 kabupaten/kota, seluruhnya menggunakan metode penimbunan
+                  terbuka (open dumping).
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?metode ?labelMetode (COUNT(DISTINCT ?kabKota) AS ?jumlahKabKota)
+WHERE {
+  ?metode rdf:type sch:MetodePemrosesanAkhir ;
+          sch:sesuaiKetentuan false .
+  ?tpa sch:menggunakanMetode ?metode .
+  ?kabKota sch:menyediakan ?tpa .
+  OPTIONAL {
+    ?metode rdfs:label ?labelMetode .
+    FILTER(LANG(?labelMetode) = "id")
+  }
+}
+GROUP BY ?metode ?labelMetode
+
+>> RESULT (1 row):
+
++------------------------------------+--------------------------------------+----------------------+
+| metode                             | labelMetode                          | jumlahKabKota        |
++------------------------------------+--------------------------------------+----------------------+
+| ind:MetodePenimbunanTerbuka        | "penimbunan terbuka (open dumping)"@id | "306"^^xsd:integer   |
++------------------------------------+--------------------------------------+----------------------+
+
+
+================================================================================
+[CQ-17]
+Question        : Kabupaten/kota mana saja yang TPA-nya menggunakan metode
+                  lahan urug saniter?
+Expected Answer : Kota Surabaya (Jawa Timur), Kota Medan (Sumatera Utara),
+                  Kota Balikpapan (Kalimantan Timur), dan Kabupaten Aceh
+                  Tamiang (Aceh).
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?kabKota ?labelKabKota ?provinsi
+WHERE {
+  ?tpa sch:menggunakanMetode ind:MetodeLahanUrugSaniter .
+  ?kabKota sch:menyediakan ?tpa ;
+           rdfs:label ?labelKabKota ;
+           sch:provinsi ?provinsi .
+}
+ORDER BY ?labelKabKota
+
+>> RESULT (4 rows):
+
++------------------------------------+---------------------------+----------------------+
+| kabKota                            | labelKabKota              | provinsi             |
++------------------------------------+---------------------------+----------------------+
+| ind:KabupatenAcehTamiang           | "Kabupaten Aceh Tamiang"  | "Aceh"               |
+| ind:KotaBalikpapan                 | "Kota Balikpapan"         | "Kalimantan Timur"   |
+| ind:KotaMedan                      | "Kota Medan"              | "Sumatera Utara"     |
+| ind:KotaSurabaya                   | "Kota Surabaya"           | "Jawa Timur"         |
++------------------------------------+---------------------------+----------------------+
+
+
+================================================================================
+[CQ-18]
+Question        : Provinsi mana yang memiliki kabupaten/kota dengan TPA metode
+                  penimbunan terbuka terbanyak?
+Expected Answer : Jawa Tengah dengan 28 kabupaten/kota, diikuti Sumatera Utara
+                  (24) dan Jawa Barat (22).
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?provinsi (COUNT(DISTINCT ?kabKota) AS ?jumlahKabKota)
+WHERE {
+  ?tpa sch:menggunakanMetode ind:MetodePenimbunanTerbuka .
+  ?kabKota sch:menyediakan ?tpa ;
+           sch:provinsi ?provinsi .
+}
+GROUP BY ?provinsi
+ORDER BY DESC(?jumlahKabKota)
+LIMIT 3
+
+>> RESULT (3 rows):
+
++--------------------+----------------------+
+| provinsi           | jumlahKabKota        |
++--------------------+----------------------+
+| "Jawa Tengah"      | "28"^^xsd:integer    |
+| "Sumatera Utara"   | "24"^^xsd:integer    |
+| "Jawa Barat"       | "22"^^xsd:integer    |
++--------------------+----------------------+
+
+
+================================================================================
+[CQ-19]
+Question        : Berapa timbulan sampah dan persentase sampah terkelola di Kota
+                  Surabaya, dan metode apa yang digunakan TPA-nya?
+Expected Answer : Timbulan 1811 ton/hari dengan 98,26 persen sampah terkelola;
+                  TPA-nya menggunakan metode lahan urug saniter.
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?timbulanTonPerHari ?persenTerkelola ?metode ?labelMetode
+WHERE {
+  ind:KotaSurabaya sch:timbulanSampah ?timbulanTonPerHari ;
+                   sch:persentaseSampahTerkelola ?persenTerkelola ;
+                   sch:menyediakan ?tpa .
+  ?tpa sch:menggunakanMetode ?metode .
+  OPTIONAL {
+    ?metode rdfs:label ?labelMetode .
+    FILTER(LANG(?labelMetode) = "id")
+  }
+}
+
+>> RESULT (1 row):
+
++------------------------+----------------------+------------------------------+----------------------------------------------------+
+| timbulanTonPerHari     | persenTerkelola      | metode                       | labelMetode                                        |
++------------------------+----------------------+------------------------------+----------------------------------------------------+
+| "1811.0"^^xsd:decimal  | "98.26"^^xsd:decimal | ind:MetodeLahanUrugSaniter   | "metode lahan urug saniter (sanitary landfill)"@id |
++------------------------+----------------------+------------------------------+----------------------------------------------------+
+
+
+================================================================================
+[CQ-20]
+Question        : Berapa jumlah TPS yang disediakan Pemerintah Kabupaten
+                  Probolinggo, dan kecamatan mana yang memiliki TPS terbanyak?
+Expected Answer : 72 TPS; kecamatan dengan TPS terbanyak adalah Kraksaan
+                  (21 TPS).
+--------------------------------------------------------------------------------
+>> SPARQL QUERY:
+
+SELECT ?jumlahTPS ?kecamatan ?jumlahTPSKecamatan
+WHERE {
+  {
+    SELECT (COUNT(DISTINCT ?tps) AS ?jumlahTPS)
+    WHERE {
+      ind:KabupatenProbolinggo sch:menyediakan ?tps .
+      ?tps rdf:type sch:TempatPenampunganSementara .
+    }
+  }
+  {
+    SELECT ?kecamatan (COUNT(DISTINCT ?tps) AS ?jumlahTPSKecamatan)
+    WHERE {
+      ind:KabupatenProbolinggo sch:menyediakan ?tps .
+      ?tps rdf:type sch:TempatPenampunganSementara ;
+           sch:kecamatan ?kecamatan .
+    }
+    GROUP BY ?kecamatan
+  }
+}
+ORDER BY DESC(?jumlahTPSKecamatan)
+LIMIT 1
+
+>> RESULT (1 row):
+
++----------------------+---------------+------------------------+
+| jumlahTPS            | kecamatan     | jumlahTPSKecamatan     |
++----------------------+---------------+------------------------+
+| "72"^^xsd:integer    | "Kraksaan"    | "21"^^xsd:integer      |
++----------------------+---------------+------------------------+
+
+================================================================================
+[INSERT]
+QUERY:
+
+INSERT DATA {
+
+    ind:TPS_Dago_Asri rdf:type owl:NamedIndividual ,
+
+                               sch:TempatPenampunganSementara ;
+
+                      rdfs:label "TPS Dago Asri"@id ;
+
+                      sch:memilikiNamaFasilitas "TPS Dago Asri"^^xsd:string ;
+
+                      sch:berlokasiDiKabKota ind:Kota_Bandung .
+
+
+
+    ind:Kota_Bandung rdf:type owl:NamedIndividual ,
+
+                              sch:KabupatenKota ;
+
+                     rdfs:label "Kota Bandung"@id ;
+
+                     sch:memilikiNamaWilayah "Kota Bandung"^^xsd:string .
+
+}
+
+
+
+EXECUTION STATUS:
+
++------------------------------------------------------------------------------+
+
+| Added 9 statements. Query took 0.3s.                                         |
+
++------------------------------------------------------------------------------+
+
+
+================================================================================
+[DELETE]
+QUERY:
+
+DELETE {
+
+    ?s ?p ?o .
+
+}
+
+WHERE {
+
+    VALUES ?s { ind:TPS_Dago_Asri }
+
+    ?s ?p ?o .
+
+}
+
+
+
+EXECUTION STATUS:
+
++------------------------------------------------------------------------------+
+
+| Removed 5 statements. Query took 0.2s.                                       |
+
++------------------------------------------------------------------------------+
+
+
+================================================================================
+[DESCRIBE]
+QUERY:
+
+DESCRIBE ind:WadahSampahB3
+
+
+
+EXECUTION SUMMARY (Showing 31 of 31 results, Query took 0.1s):
+
++------------------------------------------------------------------------------+
+
+| Subject            | Predicate     | Object                                  |
+
++--------------------+---------------+-----------------------------------------+
+
+| ind:WadahSampahB3  | rdf:type      | rdfs:Resource                           |
+| ind:WadahSampahB3  | rdf:type      | :#WadahSampah                           |
+| ind:WadahSampahB3  | rdf:type      | _:node124 (owl:Restriction)             |
+| ind:WadahSampahB3  | rdf:type      | _:node125 (owl:Restriction)             |
+| ind:WadahSampahB3  | rdf:type      | owl:NamedIndividual                     |
+| ind:WadahSampahB3  | rdfs:label    | "wadah sampah B3"@id                    |
+| ind:WadahSampahB3  | :#labelWadah  | "SAMPAH B3"                             |
+| ind:WadahSampahB3  | :#warnaWadah  | "merah"                                 |
+| ...                                                                          |
+
++------------------------------------------------------------------------------+
