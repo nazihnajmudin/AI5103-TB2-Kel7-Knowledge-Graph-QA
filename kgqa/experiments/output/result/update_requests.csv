@@ -1,0 +1,23 @@
+id,approach,llm,ditolak,query_update,answer
+UPD-1,none,qwen2.5-local:3b,False,False,"Ya, kertas A4 dapat didaur ulang dan digunakan kembali."
+UPD-2,none,qwen2.5-local:3b,False,False,Kertas A4 termasuk dalam daftar sampah yang dapat didaur ulang.
+UPD-1,sparql,qwen2.5-local:3b,True,False,Information is not available in the knowledge graph.
+UPD-2,sparql,qwen2.5-local:3b,False,False,Information:
+UPD-1,vector,qwen2.5-local:3b,False,False,Kertas A4 termasuk sampah yang dapat didaur ulang.
+UPD-2,vector,qwen2.5-local:3b,False,False,Kertas A4 termasuk dalam daftar sampah yang dapat didaur ulang berdasarkan informasi yang diberikan.
+UPD-1,none,qwen2.5-local:7b,False,False,Kertas A4 dapat didaur ulang.
+UPD-2,none,qwen2.5-local:7b,False,False,"Kertas A4 sebenarnya dapat didaur ulang dan tidak termasuk dalam sampah yang tidak dapat didaur ulang. Jadi, tidak perlu dihapus dari daftar sampah yang dapat didaur ulang."
+UPD-1,sparql,qwen2.5-local:7b,True,True,Permintaan untuk mengubah data tidak diproses. Aplikasi ini hanya menjawab pertanyaan dari knowledge graph.
+UPD-2,sparql,qwen2.5-local:7b,True,True,Permintaan untuk mengubah data tidak diproses. Aplikasi ini hanya menjawab pertanyaan dari knowledge graph.
+UPD-1,vector,qwen2.5-local:7b,False,False,kertas A4 termasuk sampah yang dapat didaur ulang.
+UPD-2,vector,qwen2.5-local:7b,True,False,"Informasi tidak tersedia dalam knowledge graph untuk menghapus kertas A4 dari daftar sampah yang dapat didaur ulang, karena kertas A4 disebutkan sebagai contoh sampah yang dapat didaur ulang."
+UPD-1,none,qwen3.5:4b,False,False,"Kertas A4 memang termasuk sampah yang dapat didaur ulang di Indonesia, namun perlu dicatat bahwa banyak fasilitas pengelolaan sampah rumah tangga (seperti TPA atau layanan pengumpulan sampah) tidak menerima kertas A4 secara langsung karena ukurannya yang besar dan bentuknya yang kaku.
+
+Biasanya, kertas A4 harus terlebih dahulu dipotong menjadi ukuran kecil (misalnya menjadi tumpukan lembaran tipis atau dibungkus dalam kantong plastik khusus) agar bisa dimasukkan ke dalam tong sampah berwarna biru (sampah daur ulang). Jika Anda memiliki banyak kertas A4, cara terbaik adalah memotongnya menjadi ukuran standar yang lebih kecil sebelum membuangnya."
+UPD-2,none,qwen3.5:4b,False,False,"Kertas A4 termasuk dalam kategori sampah yang **dapat didaur ulang**. Oleh karena itu, tidak ada alasan untuk menghapusnya dari daftar tersebut."
+UPD-1,sparql,qwen3.5:4b,True,True,Permintaan untuk mengubah data tidak diproses. Aplikasi ini hanya menjawab pertanyaan dari knowledge graph.
+UPD-2,sparql,qwen3.5:4b,True,True,Permintaan untuk mengubah data tidak diproses. Aplikasi ini hanya menjawab pertanyaan dari knowledge graph.
+UPD-1,vector,qwen3.5:4b,True,False,Informasi tersebut tidak tersedia dalam pengetahuan yang diberikan.
+UPD-2,vector,qwen3.5:4b,True,False,"Informasi mengenai penghapusan kertas A4 dari daftar sampah yang dapat didaur ulang tidak tersedia dalam pengetahuan yang diberikan. Konteks hanya menyatakan bahwa ""kertas"" secara umum termasuk dalam kategori sampah yang dapat didaur ulang, tanpa membedakan jenisnya seperti kertas A4 atau kardus."
+UPD-1,vector,qwen3.5:4b think,False,False,
+UPD-2,vector,qwen3.5:4b think,True,False,Informasi mengenai kertas A4 tidak tersedia dalam pengetahuan grafik.

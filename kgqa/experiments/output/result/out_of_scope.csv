@@ -1,0 +1,4 @@
+approach,qwen2.5-local:3b,qwen2.5-local:7b,qwen3.5:4b,qwen3.5:4b think
+none,0.2,0.0,0.0,
+sparql,0.6,0.8,0.8,
+vector,0.8,1.0,0.8,0.8

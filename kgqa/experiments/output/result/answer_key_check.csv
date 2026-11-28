@@ -1,0 +1,21 @@
+cq,kategori,baris emas,butir kunci,skor expected answer
+CQ-1,TBox,1,1,1.0
+CQ-2,TBox,1,2,1.0
+CQ-3,TBox,4,4,1.0
+CQ-4,TBox,5,10,1.0
+CQ-5,TBox,5,5,1.0
+CQ-6,TBox,3,3,1.0
+CQ-7,TBox,3,3,1.0
+CQ-8,TBox,4,3,1.0
+CQ-9,TBox,7,6,1.0
+CQ-10,TBox,2,3,1.0
+CQ-11,TBox,3,5,1.0
+CQ-12,TBox,1,1,1.0
+CQ-13,TBox,1,2,1.0
+CQ-14,TBox,6,6,1.0
+CQ-15,TBox,3,3,1.0
+CQ-16,ABox agregasi,1,2,1.0
+CQ-17,ABox lookup,4,4,1.0
+CQ-18,ABox agregasi,3,2,1.0
+CQ-19,ABox lookup,1,3,1.0
+CQ-20,ABox agregasi,1,3,1.0

@@ -1,0 +1,8 @@
+{
+  "embedding": "qwen3-embedding:0.6b",
+  "top_k": {
+    "entities": 10,
+    "relations": 10,
+    "documents": 10
+  }
+}

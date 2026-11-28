@@ -1,0 +1,24 @@
+approach,id,score,answer,query
+none,CQ-1-P0,0.0,Botol minuman termasuk dalam jenis sampah plastik.,
+none,CQ-6-P0,0.0,"Pemilahan sampah dapat dilakukan oleh berbagai pihak, termasuk pemilik rumah, keluarga, sekolah, kantor, dan masyarakat secara umum.",
+none,CQ-7-P0,0.0,"Pengelola kawasan wajib menyediakan fasilitas pengumpulan sampah seperti tempat sampah yang terpisah (plastik, kertas, padat), tong sampah, dan petugas pengumpul sampah.",
+sparql,CQ-5-P0,0.0,Informasi yang diberikan tidak mencakup daftar kegiatan penanganan sampah. Informasi tidak tersedia dalam grafik pengetahuan.,"SELECT ?kegiatan ?label
+WHERE {
+    ?kegiatan rdf:type sch:PenangananSampah .
+    OPTIONAL { ?kegiatan rdfs:label ?label }
+}"
+sparql,CQ-6-P0,0.0,Informasi tidak tersedia dalam grafik pengetahuan.,"SELECT ?pelaku ?label
+WHERE {
+    ?pelaku rdf:type sch:Orang ;
+            sch:melakukan sch:Pemilahan .
+    OPTIONAL { ?pelaku rdfs:label ?label }
+}"
+sparql,CQ-7-P0,0.0,Informasi yang diberikan tidak mencakup daftar fasilitas yang wajib disediakan pengelola kawasan dalam pengumpulan sampah. Informasi tidak tersedia dalam grafik pengetahuan.,"SELECT ?fasilitas ?label
+WHERE {
+    ?fasilitas rdf:type sch:AlatPengumpul ;
+              sch:menyediakan ?pengelola .
+    ?pengelola rdf:type sch:PengelolaKawasan .
+}"
+vector,CQ-10-P0,0.6666666666666666,Kegiatan pengolahan yang sesuai untuk sampah yang mudah terurai adalah pengomposan. Kegiatan ini dilakukan di tempat pengolahan sampah dengan prinsip 3R (TPS 3R).,
+vector,CQ-11-P0,0.8,"Metode yang sesuai ketentuan adalah metode lahan urug saniter (sanitary landfill) dengan frekuensi penutupan tanah 1 hari, dan metode lahan urug terkendali (controlled landfill) dengan frekuensi penutupan tanah 7 hari.",
+vector,CQ-2-P0,1.0,"Label wadah untuk sampah B3 adalah SAMPAH B3, dan warna wadah adalah merah.",
