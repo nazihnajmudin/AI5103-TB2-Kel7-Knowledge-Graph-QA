@@ -9,11 +9,11 @@ def wilcoxon_test(a, b):
         return {"statistic": np.nan, "p": np.nan, "r": np.nan, "n": 0}
 
     # Non-zero Differences
-    diff = a - b
+    diff = np.round(a - b, 10)  # selisih sisa pembulatan float dianggap nol
     nonzero = diff[diff != 0]
     if len(nonzero) == 0:
         return {"statistic": 0.0, "p": 1.0, "r": 0.0, "n": 0}
-    result = stats.wilcoxon(a, b)
+    result = stats.wilcoxon(diff)
 
     # Rank-biserial Effect Size
     ranks = stats.rankdata(np.abs(nonzero))

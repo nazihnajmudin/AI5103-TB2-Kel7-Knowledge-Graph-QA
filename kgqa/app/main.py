@@ -18,19 +18,23 @@ def print_trace(trace, verbose):
         if "entities" in trace:
             print("Entitas   :", ", ".join(trace["entities"]))
             print("Relasi    :", ", ".join(trace["relations"]))
+            print("Restriction:")
+            for line in trace["restrictions"]:
+                print("  ", line)
 
         # SPARQL Query
         if trace.get("corrected"):
             print("SPARQL awal:")
             print(trace["first_query"])
-            print("Masalah   :", trace["first_error"] or "hasil kosong")
+            print("Masalah   :", trace["first_problem"])
         if "query" in trace:
             print("SPARQL:")
             print(trace["query"])
 
         # Query Result
         if "rows" in trace:
-            print(f"Hasil query ({len(trace['rows'])} baris):")
+            count = f"lebih dari {len(trace['rows'])}" if trace.get("too_broad") else str(len(trace["rows"]))
+            print(f"Hasil query ({count} baris):")
             for row in trace["rows"][:10]:
                 print("  ", row)
 

@@ -69,16 +69,39 @@ def normalize_value(value):
         return text
 
 
+def row_values(rows):
+    return {normalize_value(v) for row in rows for v in row.values() if v}
+
+
+def matched_rows(rows, values):
+    return sum(1 for row in rows if any(normalize_value(v) in values for v in row.values() if v))
+
+
 def execution_recall(gold_rows, rows):
     """Fraction of gold result rows with at least one value found in the generated query result."""
     if not gold_rows:
         return None
-    values = {normalize_value(v) for row in rows for v in row.values() if v}
-    matched = 0
-    for gold_row in gold_rows:
-        if any(normalize_value(v) in values for v in gold_row.values() if v):
-            matched += 1
-    return matched / len(gold_rows)
+    return matched_rows(gold_rows, row_values(rows)) / len(gold_rows)
+
+
+def execution_precision(gold_rows, rows):
+    """Fraction of generated result rows with at least one value found in the gold result, 0 for an empty result."""
+    if not gold_rows:
+        return None
+    if not rows:
+        return 0.0
+    return matched_rows(rows, row_values(gold_rows)) / len(rows)
+
+
+def execution_f1(gold_rows, rows):
+    """Harmonic mean of execution precision and recall, so a too broad result is not rewarded."""
+    recall = execution_recall(gold_rows, rows)
+    precision = execution_precision(gold_rows, rows)
+    if recall is None:
+        return None
+    if recall + precision == 0:
+        return 0.0
+    return 2 * precision * recall / (precision + recall)
 
 
 def gold_results(graph, questions):

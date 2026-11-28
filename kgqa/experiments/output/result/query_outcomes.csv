@@ -1,5 +1,6 @@
 hasil,qwen2.5-local:3b,qwen2.5-local:7b,qwen3.5:4b,qwen3.5:4b think
-ada hasil,9,13,32,
+ada hasil,9,14,39,
 ditolak (update),0,2,2,
-error,22,3,3,
-kosong,36,49,30,
+error,21,2,11,
+kosong,37,49,14,
+terlalu luas,0,0,1,

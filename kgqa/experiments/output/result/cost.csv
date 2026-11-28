@@ -1,11 +1,11 @@
 approach,llm,latency_median,calls_median,prompt_tokens_median,output_tokens_median,truncated_rate
-none,qwen2.5-local:3b,0.82,1.0,56.0,58.0,0.0
-none,qwen2.5-local:7b,3.85,1.0,56.0,61.0,0.0
-none,qwen3.5:4b,2.91,1.0,55.0,125.0,0.0
-sparql,qwen2.5-local:3b,2.99,3.0,4372.0,162.0,0.029850746268656716
-sparql,qwen2.5-local:7b,13.51,3.0,4338.0,191.0,0.0
-sparql,qwen3.5:4b,5.11,3.0,3833.0,196.0,0.0
-vector,qwen2.5-local:3b,0.73,1.0,1031.0,36.0,0.0
-vector,qwen2.5-local:7b,2.95,1.0,1031.0,40.0,0.0
-vector,qwen3.5:4b,1.17,1.0,742.0,40.0,0.0
-vector,qwen3.5:4b think,21.14,1.0,740.0,967.0,0.07462686567164178
+none,qwen2.5-local:3b,0.81,1.0,56.0,58.0,0.0
+none,qwen2.5-local:7b,2.52,1.0,56.0,61.0,0.0
+none,qwen3.5:4b,2.73,1.0,55.0,125.0,0.0
+sparql,qwen2.5-local:3b,3.61,3.0,5700.0,180.0,0.0
+sparql,qwen2.5-local:7b,10.68,3.0,5731.0,178.0,0.0
+sparql,qwen3.5:4b,5.12,2.0,4145.0,161.0,0.0
+vector,qwen2.5-local:3b,0.72,1.0,1022.0,36.0,0.0
+vector,qwen2.5-local:7b,2.11,1.0,1022.0,40.0,0.0
+vector,qwen3.5:4b,1.17,1.0,742.0,41.0,0.0
+vector,qwen3.5:4b think,20.32,1.0,740.0,990.0,0.0

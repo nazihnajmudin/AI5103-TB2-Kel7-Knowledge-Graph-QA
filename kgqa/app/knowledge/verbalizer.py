@@ -1,23 +1,9 @@
 from rdflib import BNode, Literal, URIRef
 from rdflib.namespace import RDF, RDFS, OWL
 
-from app.settings import PREFIX_TEXT, LIST_LIMIT
+from app.settings import LIST_LIMIT
 from app.knowledge.graph import short, label_of, sparql_to_df
-from app.knowledge.schema import UNION_QUERY
-
-RESTRICTION_QUERY = PREFIX_TEXT + """
-SELECT ?class ?via ?property ?kind ?value
-WHERE {
-    { ?class rdfs:subClassOf ?restriction . BIND("subClassOf" AS ?via) }
-    UNION
-    { ?class owl:equivalentClass/owl:intersectionOf/rdf:rest*/rdf:first ?restriction . BIND("equivalentClass" AS ?via) }
-    ?restriction rdf:type owl:Restriction ;
-                 owl:onProperty ?property ;
-                 ?kind ?value .
-    FILTER(?kind IN (owl:someValuesFrom, owl:allValuesFrom, owl:hasValue,
-                     owl:cardinality, owl:minCardinality, owl:maxCardinality))
-}
-"""
+from app.knowledge.schema import UNION_QUERY, RESTRICTION_QUERY
 
 KABKOTA_QUERY = """
 SELECT ?kabKota ?label ?provinsi ?timbulan ?persen ?metode (COUNT(DISTINCT ?tps) AS ?jumlahTps)

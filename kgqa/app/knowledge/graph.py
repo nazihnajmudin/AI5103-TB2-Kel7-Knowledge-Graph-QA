@@ -1,10 +1,11 @@
 import re
+from itertools import islice
 
 import pandas as pd
 from rdflib import Graph
 from rdflib.namespace import RDFS
 
-from app.settings import TTL_FILE, PREFIXES, PREFIX_TEXT
+from app.settings import TTL_FILE, PREFIXES, PREFIX_TEXT, MAX_RESULT_ROWS
 
 UPDATE_KEYWORDS = r"\b(INSERT|DELETE|DROP|CLEAR|LOAD|CREATE)\b"
 
@@ -68,16 +69,20 @@ def is_update(query):
 
 
 # Query Execution
-def run_query(graph, query):
-    """Run a read-only SPARQL query and return (rows, error)."""
+def run_query(graph, query, limit=MAX_RESULT_ROWS):
+    """Run a read-only SPARQL query and return (rows, error), reading at most limit + 1 rows so a too broad result is detected."""
     if is_update(query):
         return [], "update query is not allowed"
     try:
         result = graph.query(add_prefixes(query))
-        rows = [{str(var): short(row[var]) for var in result.vars} for row in result]
+        rows = [{str(var): short(row[var]) for var in result.vars} for row in islice(result, limit + 1)]
         return rows, None
     except Exception as e:
         return [], str(e)
+
+
+def is_too_broad(rows, limit=MAX_RESULT_ROWS):
+    return len(rows) > limit
 
 
 def sparql_to_df(graph, query):

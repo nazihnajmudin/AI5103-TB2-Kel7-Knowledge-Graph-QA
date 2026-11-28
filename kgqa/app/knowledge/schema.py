@@ -1,4 +1,4 @@
-from rdflib import BNode, URIRef
+from rdflib import BNode, Literal, URIRef
 from rdflib.namespace import RDF, OWL
 
 from app.settings import PREFIX_TEXT, LIST_LIMIT
@@ -42,6 +42,25 @@ WHERE {
 """
 
 UNION_QUERY = PREFIX_TEXT + "\nSELECT ?member WHERE { ?node owl:unionOf/rdf:rest*/rdf:first ?member }"
+
+RESTRICTION_QUERY = PREFIX_TEXT + """
+SELECT ?class ?via ?property ?kind ?value
+WHERE {
+    { ?class rdfs:subClassOf ?restriction . BIND("subClassOf" AS ?via) }
+    UNION
+    { ?class owl:equivalentClass/owl:intersectionOf/rdf:rest*/rdf:first ?restriction . BIND("equivalentClass" AS ?via) }
+    ?restriction rdf:type owl:Restriction ;
+                 owl:onProperty ?property ;
+                 ?kind ?value .
+    FILTER(?kind IN (owl:someValuesFrom, owl:allValuesFrom, owl:hasValue,
+                     owl:cardinality, owl:minCardinality, owl:maxCardinality))
+}
+"""
+
+VIA_PATH = {
+    "subClassOf": "rdfs:subClassOf",
+    "equivalentClass": "owl:equivalentClass/owl:intersectionOf/rdf:rest*/rdf:first",
+}
 
 
 # Property Description Helpers
@@ -118,6 +137,38 @@ def entity_candidates(graph):
     return entities
 
 
+# Class Restrictions
+def restriction_values(graph, value):
+    """Return the restriction value as query text and the names it mentions."""
+    if isinstance(value, BNode):
+        members = [prefixed(row.member) for row in graph.query(UNION_QUERY, initBindings={"node": value})]
+        return f"[owl:unionOf ({' '.join(members)})]", members
+    if isinstance(value, Literal):
+        return value.n3(graph.namespace_manager), []
+    return prefixed(value), [prefixed(value)]
+
+
+def restriction_candidates(graph):
+    """Describe every class restriction as the path from the class to its owl:Restriction node."""
+    candidates = []
+    for row in graph.query(RESTRICTION_QUERY):
+        if not isinstance(row["class"], URIRef):
+            continue
+        value_text, values = restriction_values(graph, row["value"])
+        about = (
+            f"{prefixed(row['class'])} {VIA_PATH[str(row['via'])]} "
+            f"[owl:onProperty {prefixed(row['property'])} ; {prefixed(row['kind'])} {value_text}]"
+        )
+        candidates.append({"class": prefixed(row["class"]), "values": values, "about": about})
+    return candidates
+
+
+def linked_restrictions(restrictions, names):
+    """Keep the restrictions whose class or value is one of the linked entities."""
+    names = set(names)
+    return [r for r in restrictions if r["class"] in names or names & set(r["values"])]
+
+
 # Schema Text
 def individual_summary(graph):
     lines = []
@@ -141,12 +192,17 @@ def individual_summary(graph):
     return lines
 
 
-def schema_text(entity_lines, relation_lines):
-    return "ENTITIES:\n" + "\n".join(entity_lines) + "\nRELATIONS:\n" + "\n".join(relation_lines)
+def schema_text(entity_lines, relation_lines, restriction_lines):
+    return (
+        "ENTITIES:\n" + "\n".join(entity_lines)
+        + "\nRELATIONS:\n" + "\n".join(relation_lines)
+        + "\nRESTRICTIONS:\n" + ("\n".join(restriction_lines) if restriction_lines else "-")
+    )
 
 
 def full_schema(graph):
-    """Build the complete schema text: all classes, individual summary, and all properties."""
+    """Build the complete schema text: all classes, individual summary, all properties, and all restrictions."""
     entity_lines = [c["about"] for c in class_candidates(graph)] + individual_summary(graph)
     relation_lines = [r["about"] for r in relation_candidates(graph)]
-    return schema_text(entity_lines, relation_lines)
+    restriction_lines = [r["about"] for r in restriction_candidates(graph)]
+    return schema_text(entity_lines, relation_lines, restriction_lines)

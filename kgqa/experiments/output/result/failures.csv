@@ -10,15 +10,16 @@ WHERE {
 sparql,CQ-6-P0,0.0,Informasi tidak tersedia dalam grafik pengetahuan.,"SELECT ?pelaku ?label
 WHERE {
     ?pelaku rdf:type sch:Orang ;
-            sch:melakukan sch:Pemilahan .
-    OPTIONAL { ?pelaku rdfs:label ?label }
+            rdfs:label ?label .
+    ?pelaku rdfs:subClassOf [owl:onProperty sch:melakukan ; owl:someValuesFrom sch:Pemilahan]
 }"
 sparql,CQ-7-P0,0.0,Informasi yang diberikan tidak mencakup daftar fasilitas yang wajib disediakan pengelola kawasan dalam pengumpulan sampah. Informasi tidak tersedia dalam grafik pengetahuan.,"SELECT ?fasilitas ?label
 WHERE {
-    ?fasilitas rdf:type sch:AlatPengumpul ;
-              sch:menyediakan ?pengelola .
-    ?pengelola rdf:type sch:PengelolaKawasan .
+    ?fasilitas rdf:type sch:PengelolaKawasan .
+    ?fasilitas sch:menyediakan ?alat .
+    ?alat rdf:type [owl:unionOf (sch:AlatPengumpul sch:TempatPenampunganSementara sch:TempatPengolahanSampah3R) ] .
+    OPTIONAL { ?fasilitas rdfs:label ?label }
 }"
+vector,CQ-11-P0,0.6,Metode pemrosesan akhir sampah yang sesuai ketentuan adalah metode lahan urug saniter (sanitary landfill) dan metode lahan urug terkendali (controlled landfill). Frekuensi penutupan tanah untuk metode lahan urug saniter adalah 1 hari.,
 vector,CQ-10-P0,0.6666666666666666,Kegiatan pengolahan yang sesuai untuk sampah yang mudah terurai adalah pengomposan. Kegiatan ini dilakukan di tempat pengolahan sampah dengan prinsip 3R (TPS 3R).,
-vector,CQ-11-P0,0.8,"Metode yang sesuai ketentuan adalah metode lahan urug saniter (sanitary landfill) dengan frekuensi penutupan tanah 1 hari, dan metode lahan urug terkendali (controlled landfill) dengan frekuensi penutupan tanah 7 hari.",
-vector,CQ-2-P0,1.0,"Label wadah untuk sampah B3 adalah SAMPAH B3, dan warna wadah adalah merah.",
+vector,CQ-1-P0,1.0,Botol minuman termasuk sampah yang dapat digunakan kembali.,
