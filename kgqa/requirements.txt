@@ -1,0 +1,13 @@
+rdflib==7.6.0
+pyparsing==3.3.3
+requests==2.34.2
+numpy==2.4.6
+pandas==3.1.1
+scipy==1.17.1
+langchain==1.5.2
+langchain-core==1.8.4
+langchain-community==0.4.2
+langchain-ollama==1.2.0
+chromadb==1.5.9
+jupyterlab==4.6.6
+ipykernel==7.4.0

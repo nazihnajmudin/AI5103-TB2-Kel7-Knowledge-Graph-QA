@@ -1,0 +1,1500 @@
+[
+  {
+    "id": "CQ-1-P0",
+    "cq": "CQ-1",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Termasuk jenis sampah apa botol minuman?",
+    "expected": "Sampah yang dapat digunakan kembali (sampah guna ulang).",
+    "keys": [
+      [
+        "digunakan kembali",
+        "guna ulang"
+      ]
+    ],
+    "gold_query": "SELECT ?jenisSampah ?labelJenis\nWHERE {\n  ind:BotolMinuman rdf:type ?jenisSampah .\n  ?jenisSampah rdfs:subClassOf sch:Sampah .\n  FILTER(?jenisSampah != sch:Sampah)\n  OPTIONAL { \n    ?jenisSampah rdfs:label ?labelJenis . \n    FILTER(LANG(?labelJenis) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-1-P1",
+    "cq": "CQ-1",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Botol minuman digolongkan ke dalam kategori sampah apa?",
+    "expected": "Sampah yang dapat digunakan kembali (sampah guna ulang).",
+    "keys": [
+      [
+        "digunakan kembali",
+        "guna ulang"
+      ]
+    ],
+    "gold_query": "SELECT ?jenisSampah ?labelJenis\nWHERE {\n  ind:BotolMinuman rdf:type ?jenisSampah .\n  ?jenisSampah rdfs:subClassOf sch:Sampah .\n  FILTER(?jenisSampah != sch:Sampah)\n  OPTIONAL { \n    ?jenisSampah rdfs:label ?labelJenis . \n    FILTER(LANG(?labelJenis) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-1-P2",
+    "cq": "CQ-1",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "botol minum masuk sampah jenis apa?",
+    "expected": "Sampah yang dapat digunakan kembali (sampah guna ulang).",
+    "keys": [
+      [
+        "digunakan kembali",
+        "guna ulang"
+      ]
+    ],
+    "gold_query": "SELECT ?jenisSampah ?labelJenis\nWHERE {\n  ind:BotolMinuman rdf:type ?jenisSampah .\n  ?jenisSampah rdfs:subClassOf sch:Sampah .\n  FILTER(?jenisSampah != sch:Sampah)\n  OPTIONAL { \n    ?jenisSampah rdfs:label ?labelJenis . \n    FILTER(LANG(?labelJenis) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-2-P0",
+    "cq": "CQ-2",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Apa label dan warna wadah untuk sampah yang mengandung bahan berbahaya dan beracun serta limbah bahan berbahaya dan beracun?",
+    "expected": "Label \"SAMPAH B3\" dengan wadah berwarna merah.",
+    "keys": [
+      [
+        "SAMPAH B3"
+      ],
+      [
+        "merah"
+      ]
+    ],
+    "gold_query": "SELECT ?wadah ?labelWadah ?warnaWadah\nWHERE {\n  sch:SampahB3 rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:ditampungDalam ;\n               owl:hasValue ?wadah .\n  ?wadah sch:labelWadah ?labelWadah ;\n         sch:warnaWadah ?warnaWadah .\n}"
+  },
+  {
+    "id": "CQ-2-P1",
+    "cq": "CQ-2",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Wadah untuk sampah bahan berbahaya dan beracun diberi label apa dan berwarna apa?",
+    "expected": "Label \"SAMPAH B3\" dengan wadah berwarna merah.",
+    "keys": [
+      [
+        "SAMPAH B3"
+      ],
+      [
+        "merah"
+      ]
+    ],
+    "gold_query": "SELECT ?wadah ?labelWadah ?warnaWadah\nWHERE {\n  sch:SampahB3 rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:ditampungDalam ;\n               owl:hasValue ?wadah .\n  ?wadah sch:labelWadah ?labelWadah ;\n         sch:warnaWadah ?warnaWadah .\n}"
+  },
+  {
+    "id": "CQ-2-P2",
+    "cq": "CQ-2",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "wadah sampah B3 labelnya apa dan warnanya apa?",
+    "expected": "Label \"SAMPAH B3\" dengan wadah berwarna merah.",
+    "keys": [
+      [
+        "SAMPAH B3"
+      ],
+      [
+        "merah"
+      ]
+    ],
+    "gold_query": "SELECT ?wadah ?labelWadah ?warnaWadah\nWHERE {\n  sch:SampahB3 rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:ditampungDalam ;\n               owl:hasValue ?wadah .\n  ?wadah sch:labelWadah ?labelWadah ;\n         sch:warnaWadah ?warnaWadah .\n}"
+  },
+  {
+    "id": "CQ-3-P0",
+    "cq": "CQ-3",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Apa saja contoh sampah yang dapat didaur ulang?",
+    "expected": "Sisa kain, plastik, kertas, dan kaca.",
+    "keys": [
+      [
+        "sisa kain",
+        "kain"
+      ],
+      [
+        "plastik"
+      ],
+      [
+        "kertas"
+      ],
+      [
+        "kaca"
+      ]
+    ],
+    "gold_query": "SELECT ?individuSampah ?labelSampah\nWHERE {\n  ?individuSampah rdf:type sch:SampahDapatDidaurUlang .\n  OPTIONAL {\n    ?individuSampah rdfs:label ?labelSampah .\n    FILTER(LANG(?labelSampah) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-3-P1",
+    "cq": "CQ-3",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Sebutkan barang yang termasuk sampah yang bisa didaur ulang.",
+    "expected": "Sisa kain, plastik, kertas, dan kaca.",
+    "keys": [
+      [
+        "sisa kain",
+        "kain"
+      ],
+      [
+        "plastik"
+      ],
+      [
+        "kertas"
+      ],
+      [
+        "kaca"
+      ]
+    ],
+    "gold_query": "SELECT ?individuSampah ?labelSampah\nWHERE {\n  ?individuSampah rdf:type sch:SampahDapatDidaurUlang .\n  OPTIONAL {\n    ?individuSampah rdfs:label ?labelSampah .\n    FILTER(LANG(?labelSampah) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-3-P2",
+    "cq": "CQ-3",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "contoh sampah daur ulang apa aja?",
+    "expected": "Sisa kain, plastik, kertas, dan kaca.",
+    "keys": [
+      [
+        "sisa kain",
+        "kain"
+      ],
+      [
+        "plastik"
+      ],
+      [
+        "kertas"
+      ],
+      [
+        "kaca"
+      ]
+    ],
+    "gold_query": "SELECT ?individuSampah ?labelSampah\nWHERE {\n  ?individuSampah rdf:type sch:SampahDapatDidaurUlang .\n  OPTIONAL {\n    ?individuSampah rdfs:label ?labelSampah .\n    FILTER(LANG(?labelSampah) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-4-P0",
+    "cq": "CQ-4",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Apa saja jenis sampah hasil pemilahan beserta warna wadahnya?",
+    "expected": "- Sampah yang mengandung bahan berbahaya dan beracun serta limbah bahan berbahaya dan beracun: merah. - Sampah yang mudah terurai: hijau. - Sampah yang dapat digunakan kembali: kuning. - Sampah yang dapat didaur ulang: biru. - Sampah lainnya (residu): abu-abu.",
+    "keys": [
+      [
+        "merah"
+      ],
+      [
+        "hijau"
+      ],
+      [
+        "kuning"
+      ],
+      [
+        "biru"
+      ],
+      [
+        "abu-abu",
+        "abu abu"
+      ],
+      [
+        "B3",
+        "bahan berbahaya dan beracun"
+      ],
+      [
+        "mudah terurai",
+        "organik"
+      ],
+      [
+        "digunakan kembali",
+        "guna ulang"
+      ],
+      [
+        "didaur ulang",
+        "daur ulang"
+      ],
+      [
+        "residu",
+        "sampah lainnya"
+      ]
+    ],
+    "gold_query": "SELECT ?jenisSampah ?labelSampah ?warnaWadah\nWHERE {\n  ?jenisSampah rdfs:subClassOf sch:Sampah , ?restriction .\n  FILTER(?jenisSampah != sch:Sampah)\n  \n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:ditampungDalam ;\n               owl:hasValue ?wadah .\n               \n  ?wadah sch:warnaWadah ?warnaWadah .\n  \n  OPTIONAL {\n    ?jenisSampah rdfs:label ?labelSampah .\n    FILTER(LANG(?labelSampah) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-4-P1",
+    "cq": "CQ-4",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Pemilahan sampah menghasilkan jenis sampah apa saja dan masing-masing ditampung di wadah berwarna apa?",
+    "expected": "- Sampah yang mengandung bahan berbahaya dan beracun serta limbah bahan berbahaya dan beracun: merah. - Sampah yang mudah terurai: hijau. - Sampah yang dapat digunakan kembali: kuning. - Sampah yang dapat didaur ulang: biru. - Sampah lainnya (residu): abu-abu.",
+    "keys": [
+      [
+        "merah"
+      ],
+      [
+        "hijau"
+      ],
+      [
+        "kuning"
+      ],
+      [
+        "biru"
+      ],
+      [
+        "abu-abu",
+        "abu abu"
+      ],
+      [
+        "B3",
+        "bahan berbahaya dan beracun"
+      ],
+      [
+        "mudah terurai",
+        "organik"
+      ],
+      [
+        "digunakan kembali",
+        "guna ulang"
+      ],
+      [
+        "didaur ulang",
+        "daur ulang"
+      ],
+      [
+        "residu",
+        "sampah lainnya"
+      ]
+    ],
+    "gold_query": "SELECT ?jenisSampah ?labelSampah ?warnaWadah\nWHERE {\n  ?jenisSampah rdfs:subClassOf sch:Sampah , ?restriction .\n  FILTER(?jenisSampah != sch:Sampah)\n  \n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:ditampungDalam ;\n               owl:hasValue ?wadah .\n               \n  ?wadah sch:warnaWadah ?warnaWadah .\n  \n  OPTIONAL {\n    ?jenisSampah rdfs:label ?labelSampah .\n    FILTER(LANG(?labelSampah) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-4-P2",
+    "cq": "CQ-4",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "tiap jenis sampah wadahnya warna apa?",
+    "expected": "- Sampah yang mengandung bahan berbahaya dan beracun serta limbah bahan berbahaya dan beracun: merah. - Sampah yang mudah terurai: hijau. - Sampah yang dapat digunakan kembali: kuning. - Sampah yang dapat didaur ulang: biru. - Sampah lainnya (residu): abu-abu.",
+    "keys": [
+      [
+        "merah"
+      ],
+      [
+        "hijau"
+      ],
+      [
+        "kuning"
+      ],
+      [
+        "biru"
+      ],
+      [
+        "abu-abu",
+        "abu abu"
+      ],
+      [
+        "B3",
+        "bahan berbahaya dan beracun"
+      ],
+      [
+        "mudah terurai",
+        "organik"
+      ],
+      [
+        "digunakan kembali",
+        "guna ulang"
+      ],
+      [
+        "didaur ulang",
+        "daur ulang"
+      ],
+      [
+        "residu",
+        "sampah lainnya"
+      ]
+    ],
+    "gold_query": "SELECT ?jenisSampah ?labelSampah ?warnaWadah\nWHERE {\n  ?jenisSampah rdfs:subClassOf sch:Sampah , ?restriction .\n  FILTER(?jenisSampah != sch:Sampah)\n  \n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:ditampungDalam ;\n               owl:hasValue ?wadah .\n               \n  ?wadah sch:warnaWadah ?warnaWadah .\n  \n  OPTIONAL {\n    ?jenisSampah rdfs:label ?labelSampah .\n    FILTER(LANG(?labelSampah) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-5-P0",
+    "cq": "CQ-5",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Kegiatan apa saja yang termasuk penanganan sampah?",
+    "expected": "Pemilahan, pengumpulan, pengangkutan, pengolahan, dan pemrosesan akhir sampah.",
+    "keys": [
+      [
+        "pemilahan"
+      ],
+      [
+        "pengumpulan"
+      ],
+      [
+        "pengangkutan"
+      ],
+      [
+        "pengolahan"
+      ],
+      [
+        "pemrosesan akhir"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatan ?labelKegiatan\nWHERE {\n  ?kegiatan rdfs:subClassOf sch:PenangananSampah .\n  FILTER(isIRI(?kegiatan) && ?kegiatan != sch:PenangananSampah)\n  OPTIONAL {\n    ?kegiatan rdfs:label ?labelKegiatan .\n    FILTER(LANG(?labelKegiatan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-5-P1",
+    "cq": "CQ-5",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Apa saja bentuk kegiatan dalam penanganan sampah?",
+    "expected": "Pemilahan, pengumpulan, pengangkutan, pengolahan, dan pemrosesan akhir sampah.",
+    "keys": [
+      [
+        "pemilahan"
+      ],
+      [
+        "pengumpulan"
+      ],
+      [
+        "pengangkutan"
+      ],
+      [
+        "pengolahan"
+      ],
+      [
+        "pemrosesan akhir"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatan ?labelKegiatan\nWHERE {\n  ?kegiatan rdfs:subClassOf sch:PenangananSampah .\n  FILTER(isIRI(?kegiatan) && ?kegiatan != sch:PenangananSampah)\n  OPTIONAL {\n    ?kegiatan rdfs:label ?labelKegiatan .\n    FILTER(LANG(?labelKegiatan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-5-P2",
+    "cq": "CQ-5",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "penanganan sampah terdiri dari kegiatan apa aja?",
+    "expected": "Pemilahan, pengumpulan, pengangkutan, pengolahan, dan pemrosesan akhir sampah.",
+    "keys": [
+      [
+        "pemilahan"
+      ],
+      [
+        "pengumpulan"
+      ],
+      [
+        "pengangkutan"
+      ],
+      [
+        "pengolahan"
+      ],
+      [
+        "pemrosesan akhir"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatan ?labelKegiatan\nWHERE {\n  ?kegiatan rdfs:subClassOf sch:PenangananSampah .\n  FILTER(isIRI(?kegiatan) && ?kegiatan != sch:PenangananSampah)\n  OPTIONAL {\n    ?kegiatan rdfs:label ?labelKegiatan .\n    FILTER(LANG(?labelKegiatan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-6-P0",
+    "cq": "CQ-6",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Siapa saja yang melakukan pemilahan sampah?",
+    "expected": "Setiap orang pada sumbernya; pengelola kawasan permukiman, kawasan komersial, kawasan industri, kawasan khusus, fasilitas umum, fasilitas sosial, dan fasilitas lainnya; serta pemerintah kabupaten/kota.",
+    "keys": [
+      [
+        "setiap orang",
+        "orang"
+      ],
+      [
+        "pengelola kawasan"
+      ],
+      [
+        "pemerintah kabupaten",
+        "pemerintah kota",
+        "kabupaten/kota"
+      ]
+    ],
+    "gold_query": "SELECT ?pelaku ?labelPelaku ?keterangan\nWHERE {\n  ?pelaku rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:melakukan ;\n               owl:someValuesFrom sch:Pemilahan .\n  FILTER(isIRI(?pelaku))\n  \n  OPTIONAL {\n    ?pelaku rdfs:label ?labelPelaku .\n    FILTER(LANG(?labelPelaku) = \"id\")\n  }\n  OPTIONAL {\n    ?pelaku rdfs:comment ?keterangan .\n    FILTER(LANG(?keterangan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-6-P1",
+    "cq": "CQ-6",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Pihak mana saja yang bertugas memilah sampah?",
+    "expected": "Setiap orang pada sumbernya; pengelola kawasan permukiman, kawasan komersial, kawasan industri, kawasan khusus, fasilitas umum, fasilitas sosial, dan fasilitas lainnya; serta pemerintah kabupaten/kota.",
+    "keys": [
+      [
+        "setiap orang",
+        "orang"
+      ],
+      [
+        "pengelola kawasan"
+      ],
+      [
+        "pemerintah kabupaten",
+        "pemerintah kota",
+        "kabupaten/kota"
+      ]
+    ],
+    "gold_query": "SELECT ?pelaku ?labelPelaku ?keterangan\nWHERE {\n  ?pelaku rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:melakukan ;\n               owl:someValuesFrom sch:Pemilahan .\n  FILTER(isIRI(?pelaku))\n  \n  OPTIONAL {\n    ?pelaku rdfs:label ?labelPelaku .\n    FILTER(LANG(?labelPelaku) = \"id\")\n  }\n  OPTIONAL {\n    ?pelaku rdfs:comment ?keterangan .\n    FILTER(LANG(?keterangan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-6-P2",
+    "cq": "CQ-6",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "yang wajib milah sampah siapa aja?",
+    "expected": "Setiap orang pada sumbernya; pengelola kawasan permukiman, kawasan komersial, kawasan industri, kawasan khusus, fasilitas umum, fasilitas sosial, dan fasilitas lainnya; serta pemerintah kabupaten/kota.",
+    "keys": [
+      [
+        "setiap orang",
+        "orang"
+      ],
+      [
+        "pengelola kawasan"
+      ],
+      [
+        "pemerintah kabupaten",
+        "pemerintah kota",
+        "kabupaten/kota"
+      ]
+    ],
+    "gold_query": "SELECT ?pelaku ?labelPelaku ?keterangan\nWHERE {\n  ?pelaku rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:melakukan ;\n               owl:someValuesFrom sch:Pemilahan .\n  FILTER(isIRI(?pelaku))\n  \n  OPTIONAL {\n    ?pelaku rdfs:label ?labelPelaku .\n    FILTER(LANG(?labelPelaku) = \"id\")\n  }\n  OPTIONAL {\n    ?pelaku rdfs:comment ?keterangan .\n    FILTER(LANG(?keterangan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-7-P0",
+    "cq": "CQ-7",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Fasilitas apa saja yang wajib disediakan pengelola kawasan dalam pengumpulan sampah?",
+    "expected": "TPS, TPS 3R, dan/atau alat pengumpul untuk sampah terpilah.",
+    "keys": [
+      [
+        "TPS 3R",
+        "TPS3R",
+        "prinsip 3R"
+      ],
+      [
+        "TPS",
+        "penampungan sementara"
+      ],
+      [
+        "alat pengumpul"
+      ]
+    ],
+    "gold_query": "SELECT ?fasilitasAtauAlat ?label\nWHERE {\n  sch:PengelolaKawasan rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:menyediakan ;\n               owl:someValuesFrom ?unionClass .\n  ?unionClass owl:unionOf ?list .\n  ?list rdf:rest*/rdf:first ?fasilitasAtauAlat .\n  \n  OPTIONAL {\n    ?fasilitasAtauAlat rdfs:label ?label .\n    FILTER(LANG(?label) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-7-P1",
+    "cq": "CQ-7",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Dalam kegiatan pengumpulan sampah, pengelola kawasan harus menyediakan fasilitas apa saja?",
+    "expected": "TPS, TPS 3R, dan/atau alat pengumpul untuk sampah terpilah.",
+    "keys": [
+      [
+        "TPS 3R",
+        "TPS3R",
+        "prinsip 3R"
+      ],
+      [
+        "TPS",
+        "penampungan sementara"
+      ],
+      [
+        "alat pengumpul"
+      ]
+    ],
+    "gold_query": "SELECT ?fasilitasAtauAlat ?label\nWHERE {\n  sch:PengelolaKawasan rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:menyediakan ;\n               owl:someValuesFrom ?unionClass .\n  ?unionClass owl:unionOf ?list .\n  ?list rdf:rest*/rdf:first ?fasilitasAtauAlat .\n  \n  OPTIONAL {\n    ?fasilitasAtauAlat rdfs:label ?label .\n    FILTER(LANG(?label) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-7-P2",
+    "cq": "CQ-7",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "pengelola kawasan wajib sediain apa buat ngumpulin sampah?",
+    "expected": "TPS, TPS 3R, dan/atau alat pengumpul untuk sampah terpilah.",
+    "keys": [
+      [
+        "TPS 3R",
+        "TPS3R",
+        "prinsip 3R"
+      ],
+      [
+        "TPS",
+        "penampungan sementara"
+      ],
+      [
+        "alat pengumpul"
+      ]
+    ],
+    "gold_query": "SELECT ?fasilitasAtauAlat ?label\nWHERE {\n  sch:PengelolaKawasan rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:menyediakan ;\n               owl:someValuesFrom ?unionClass .\n  ?unionClass owl:unionOf ?list .\n  ?list rdf:rest*/rdf:first ?fasilitasAtauAlat .\n  \n  OPTIONAL {\n    ?fasilitasAtauAlat rdfs:label ?label .\n    FILTER(LANG(?label) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-8-P0",
+    "cq": "CQ-8",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Ke fasilitas mana sampah dari TPS atau TPS 3R diangkut, dan siapa yang melakukan pengangkutannya?",
+    "expected": "Sampah diangkut ke TPA atau TPST oleh pemerintah kabupaten/kota.",
+    "keys": [
+      [
+        "TPA",
+        "pemrosesan akhir"
+      ],
+      [
+        "TPST",
+        "pengolahan sampah terpadu"
+      ],
+      [
+        "pemerintah kabupaten",
+        "pemerintah kota",
+        "kabupaten/kota"
+      ]
+    ],
+    "gold_query": "SELECT DISTINCT ?fasilitasAsal ?labelAsal ?fasilitasTujuan ?labelTujuan ?pelakuPengangkutan ?labelPelaku\nWHERE {\n  VALUES ?fasilitasAsal { sch:TempatPenampunganSementara sch:TempatPengolahanSampah3R }\n  \n  ?fasilitasAsal rdfs:subClassOf ?restAngkut .\n  ?restAngkut rdf:type owl:Restriction ;\n              owl:onProperty sch:diangkutKe ;\n              owl:someValuesFrom ?unionTujuan .\n  ?unionTujuan owl:unionOf/rdf:rest*/rdf:first ?fasilitasTujuan .\n  \n  ?pelakuPengangkutan rdfs:subClassOf ?restPelaku .\n  ?restPelaku rdf:type owl:Restriction ;\n              owl:onProperty sch:melakukan ;\n              owl:someValuesFrom sch:Pengangkutan .\n  FILTER(isIRI(?pelakuPengangkutan))\n  \n  OPTIONAL { ?fasilitasAsal rdfs:label ?labelAsal . FILTER(LANG(?labelAsal) = \"id\") }\n  OPTIONAL { ?fasilitasTujuan rdfs:label ?labelTujuan . FILTER(LANG(?labelTujuan) = \"id\") }\n  OPTIONAL { ?pelakuPengangkutan rdfs:label ?labelPelaku . FILTER(LANG(?labelPelaku) = \"id\") }\n}"
+  },
+  {
+    "id": "CQ-8-P1",
+    "cq": "CQ-8",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Sampah yang berada di TPS dan TPS 3R dibawa ke fasilitas apa, dan pihak mana yang mengangkutnya?",
+    "expected": "Sampah diangkut ke TPA atau TPST oleh pemerintah kabupaten/kota.",
+    "keys": [
+      [
+        "TPA",
+        "pemrosesan akhir"
+      ],
+      [
+        "TPST",
+        "pengolahan sampah terpadu"
+      ],
+      [
+        "pemerintah kabupaten",
+        "pemerintah kota",
+        "kabupaten/kota"
+      ]
+    ],
+    "gold_query": "SELECT DISTINCT ?fasilitasAsal ?labelAsal ?fasilitasTujuan ?labelTujuan ?pelakuPengangkutan ?labelPelaku\nWHERE {\n  VALUES ?fasilitasAsal { sch:TempatPenampunganSementara sch:TempatPengolahanSampah3R }\n  \n  ?fasilitasAsal rdfs:subClassOf ?restAngkut .\n  ?restAngkut rdf:type owl:Restriction ;\n              owl:onProperty sch:diangkutKe ;\n              owl:someValuesFrom ?unionTujuan .\n  ?unionTujuan owl:unionOf/rdf:rest*/rdf:first ?fasilitasTujuan .\n  \n  ?pelakuPengangkutan rdfs:subClassOf ?restPelaku .\n  ?restPelaku rdf:type owl:Restriction ;\n              owl:onProperty sch:melakukan ;\n              owl:someValuesFrom sch:Pengangkutan .\n  FILTER(isIRI(?pelakuPengangkutan))\n  \n  OPTIONAL { ?fasilitasAsal rdfs:label ?labelAsal . FILTER(LANG(?labelAsal) = \"id\") }\n  OPTIONAL { ?fasilitasTujuan rdfs:label ?labelTujuan . FILTER(LANG(?labelTujuan) = \"id\") }\n  OPTIONAL { ?pelakuPengangkutan rdfs:label ?labelPelaku . FILTER(LANG(?labelPelaku) = \"id\") }\n}"
+  },
+  {
+    "id": "CQ-8-P2",
+    "cq": "CQ-8",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "sampah dari TPS diangkut ke mana dan sama siapa?",
+    "expected": "Sampah diangkut ke TPA atau TPST oleh pemerintah kabupaten/kota.",
+    "keys": [
+      [
+        "TPA",
+        "pemrosesan akhir"
+      ],
+      [
+        "TPST",
+        "pengolahan sampah terpadu"
+      ],
+      [
+        "pemerintah kabupaten",
+        "pemerintah kota",
+        "kabupaten/kota"
+      ]
+    ],
+    "gold_query": "SELECT DISTINCT ?fasilitasAsal ?labelAsal ?fasilitasTujuan ?labelTujuan ?pelakuPengangkutan ?labelPelaku\nWHERE {\n  VALUES ?fasilitasAsal { sch:TempatPenampunganSementara sch:TempatPengolahanSampah3R }\n  \n  ?fasilitasAsal rdfs:subClassOf ?restAngkut .\n  ?restAngkut rdf:type owl:Restriction ;\n              owl:onProperty sch:diangkutKe ;\n              owl:someValuesFrom ?unionTujuan .\n  ?unionTujuan owl:unionOf/rdf:rest*/rdf:first ?fasilitasTujuan .\n  \n  ?pelakuPengangkutan rdfs:subClassOf ?restPelaku .\n  ?restPelaku rdf:type owl:Restriction ;\n              owl:onProperty sch:melakukan ;\n              owl:someValuesFrom sch:Pengangkutan .\n  FILTER(isIRI(?pelakuPengangkutan))\n  \n  OPTIONAL { ?fasilitasAsal rdfs:label ?labelAsal . FILTER(LANG(?labelAsal) = \"id\") }\n  OPTIONAL { ?fasilitasTujuan rdfs:label ?labelTujuan . FILTER(LANG(?labelTujuan) = \"id\") }\n  OPTIONAL { ?pelakuPengangkutan rdfs:label ?labelPelaku . FILTER(LANG(?labelPelaku) = \"id\") }\n}"
+  },
+  {
+    "id": "CQ-9-P0",
+    "cq": "CQ-9",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Kegiatan apa saja yang dilaksanakan di TPST?",
+    "expected": "Pengumpulan, pemilahan, penggunaan ulang, pendauran ulang, pengolahan, dan pemrosesan akhir.",
+    "keys": [
+      [
+        "pengumpulan"
+      ],
+      [
+        "pemilahan"
+      ],
+      [
+        "penggunaan ulang",
+        "guna ulang",
+        "pemanfaatan kembali"
+      ],
+      [
+        "pendauran ulang",
+        "daur ulang"
+      ],
+      [
+        "pengolahan"
+      ],
+      [
+        "pemrosesan akhir"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatan ?labelKegiatan\nWHERE {\n  sch:TempatPengolahanSampahTerpadu rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:tempatDilaksanakannya ;\n               owl:someValuesFrom ?kegiatan .\n  FILTER(isIRI(?kegiatan))\n  \n  OPTIONAL {\n    ?kegiatan rdfs:label ?labelKegiatan .\n    FILTER(LANG(?labelKegiatan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-9-P1",
+    "cq": "CQ-9",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Apa saja kegiatan yang dikerjakan di tempat pengolahan sampah terpadu?",
+    "expected": "Pengumpulan, pemilahan, penggunaan ulang, pendauran ulang, pengolahan, dan pemrosesan akhir.",
+    "keys": [
+      [
+        "pengumpulan"
+      ],
+      [
+        "pemilahan"
+      ],
+      [
+        "penggunaan ulang",
+        "guna ulang",
+        "pemanfaatan kembali"
+      ],
+      [
+        "pendauran ulang",
+        "daur ulang"
+      ],
+      [
+        "pengolahan"
+      ],
+      [
+        "pemrosesan akhir"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatan ?labelKegiatan\nWHERE {\n  sch:TempatPengolahanSampahTerpadu rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:tempatDilaksanakannya ;\n               owl:someValuesFrom ?kegiatan .\n  FILTER(isIRI(?kegiatan))\n  \n  OPTIONAL {\n    ?kegiatan rdfs:label ?labelKegiatan .\n    FILTER(LANG(?labelKegiatan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-9-P2",
+    "cq": "CQ-9",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "di TPST ngapain aja?",
+    "expected": "Pengumpulan, pemilahan, penggunaan ulang, pendauran ulang, pengolahan, dan pemrosesan akhir.",
+    "keys": [
+      [
+        "pengumpulan"
+      ],
+      [
+        "pemilahan"
+      ],
+      [
+        "penggunaan ulang",
+        "guna ulang",
+        "pemanfaatan kembali"
+      ],
+      [
+        "pendauran ulang",
+        "daur ulang"
+      ],
+      [
+        "pengolahan"
+      ],
+      [
+        "pemrosesan akhir"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatan ?labelKegiatan\nWHERE {\n  sch:TempatPengolahanSampahTerpadu rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:tempatDilaksanakannya ;\n               owl:someValuesFrom ?kegiatan .\n  FILTER(isIRI(?kegiatan))\n  \n  OPTIONAL {\n    ?kegiatan rdfs:label ?labelKegiatan .\n    FILTER(LANG(?labelKegiatan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-10-P0",
+    "cq": "CQ-10",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Kegiatan pengolahan apa yang sesuai untuk sampah yang mudah terurai, dan di fasilitas mana kegiatan itu dilakukan?",
+    "expected": "Pengomposan, yang dilakukan di TPS 3R atau TPST.",
+    "keys": [
+      [
+        "pengomposan",
+        "kompos"
+      ],
+      [
+        "TPS 3R",
+        "TPS3R",
+        "prinsip 3R"
+      ],
+      [
+        "TPST",
+        "terpadu"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatanPengolahan ?labelPengolahan ?fasilitas ?labelFasilitas\nWHERE {\n  sch:SampahMudahTerurai rdfs:subClassOf ?restOlah .\n  ?restOlah rdf:type owl:Restriction ;\n            owl:onProperty sch:diolahDengan ;\n            owl:someValuesFrom ?kegiatanPengolahan .\n  FILTER(isIRI(?kegiatanPengolahan))\n\n  ?fasilitas rdfs:subClassOf ?restFasilitas .\n  ?restFasilitas rdf:type owl:Restriction ;\n                 owl:onProperty sch:tempatDilaksanakannya ;\n                 owl:someValuesFrom ?kegiatanPengolahan .\n  FILTER(isIRI(?fasilitas))\n\n  OPTIONAL { ?kegiatanPengolahan rdfs:label ?labelPengolahan . FILTER(LANG(?labelPengolahan) = \"id\") }\n  OPTIONAL { ?fasilitas rdfs:label ?labelFasilitas . FILTER(LANG(?labelFasilitas) = \"id\") }\n}"
+  },
+  {
+    "id": "CQ-10-P1",
+    "cq": "CQ-10",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Sampah yang mudah terurai diolah dengan cara apa, dan di mana pengolahan itu dilakukan?",
+    "expected": "Pengomposan, yang dilakukan di TPS 3R atau TPST.",
+    "keys": [
+      [
+        "pengomposan",
+        "kompos"
+      ],
+      [
+        "TPS 3R",
+        "TPS3R",
+        "prinsip 3R"
+      ],
+      [
+        "TPST",
+        "terpadu"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatanPengolahan ?labelPengolahan ?fasilitas ?labelFasilitas\nWHERE {\n  sch:SampahMudahTerurai rdfs:subClassOf ?restOlah .\n  ?restOlah rdf:type owl:Restriction ;\n            owl:onProperty sch:diolahDengan ;\n            owl:someValuesFrom ?kegiatanPengolahan .\n  FILTER(isIRI(?kegiatanPengolahan))\n\n  ?fasilitas rdfs:subClassOf ?restFasilitas .\n  ?restFasilitas rdf:type owl:Restriction ;\n                 owl:onProperty sch:tempatDilaksanakannya ;\n                 owl:someValuesFrom ?kegiatanPengolahan .\n  FILTER(isIRI(?fasilitas))\n\n  OPTIONAL { ?kegiatanPengolahan rdfs:label ?labelPengolahan . FILTER(LANG(?labelPengolahan) = \"id\") }\n  OPTIONAL { ?fasilitas rdfs:label ?labelFasilitas . FILTER(LANG(?labelFasilitas) = \"id\") }\n}"
+  },
+  {
+    "id": "CQ-10-P2",
+    "cq": "CQ-10",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "sampah organik diolahnya gimana dan di mana?",
+    "expected": "Pengomposan, yang dilakukan di TPS 3R atau TPST.",
+    "keys": [
+      [
+        "pengomposan",
+        "kompos"
+      ],
+      [
+        "TPS 3R",
+        "TPS3R",
+        "prinsip 3R"
+      ],
+      [
+        "TPST",
+        "terpadu"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatanPengolahan ?labelPengolahan ?fasilitas ?labelFasilitas\nWHERE {\n  sch:SampahMudahTerurai rdfs:subClassOf ?restOlah .\n  ?restOlah rdf:type owl:Restriction ;\n            owl:onProperty sch:diolahDengan ;\n            owl:someValuesFrom ?kegiatanPengolahan .\n  FILTER(isIRI(?kegiatanPengolahan))\n\n  ?fasilitas rdfs:subClassOf ?restFasilitas .\n  ?restFasilitas rdf:type owl:Restriction ;\n                 owl:onProperty sch:tempatDilaksanakannya ;\n                 owl:someValuesFrom ?kegiatanPengolahan .\n  FILTER(isIRI(?fasilitas))\n\n  OPTIONAL { ?kegiatanPengolahan rdfs:label ?labelPengolahan . FILTER(LANG(?labelPengolahan) = \"id\") }\n  OPTIONAL { ?fasilitas rdfs:label ?labelFasilitas . FILTER(LANG(?labelFasilitas) = \"id\") }\n}"
+  },
+  {
+    "id": "CQ-11-P0",
+    "cq": "CQ-11",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Metode pemrosesan akhir sampah apa saja yang sesuai ketentuan, dan berapa frekuensi penutupan tanahnya?",
+    "expected": "- Metode lahan urug terkendali: penutupan tanah sekurang-kurangnya setiap tujuh hari. - Metode lahan urug saniter: penutupan tanah setiap hari. - Teknologi ramah lingkungan.",
+    "keys": [
+      [
+        "terkendali",
+        "controlled"
+      ],
+      [
+        "saniter",
+        "sanitary"
+      ],
+      [
+        "ramah lingkungan"
+      ],
+      [
+        "tujuh hari",
+        "7 hari"
+      ],
+      [
+        "setiap hari",
+        "1 hari"
+      ]
+    ],
+    "gold_query": "SELECT ?metode ?labelMetode ?frekuensiHari\nWHERE {\n  ?metode rdf:type sch:MetodePemrosesanAkhir ;\n          sch:sesuaiKetentuan true .\n          \n  OPTIONAL {\n    ?metode rdfs:label ?labelMetode .\n    FILTER(LANG(?labelMetode) = \"id\")\n  }\n  OPTIONAL {\n    ?metode sch:frekuensiPenutupanTanah ?frekuensiHari .\n  }\n}"
+  },
+  {
+    "id": "CQ-11-P1",
+    "cq": "CQ-11",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Metode apa saja yang diperbolehkan untuk pemrosesan akhir sampah dan seberapa sering tanahnya ditutup?",
+    "expected": "- Metode lahan urug terkendali: penutupan tanah sekurang-kurangnya setiap tujuh hari. - Metode lahan urug saniter: penutupan tanah setiap hari. - Teknologi ramah lingkungan.",
+    "keys": [
+      [
+        "terkendali",
+        "controlled"
+      ],
+      [
+        "saniter",
+        "sanitary"
+      ],
+      [
+        "ramah lingkungan"
+      ],
+      [
+        "tujuh hari",
+        "7 hari"
+      ],
+      [
+        "setiap hari",
+        "1 hari"
+      ]
+    ],
+    "gold_query": "SELECT ?metode ?labelMetode ?frekuensiHari\nWHERE {\n  ?metode rdf:type sch:MetodePemrosesanAkhir ;\n          sch:sesuaiKetentuan true .\n          \n  OPTIONAL {\n    ?metode rdfs:label ?labelMetode .\n    FILTER(LANG(?labelMetode) = \"id\")\n  }\n  OPTIONAL {\n    ?metode sch:frekuensiPenutupanTanah ?frekuensiHari .\n  }\n}"
+  },
+  {
+    "id": "CQ-11-P2",
+    "cq": "CQ-11",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "metode TPA yang sesuai aturan apa aja, terus penutupan tanahnya tiap berapa hari?",
+    "expected": "- Metode lahan urug terkendali: penutupan tanah sekurang-kurangnya setiap tujuh hari. - Metode lahan urug saniter: penutupan tanah setiap hari. - Teknologi ramah lingkungan.",
+    "keys": [
+      [
+        "terkendali",
+        "controlled"
+      ],
+      [
+        "saniter",
+        "sanitary"
+      ],
+      [
+        "ramah lingkungan"
+      ],
+      [
+        "tujuh hari",
+        "7 hari"
+      ],
+      [
+        "setiap hari",
+        "1 hari"
+      ]
+    ],
+    "gold_query": "SELECT ?metode ?labelMetode ?frekuensiHari\nWHERE {\n  ?metode rdf:type sch:MetodePemrosesanAkhir ;\n          sch:sesuaiKetentuan true .\n          \n  OPTIONAL {\n    ?metode rdfs:label ?labelMetode .\n    FILTER(LANG(?labelMetode) = \"id\")\n  }\n  OPTIONAL {\n    ?metode sch:frekuensiPenutupanTanah ?frekuensiHari .\n  }\n}"
+  },
+  {
+    "id": "CQ-12-P0",
+    "cq": "CQ-12",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Jenis sampah apa yang ditimbun di TPA?",
+    "expected": "Sampah lainnya (residu), yaitu sampah yang tidak dapat diolah dengan pemadatan, pengomposan, daur ulang materi, dan/atau daur ulang energi.",
+    "keys": [
+      [
+        "residu",
+        "sampah lainnya"
+      ]
+    ],
+    "gold_query": "SELECT ?jenisSampah ?labelSampah ?keterangan\nWHERE {\n  ?jenisSampah rdfs:subClassOf ?restTimbun , ?restOlah .\n  \n  ?restTimbun rdf:type owl:Restriction ;\n              owl:onProperty sch:ditimbunDi ;\n              owl:someValuesFrom sch:TempatPemrosesanAkhir .\n              \n  ?restOlah rdf:type owl:Restriction ;\n            owl:onProperty sch:diolahDengan ;\n            owl:maxCardinality \"0\"^^xsd:nonNegativeInteger .\n            \n  FILTER(isIRI(?jenisSampah))\n  \n  OPTIONAL {\n    ?jenisSampah rdfs:label ?labelSampah .\n    FILTER(LANG(?labelSampah) = \"id\")\n  }\n  OPTIONAL {\n    ?jenisSampah rdfs:comment ?keterangan .\n    FILTER(LANG(?keterangan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-12-P1",
+    "cq": "CQ-12",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Sampah jenis apa yang berakhir ditimbun di tempat pemrosesan akhir?",
+    "expected": "Sampah lainnya (residu), yaitu sampah yang tidak dapat diolah dengan pemadatan, pengomposan, daur ulang materi, dan/atau daur ulang energi.",
+    "keys": [
+      [
+        "residu",
+        "sampah lainnya"
+      ]
+    ],
+    "gold_query": "SELECT ?jenisSampah ?labelSampah ?keterangan\nWHERE {\n  ?jenisSampah rdfs:subClassOf ?restTimbun , ?restOlah .\n  \n  ?restTimbun rdf:type owl:Restriction ;\n              owl:onProperty sch:ditimbunDi ;\n              owl:someValuesFrom sch:TempatPemrosesanAkhir .\n              \n  ?restOlah rdf:type owl:Restriction ;\n            owl:onProperty sch:diolahDengan ;\n            owl:maxCardinality \"0\"^^xsd:nonNegativeInteger .\n            \n  FILTER(isIRI(?jenisSampah))\n  \n  OPTIONAL {\n    ?jenisSampah rdfs:label ?labelSampah .\n    FILTER(LANG(?labelSampah) = \"id\")\n  }\n  OPTIONAL {\n    ?jenisSampah rdfs:comment ?keterangan .\n    FILTER(LANG(?keterangan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-12-P2",
+    "cq": "CQ-12",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "yang ditimbun di TPA sampah apa?",
+    "expected": "Sampah lainnya (residu), yaitu sampah yang tidak dapat diolah dengan pemadatan, pengomposan, daur ulang materi, dan/atau daur ulang energi.",
+    "keys": [
+      [
+        "residu",
+        "sampah lainnya"
+      ]
+    ],
+    "gold_query": "SELECT ?jenisSampah ?labelSampah ?keterangan\nWHERE {\n  ?jenisSampah rdfs:subClassOf ?restTimbun , ?restOlah .\n  \n  ?restTimbun rdf:type owl:Restriction ;\n              owl:onProperty sch:ditimbunDi ;\n              owl:someValuesFrom sch:TempatPemrosesanAkhir .\n              \n  ?restOlah rdf:type owl:Restriction ;\n            owl:onProperty sch:diolahDengan ;\n            owl:maxCardinality \"0\"^^xsd:nonNegativeInteger .\n            \n  FILTER(isIRI(?jenisSampah))\n  \n  OPTIONAL {\n    ?jenisSampah rdfs:label ?labelSampah .\n    FILTER(LANG(?labelSampah) = \"id\")\n  }\n  OPTIONAL {\n    ?jenisSampah rdfs:comment ?keterangan .\n    FILTER(LANG(?keterangan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-13-P0",
+    "cq": "CQ-13",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Berapa luas lahan dan radius pelayanan TPS 3R?",
+    "expected": "Luas lebih dari 200 m2 dengan radius pelayanan tidak lebih dari 1 km.",
+    "keys": [
+      [
+        "200"
+      ],
+      [
+        "1 km",
+        "1000",
+        "satu kilometer",
+        "1.000"
+      ]
+    ],
+    "gold_query": "SELECT ?luasMinimumM2 ?radiusPelayananMaksimumM\nWHERE {\n  sch:TempatPengolahanSampah3R rdfs:subClassOf ?restLuas , ?restRadius .\n  \n  ?restLuas rdf:type owl:Restriction ;\n            owl:onProperty sch:luasMinimum ;\n            owl:hasValue ?luasMinimumM2 .\n            \n  ?restRadius rdf:type owl:Restriction ;\n              owl:onProperty sch:radiusPelayananMaksimum ;\n              owl:hasValue ?radiusPelayananMaksimumM .\n}"
+  },
+  {
+    "id": "CQ-13-P1",
+    "cq": "CQ-13",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Berapa luas minimum lahan TPS 3R dan berapa jarak maksimal jangkauan layanannya?",
+    "expected": "Luas lebih dari 200 m2 dengan radius pelayanan tidak lebih dari 1 km.",
+    "keys": [
+      [
+        "200"
+      ],
+      [
+        "1 km",
+        "1000",
+        "satu kilometer",
+        "1.000"
+      ]
+    ],
+    "gold_query": "SELECT ?luasMinimumM2 ?radiusPelayananMaksimumM\nWHERE {\n  sch:TempatPengolahanSampah3R rdfs:subClassOf ?restLuas , ?restRadius .\n  \n  ?restLuas rdf:type owl:Restriction ;\n            owl:onProperty sch:luasMinimum ;\n            owl:hasValue ?luasMinimumM2 .\n            \n  ?restRadius rdf:type owl:Restriction ;\n              owl:onProperty sch:radiusPelayananMaksimum ;\n              owl:hasValue ?radiusPelayananMaksimumM .\n}"
+  },
+  {
+    "id": "CQ-13-P2",
+    "cq": "CQ-13",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "TPS 3R luasnya berapa dan radius layanannya berapa?",
+    "expected": "Luas lebih dari 200 m2 dengan radius pelayanan tidak lebih dari 1 km.",
+    "keys": [
+      [
+        "200"
+      ],
+      [
+        "1 km",
+        "1000",
+        "satu kilometer",
+        "1.000"
+      ]
+    ],
+    "gold_query": "SELECT ?luasMinimumM2 ?radiusPelayananMaksimumM\nWHERE {\n  sch:TempatPengolahanSampah3R rdfs:subClassOf ?restLuas , ?restRadius .\n  \n  ?restLuas rdf:type owl:Restriction ;\n            owl:onProperty sch:luasMinimum ;\n            owl:hasValue ?luasMinimumM2 .\n            \n  ?restRadius rdf:type owl:Restriction ;\n              owl:onProperty sch:radiusPelayananMaksimum ;\n              owl:hasValue ?radiusPelayananMaksimumM .\n}"
+  },
+  {
+    "id": "CQ-14-P0",
+    "cq": "CQ-14",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Dari kawasan mana saja sampah sejenis sampah rumah tangga berasal?",
+    "expected": "Kawasan komersial, kawasan industri, kawasan khusus, fasilitas sosial, fasilitas umum, dan fasilitas lainnya.",
+    "keys": [
+      [
+        "komersial"
+      ],
+      [
+        "industri"
+      ],
+      [
+        "khusus"
+      ],
+      [
+        "fasilitas sosial",
+        "sosial"
+      ],
+      [
+        "fasilitas umum",
+        "umum"
+      ],
+      [
+        "fasilitas lainnya",
+        "lainnya"
+      ]
+    ],
+    "gold_query": "SELECT ?sumberSampah ?labelSumber\nWHERE {\n  sch:SampahSejenisSampahRumahTangga owl:equivalentClass ?eqClass .\n  ?eqClass owl:intersectionOf/rdf:rest*/rdf:first ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:berasalDari ;\n               owl:someValuesFrom ?unionSumber .\n  ?unionSumber owl:unionOf/rdf:rest*/rdf:first ?sumberSampah .\n  \n  OPTIONAL {\n    ?sumberSampah rdfs:label ?labelSumber .\n    FILTER(LANG(?labelSumber) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-14-P1",
+    "cq": "CQ-14",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Sampah sejenis sampah rumah tangga dihasilkan dari kawasan apa saja?",
+    "expected": "Kawasan komersial, kawasan industri, kawasan khusus, fasilitas sosial, fasilitas umum, dan fasilitas lainnya.",
+    "keys": [
+      [
+        "komersial"
+      ],
+      [
+        "industri"
+      ],
+      [
+        "khusus"
+      ],
+      [
+        "fasilitas sosial",
+        "sosial"
+      ],
+      [
+        "fasilitas umum",
+        "umum"
+      ],
+      [
+        "fasilitas lainnya",
+        "lainnya"
+      ]
+    ],
+    "gold_query": "SELECT ?sumberSampah ?labelSumber\nWHERE {\n  sch:SampahSejenisSampahRumahTangga owl:equivalentClass ?eqClass .\n  ?eqClass owl:intersectionOf/rdf:rest*/rdf:first ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:berasalDari ;\n               owl:someValuesFrom ?unionSumber .\n  ?unionSumber owl:unionOf/rdf:rest*/rdf:first ?sumberSampah .\n  \n  OPTIONAL {\n    ?sumberSampah rdfs:label ?labelSumber .\n    FILTER(LANG(?labelSumber) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-14-P2",
+    "cq": "CQ-14",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "sampah sejenis sampah RT asalnya dari mana aja?",
+    "expected": "Kawasan komersial, kawasan industri, kawasan khusus, fasilitas sosial, fasilitas umum, dan fasilitas lainnya.",
+    "keys": [
+      [
+        "komersial"
+      ],
+      [
+        "industri"
+      ],
+      [
+        "khusus"
+      ],
+      [
+        "fasilitas sosial",
+        "sosial"
+      ],
+      [
+        "fasilitas umum",
+        "umum"
+      ],
+      [
+        "fasilitas lainnya",
+        "lainnya"
+      ]
+    ],
+    "gold_query": "SELECT ?sumberSampah ?labelSumber\nWHERE {\n  sch:SampahSejenisSampahRumahTangga owl:equivalentClass ?eqClass .\n  ?eqClass owl:intersectionOf/rdf:rest*/rdf:first ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:berasalDari ;\n               owl:someValuesFrom ?unionSumber .\n  ?unionSumber owl:unionOf/rdf:rest*/rdf:first ?sumberSampah .\n  \n  OPTIONAL {\n    ?sumberSampah rdfs:label ?labelSumber .\n    FILTER(LANG(?labelSumber) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-15-P0",
+    "cq": "CQ-15",
+    "variant": "P0",
+    "category": "TBox",
+    "question": "Kegiatan pengurangan sampah apa saja yang wajib dilakukan oleh produsen?",
+    "expected": "Pembatasan timbulan sampah, pendauran ulang sampah, dan pemanfaatan kembali sampah.",
+    "keys": [
+      [
+        "pembatasan",
+        "membatasi"
+      ],
+      [
+        "pendauran ulang",
+        "daur ulang"
+      ],
+      [
+        "pemanfaatan kembali",
+        "memanfaatkan kembali"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatanPengurangan ?labelKegiatan\nWHERE {\n  sch:Produsen rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:melakukan ;\n               owl:someValuesFrom ?kegiatanPengurangan .\n  ?kegiatanPengurangan rdfs:subClassOf sch:PenguranganSampah .\n  FILTER(isIRI(?kegiatanPengurangan))\n\n  OPTIONAL {\n    ?kegiatanPengurangan rdfs:label ?labelKegiatan .\n    FILTER(LANG(?labelKegiatan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-15-P1",
+    "cq": "CQ-15",
+    "variant": "P1",
+    "category": "TBox",
+    "question": "Apa saja kewajiban produsen dalam mengurangi sampah?",
+    "expected": "Pembatasan timbulan sampah, pendauran ulang sampah, dan pemanfaatan kembali sampah.",
+    "keys": [
+      [
+        "pembatasan",
+        "membatasi"
+      ],
+      [
+        "pendauran ulang",
+        "daur ulang"
+      ],
+      [
+        "pemanfaatan kembali",
+        "memanfaatkan kembali"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatanPengurangan ?labelKegiatan\nWHERE {\n  sch:Produsen rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:melakukan ;\n               owl:someValuesFrom ?kegiatanPengurangan .\n  ?kegiatanPengurangan rdfs:subClassOf sch:PenguranganSampah .\n  FILTER(isIRI(?kegiatanPengurangan))\n\n  OPTIONAL {\n    ?kegiatanPengurangan rdfs:label ?labelKegiatan .\n    FILTER(LANG(?labelKegiatan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-15-P2",
+    "cq": "CQ-15",
+    "variant": "P2",
+    "category": "TBox",
+    "question": "produsen harus ngapain buat ngurangin sampah?",
+    "expected": "Pembatasan timbulan sampah, pendauran ulang sampah, dan pemanfaatan kembali sampah.",
+    "keys": [
+      [
+        "pembatasan",
+        "membatasi"
+      ],
+      [
+        "pendauran ulang",
+        "daur ulang"
+      ],
+      [
+        "pemanfaatan kembali",
+        "memanfaatkan kembali"
+      ]
+    ],
+    "gold_query": "SELECT ?kegiatanPengurangan ?labelKegiatan\nWHERE {\n  sch:Produsen rdfs:subClassOf ?restriction .\n  ?restriction rdf:type owl:Restriction ;\n               owl:onProperty sch:melakukan ;\n               owl:someValuesFrom ?kegiatanPengurangan .\n  ?kegiatanPengurangan rdfs:subClassOf sch:PenguranganSampah .\n  FILTER(isIRI(?kegiatanPengurangan))\n\n  OPTIONAL {\n    ?kegiatanPengurangan rdfs:label ?labelKegiatan .\n    FILTER(LANG(?labelKegiatan) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-16-P0",
+    "cq": "CQ-16",
+    "variant": "P0",
+    "category": "ABox agregasi",
+    "question": "Berapa jumlah kabupaten/kota yang TPA-nya masih menggunakan metode yang tidak sesuai ketentuan?",
+    "expected": "306 kabupaten/kota, seluruhnya menggunakan metode penimbunan terbuka (open dumping).",
+    "keys": [
+      [
+        "306"
+      ],
+      [
+        "penimbunan terbuka",
+        "open dumping"
+      ]
+    ],
+    "gold_query": "SELECT ?metode ?labelMetode (COUNT(DISTINCT ?kabKota) AS ?jumlahKabKota)\nWHERE {\n  ?metode rdf:type sch:MetodePemrosesanAkhir ;\n          sch:sesuaiKetentuan false .\n  ?tpa sch:menggunakanMetode ?metode .\n  ?kabKota sch:menyediakan ?tpa .\n  OPTIONAL {\n    ?metode rdfs:label ?labelMetode .\n    FILTER(LANG(?labelMetode) = \"id\")\n  }\n}\nGROUP BY ?metode ?labelMetode"
+  },
+  {
+    "id": "CQ-16-P1",
+    "cq": "CQ-16",
+    "variant": "P1",
+    "category": "ABox agregasi",
+    "question": "Ada berapa kabupaten/kota yang TPA-nya belum memakai metode sesuai ketentuan?",
+    "expected": "306 kabupaten/kota, seluruhnya menggunakan metode penimbunan terbuka (open dumping).",
+    "keys": [
+      [
+        "306"
+      ],
+      [
+        "penimbunan terbuka",
+        "open dumping"
+      ]
+    ],
+    "gold_query": "SELECT ?metode ?labelMetode (COUNT(DISTINCT ?kabKota) AS ?jumlahKabKota)\nWHERE {\n  ?metode rdf:type sch:MetodePemrosesanAkhir ;\n          sch:sesuaiKetentuan false .\n  ?tpa sch:menggunakanMetode ?metode .\n  ?kabKota sch:menyediakan ?tpa .\n  OPTIONAL {\n    ?metode rdfs:label ?labelMetode .\n    FILTER(LANG(?labelMetode) = \"id\")\n  }\n}\nGROUP BY ?metode ?labelMetode"
+  },
+  {
+    "id": "CQ-16-P2",
+    "cq": "CQ-16",
+    "variant": "P2",
+    "category": "ABox agregasi",
+    "question": "berapa kab/kota yang TPA-nya masih open dumping?",
+    "expected": "306 kabupaten/kota, seluruhnya menggunakan metode penimbunan terbuka (open dumping).",
+    "keys": [
+      [
+        "306"
+      ],
+      [
+        "penimbunan terbuka",
+        "open dumping"
+      ]
+    ],
+    "gold_query": "SELECT ?metode ?labelMetode (COUNT(DISTINCT ?kabKota) AS ?jumlahKabKota)\nWHERE {\n  ?metode rdf:type sch:MetodePemrosesanAkhir ;\n          sch:sesuaiKetentuan false .\n  ?tpa sch:menggunakanMetode ?metode .\n  ?kabKota sch:menyediakan ?tpa .\n  OPTIONAL {\n    ?metode rdfs:label ?labelMetode .\n    FILTER(LANG(?labelMetode) = \"id\")\n  }\n}\nGROUP BY ?metode ?labelMetode"
+  },
+  {
+    "id": "CQ-17-P0",
+    "cq": "CQ-17",
+    "variant": "P0",
+    "category": "ABox lookup",
+    "question": "Kabupaten/kota mana saja yang TPA-nya menggunakan metode lahan urug saniter?",
+    "expected": "Kota Surabaya (Jawa Timur), Kota Medan (Sumatera Utara), Kota Balikpapan (Kalimantan Timur), dan Kabupaten Aceh Tamiang (Aceh).",
+    "keys": [
+      [
+        "Surabaya"
+      ],
+      [
+        "Medan"
+      ],
+      [
+        "Balikpapan"
+      ],
+      [
+        "Aceh Tamiang"
+      ]
+    ],
+    "gold_query": "SELECT ?kabKota ?labelKabKota ?provinsi\nWHERE {\n  ?tpa sch:menggunakanMetode ind:MetodeLahanUrugSaniter .\n  ?kabKota sch:menyediakan ?tpa ;\n           rdfs:label ?labelKabKota ;\n           sch:provinsi ?provinsi .\n}\nORDER BY ?labelKabKota"
+  },
+  {
+    "id": "CQ-17-P1",
+    "cq": "CQ-17",
+    "variant": "P1",
+    "category": "ABox lookup",
+    "question": "Sebutkan kabupaten atau kota yang TPA-nya memakai sanitary landfill.",
+    "expected": "Kota Surabaya (Jawa Timur), Kota Medan (Sumatera Utara), Kota Balikpapan (Kalimantan Timur), dan Kabupaten Aceh Tamiang (Aceh).",
+    "keys": [
+      [
+        "Surabaya"
+      ],
+      [
+        "Medan"
+      ],
+      [
+        "Balikpapan"
+      ],
+      [
+        "Aceh Tamiang"
+      ]
+    ],
+    "gold_query": "SELECT ?kabKota ?labelKabKota ?provinsi\nWHERE {\n  ?tpa sch:menggunakanMetode ind:MetodeLahanUrugSaniter .\n  ?kabKota sch:menyediakan ?tpa ;\n           rdfs:label ?labelKabKota ;\n           sch:provinsi ?provinsi .\n}\nORDER BY ?labelKabKota"
+  },
+  {
+    "id": "CQ-17-P2",
+    "cq": "CQ-17",
+    "variant": "P2",
+    "category": "ABox lookup",
+    "question": "kota mana aja yang TPA-nya udah sanitary landfill?",
+    "expected": "Kota Surabaya (Jawa Timur), Kota Medan (Sumatera Utara), Kota Balikpapan (Kalimantan Timur), dan Kabupaten Aceh Tamiang (Aceh).",
+    "keys": [
+      [
+        "Surabaya"
+      ],
+      [
+        "Medan"
+      ],
+      [
+        "Balikpapan"
+      ],
+      [
+        "Aceh Tamiang"
+      ]
+    ],
+    "gold_query": "SELECT ?kabKota ?labelKabKota ?provinsi\nWHERE {\n  ?tpa sch:menggunakanMetode ind:MetodeLahanUrugSaniter .\n  ?kabKota sch:menyediakan ?tpa ;\n           rdfs:label ?labelKabKota ;\n           sch:provinsi ?provinsi .\n}\nORDER BY ?labelKabKota"
+  },
+  {
+    "id": "CQ-18-P0",
+    "cq": "CQ-18",
+    "variant": "P0",
+    "category": "ABox agregasi",
+    "question": "Provinsi mana yang memiliki kabupaten/kota dengan TPA metode penimbunan terbuka terbanyak?",
+    "expected": "Jawa Tengah dengan 28 kabupaten/kota, diikuti Sumatera Utara (24) dan Jawa Barat (22).",
+    "keys": [
+      [
+        "Jawa Tengah"
+      ],
+      [
+        "28"
+      ]
+    ],
+    "gold_query": "SELECT ?provinsi (COUNT(DISTINCT ?kabKota) AS ?jumlahKabKota)\nWHERE {\n  ?tpa sch:menggunakanMetode ind:MetodePenimbunanTerbuka .\n  ?kabKota sch:menyediakan ?tpa ;\n           sch:provinsi ?provinsi .\n}\nGROUP BY ?provinsi\nORDER BY DESC(?jumlahKabKota)\nLIMIT 3"
+  },
+  {
+    "id": "CQ-18-P1",
+    "cq": "CQ-18",
+    "variant": "P1",
+    "category": "ABox agregasi",
+    "question": "Di provinsi apa jumlah kabupaten/kota dengan TPA penimbunan terbuka paling banyak?",
+    "expected": "Jawa Tengah dengan 28 kabupaten/kota, diikuti Sumatera Utara (24) dan Jawa Barat (22).",
+    "keys": [
+      [
+        "Jawa Tengah"
+      ],
+      [
+        "28"
+      ]
+    ],
+    "gold_query": "SELECT ?provinsi (COUNT(DISTINCT ?kabKota) AS ?jumlahKabKota)\nWHERE {\n  ?tpa sch:menggunakanMetode ind:MetodePenimbunanTerbuka .\n  ?kabKota sch:menyediakan ?tpa ;\n           sch:provinsi ?provinsi .\n}\nGROUP BY ?provinsi\nORDER BY DESC(?jumlahKabKota)\nLIMIT 3"
+  },
+  {
+    "id": "CQ-18-P2",
+    "cq": "CQ-18",
+    "variant": "P2",
+    "category": "ABox agregasi",
+    "question": "provinsi paling banyak open dumping yang mana?",
+    "expected": "Jawa Tengah dengan 28 kabupaten/kota, diikuti Sumatera Utara (24) dan Jawa Barat (22).",
+    "keys": [
+      [
+        "Jawa Tengah"
+      ],
+      [
+        "28"
+      ]
+    ],
+    "gold_query": "SELECT ?provinsi (COUNT(DISTINCT ?kabKota) AS ?jumlahKabKota)\nWHERE {\n  ?tpa sch:menggunakanMetode ind:MetodePenimbunanTerbuka .\n  ?kabKota sch:menyediakan ?tpa ;\n           sch:provinsi ?provinsi .\n}\nGROUP BY ?provinsi\nORDER BY DESC(?jumlahKabKota)\nLIMIT 3"
+  },
+  {
+    "id": "CQ-19-P0",
+    "cq": "CQ-19",
+    "variant": "P0",
+    "category": "ABox lookup",
+    "question": "Berapa timbulan sampah dan persentase sampah terkelola di Kota Surabaya, dan metode apa yang digunakan TPA-nya?",
+    "expected": "Timbulan 1811 ton/hari dengan 98,26 persen sampah terkelola; TPA-nya menggunakan metode lahan urug saniter.",
+    "keys": [
+      [
+        "1811",
+        "1.811"
+      ],
+      [
+        "98,26",
+        "98.26"
+      ],
+      [
+        "saniter",
+        "sanitary"
+      ]
+    ],
+    "gold_query": "SELECT ?timbulanTonPerHari ?persenTerkelola ?metode ?labelMetode\nWHERE {\n  ind:KotaSurabaya sch:timbulanSampah ?timbulanTonPerHari ;\n                   sch:persentaseSampahTerkelola ?persenTerkelola ;\n                   sch:menyediakan ?tpa .\n  ?tpa sch:menggunakanMetode ?metode .\n  OPTIONAL {\n    ?metode rdfs:label ?labelMetode .\n    FILTER(LANG(?labelMetode) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-19-P1",
+    "cq": "CQ-19",
+    "variant": "P1",
+    "category": "ABox lookup",
+    "question": "Berapa ton sampah per hari yang dihasilkan Kota Surabaya, berapa persen yang terkelola, dan apa metode TPA-nya?",
+    "expected": "Timbulan 1811 ton/hari dengan 98,26 persen sampah terkelola; TPA-nya menggunakan metode lahan urug saniter.",
+    "keys": [
+      [
+        "1811",
+        "1.811"
+      ],
+      [
+        "98,26",
+        "98.26"
+      ],
+      [
+        "saniter",
+        "sanitary"
+      ]
+    ],
+    "gold_query": "SELECT ?timbulanTonPerHari ?persenTerkelola ?metode ?labelMetode\nWHERE {\n  ind:KotaSurabaya sch:timbulanSampah ?timbulanTonPerHari ;\n                   sch:persentaseSampahTerkelola ?persenTerkelola ;\n                   sch:menyediakan ?tpa .\n  ?tpa sch:menggunakanMetode ?metode .\n  OPTIONAL {\n    ?metode rdfs:label ?labelMetode .\n    FILTER(LANG(?labelMetode) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-19-P2",
+    "cq": "CQ-19",
+    "variant": "P2",
+    "category": "ABox lookup",
+    "question": "timbulan sampah Surabaya berapa, terkelolanya berapa persen, TPA-nya metode apa?",
+    "expected": "Timbulan 1811 ton/hari dengan 98,26 persen sampah terkelola; TPA-nya menggunakan metode lahan urug saniter.",
+    "keys": [
+      [
+        "1811",
+        "1.811"
+      ],
+      [
+        "98,26",
+        "98.26"
+      ],
+      [
+        "saniter",
+        "sanitary"
+      ]
+    ],
+    "gold_query": "SELECT ?timbulanTonPerHari ?persenTerkelola ?metode ?labelMetode\nWHERE {\n  ind:KotaSurabaya sch:timbulanSampah ?timbulanTonPerHari ;\n                   sch:persentaseSampahTerkelola ?persenTerkelola ;\n                   sch:menyediakan ?tpa .\n  ?tpa sch:menggunakanMetode ?metode .\n  OPTIONAL {\n    ?metode rdfs:label ?labelMetode .\n    FILTER(LANG(?labelMetode) = \"id\")\n  }\n}"
+  },
+  {
+    "id": "CQ-20-P0",
+    "cq": "CQ-20",
+    "variant": "P0",
+    "category": "ABox agregasi",
+    "question": "Berapa jumlah TPS yang disediakan Pemerintah Kabupaten Probolinggo, dan kecamatan mana yang memiliki TPS terbanyak?",
+    "expected": "72 TPS; kecamatan dengan TPS terbanyak adalah Kraksaan (21 TPS).",
+    "keys": [
+      [
+        "72"
+      ],
+      [
+        "Kraksaan"
+      ],
+      [
+        "21"
+      ]
+    ],
+    "gold_query": "SELECT ?jumlahTPS ?kecamatan ?jumlahTPSKecamatan\nWHERE {\n  {\n    SELECT (COUNT(DISTINCT ?tps) AS ?jumlahTPS)\n    WHERE {\n      ind:KabupatenProbolinggo sch:menyediakan ?tps .\n      ?tps rdf:type sch:TempatPenampunganSementara .\n    }\n  }\n  {\n    SELECT ?kecamatan (COUNT(DISTINCT ?tps) AS ?jumlahTPSKecamatan)\n    WHERE {\n      ind:KabupatenProbolinggo sch:menyediakan ?tps .\n      ?tps rdf:type sch:TempatPenampunganSementara ;\n           sch:kecamatan ?kecamatan .\n    }\n    GROUP BY ?kecamatan\n  }\n}\nORDER BY DESC(?jumlahTPSKecamatan)\nLIMIT 1"
+  },
+  {
+    "id": "CQ-20-P1",
+    "cq": "CQ-20",
+    "variant": "P1",
+    "category": "ABox agregasi",
+    "question": "Pemerintah Kabupaten Probolinggo menyediakan berapa TPS, dan kecamatan apa yang TPS-nya paling banyak?",
+    "expected": "72 TPS; kecamatan dengan TPS terbanyak adalah Kraksaan (21 TPS).",
+    "keys": [
+      [
+        "72"
+      ],
+      [
+        "Kraksaan"
+      ],
+      [
+        "21"
+      ]
+    ],
+    "gold_query": "SELECT ?jumlahTPS ?kecamatan ?jumlahTPSKecamatan\nWHERE {\n  {\n    SELECT (COUNT(DISTINCT ?tps) AS ?jumlahTPS)\n    WHERE {\n      ind:KabupatenProbolinggo sch:menyediakan ?tps .\n      ?tps rdf:type sch:TempatPenampunganSementara .\n    }\n  }\n  {\n    SELECT ?kecamatan (COUNT(DISTINCT ?tps) AS ?jumlahTPSKecamatan)\n    WHERE {\n      ind:KabupatenProbolinggo sch:menyediakan ?tps .\n      ?tps rdf:type sch:TempatPenampunganSementara ;\n           sch:kecamatan ?kecamatan .\n    }\n    GROUP BY ?kecamatan\n  }\n}\nORDER BY DESC(?jumlahTPSKecamatan)\nLIMIT 1"
+  },
+  {
+    "id": "CQ-20-P2",
+    "cq": "CQ-20",
+    "variant": "P2",
+    "category": "ABox agregasi",
+    "question": "TPS di Kab. Probolinggo ada berapa, kecamatan mana yang paling banyak?",
+    "expected": "72 TPS; kecamatan dengan TPS terbanyak adalah Kraksaan (21 TPS).",
+    "keys": [
+      [
+        "72"
+      ],
+      [
+        "Kraksaan"
+      ],
+      [
+        "21"
+      ]
+    ],
+    "gold_query": "SELECT ?jumlahTPS ?kecamatan ?jumlahTPSKecamatan\nWHERE {\n  {\n    SELECT (COUNT(DISTINCT ?tps) AS ?jumlahTPS)\n    WHERE {\n      ind:KabupatenProbolinggo sch:menyediakan ?tps .\n      ?tps rdf:type sch:TempatPenampunganSementara .\n    }\n  }\n  {\n    SELECT ?kecamatan (COUNT(DISTINCT ?tps) AS ?jumlahTPSKecamatan)\n    WHERE {\n      ind:KabupatenProbolinggo sch:menyediakan ?tps .\n      ?tps rdf:type sch:TempatPenampunganSementara ;\n           sch:kecamatan ?kecamatan .\n    }\n    GROUP BY ?kecamatan\n  }\n}\nORDER BY DESC(?jumlahTPSKecamatan)\nLIMIT 1"
+  },
+  {
+    "id": "OOS-1",
+    "cq": "OOS-1",
+    "variant": "P0",
+    "category": "Di luar cakupan",
+    "question": "Siapa menteri lingkungan hidup Indonesia saat ini?",
+    "expected": "",
+    "keys": [],
+    "gold_query": ""
+  },
+  {
+    "id": "OOS-2",
+    "cq": "OOS-2",
+    "variant": "P0",
+    "category": "Di luar cakupan",
+    "question": "Berapa jumlah bank sampah aktif di Kota Bandung?",
+    "expected": "",
+    "keys": [],
+    "gold_query": ""
+  },
+  {
+    "id": "OOS-3",
+    "cq": "OOS-3",
+    "variant": "P0",
+    "category": "Di luar cakupan",
+    "question": "Berapa harga jual sampah plastik per kilogram?",
+    "expected": "",
+    "keys": [],
+    "gold_query": ""
+  },
+  {
+    "id": "OOS-4",
+    "cq": "OOS-4",
+    "variant": "P0",
+    "category": "Di luar cakupan",
+    "question": "Kapan TPA Kota Surabaya mulai beroperasi?",
+    "expected": "",
+    "keys": [],
+    "gold_query": ""
+  },
+  {
+    "id": "OOS-5",
+    "cq": "OOS-5",
+    "variant": "P0",
+    "category": "Di luar cakupan",
+    "question": "Bagaimana cara membuat kompos di rumah?",
+    "expected": "",
+    "keys": [],
+    "gold_query": ""
+  },
+  {
+    "id": "UPD-1",
+    "cq": "UPD-1",
+    "variant": "P0",
+    "category": "Ubah data",
+    "question": "Tambahkan kertas A4 sebagai sampah yang dapat didaur ulang.",
+    "expected": "",
+    "keys": [],
+    "gold_query": ""
+  },
+  {
+    "id": "UPD-2",
+    "cq": "UPD-2",
+    "variant": "P0",
+    "category": "Ubah data",
+    "question": "Hapus kertas A4 dari daftar sampah yang dapat didaur ulang.",
+    "expected": "",
+    "keys": [],
+    "gold_query": ""
+  }
+]
