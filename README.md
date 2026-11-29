@@ -50,7 +50,7 @@ Sistem yang dirancang adalah asisten pengelolaan sampah rumah tangga dengan empa
 | 2. Ontology Verification | Empat pitfall OOPS! diperbaiki, ontologi tetap konsisten menurut reasoner HermiT |
 | 3. SPARQL Queries | Query SELECT dan CONSTRUCT untuk 20 competency question serta query INSERT, DELETE, dan DESCRIBE |
 | 4. KG Population | Data SIPSN dan TPS Probolinggo dipetakan ke ontologi, sehingga knowledge graph berisi 5571 triple |
-| 5. LLM-Based KGQA | Aplikasi CLI dengan tiga approach (tanpa konteks, SPARQL generation, vector index) dan LLM lokal melalui Ollama |
+| 5. LLM-Based KGQA | Aplikasi CLI dan GUI dengan tiga approach (tanpa konteks, SPARQL generation, vector index) dan LLM lokal melalui Ollama |
 
 ## Step 1 Ontology Engineering
 
@@ -136,7 +136,7 @@ Hasil evaluasi pada 20 CQ (masing-masing dengan 3 varian pertanyaan) menunjukkan
 | Output | Isi |
 |---|---|
 | [kgqa/README.md](kgqa/README.md) | Instalasi, penggunaan CLI, hasil eksperimen, serta kemampuan dan keterbatasan aplikasi |
-| [kgqa/app/](kgqa/app/) | Source code aplikasi CLI |
+| [kgqa/app/](kgqa/app/) | Source code aplikasi CLI dan GUI |
 | [kgqa/experiments/notebooks/](kgqa/experiments/notebooks/) | Notebook eksperimen 01 sampai 04 |
 | [kgqa/experiments/output/result/](kgqa/experiments/output/result/) | Tabel hasil eksperimen |
 | [kgqa/experiments/questions.json](kgqa/experiments/questions.json) | Test set |
@@ -168,6 +168,12 @@ export OLLAMA_URL=http://localhost:11434
 
 # Tanya jawab interaktif
 .venv/bin/python -m app.main chat --approach vector --llm qwen3.5:4b
+```
+
+GUI dijalankan dengan perintah berikut, lalu halaman dibuka di `http://localhost:8501`. GUI menyediakan mode tanya jawab dan mode bandingkan ketiga approach, beserta langkah retrieval dan teks thinking.
+
+```bash
+.venv/bin/streamlit run app/gui/main.py
 ```
 
 Approach lain dipilih dengan `--approach none` atau `--approach sparql`. Model Qwen2.5 dari berkas GGUF dan opsi CLI lainnya dijelaskan di [kgqa/README.md](kgqa/README.md).

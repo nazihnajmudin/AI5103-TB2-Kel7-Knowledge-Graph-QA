@@ -34,7 +34,7 @@ kgqa/
     retrieval/                embedding, entity dan relation linking, vector store
     llm/                      klien Ollama, template prompt
     approaches/               none, sparql, vector, dan build_approach
-    gui/                      placeholder GUI
+    gui/                      GUI Streamlit
   experiments/
     settings.py               konfigurasi eksperimen dan mode smoke
     questions.json            test set
@@ -123,18 +123,23 @@ Nilai bawaan embedding dan top-k (10 entitas, 10 relasi, 10 dokumen) berasal dar
 
 ## GUI
 
-GUI belum dibuat. `app/gui/main.py` adalah placeholder yang mencatat rencana fitur:
-
-| Rencana | Isi |
-|---|---|
-| Masukan | Kolom pertanyaan dan riwayat tanya jawab |
-| Pengaturan | Approach, LLM, thinking, dan mode schema |
-| Panel retrieval | Entitas, relasi, SPARQL, hasil query, atau dokumen konteks |
-| Backend | `build_approach` yang sama dengan CLI |
+GUI dibuat dengan Streamlit dan memakai `build_approach` yang sama dengan CLI. Perintah dijalankan dari folder `kgqa/`, lalu halaman dibuka di `http://localhost:8501`.
 
 ```bash
-.venv/bin/python -m app.gui.main
+.venv/bin/streamlit run app/gui/main.py
 ```
+
+| Bagian | Isi |
+|---|---|
+| Mode tanya jawab | Riwayat pertanyaan dan jawaban dengan satu approach |
+| Mode bandingkan approach | Satu pertanyaan dijawab oleh none, sparql, dan vector dengan LLM yang sama, ditampilkan berdampingan |
+| Pengaturan | LLM dan embedding dari model yang terpasang di Ollama, thinking (hanya `qwen3.5:4b`), approach, dan mode schema |
+| Langkah retrieval | Entitas, relasi, restriction, SPARQL awal dan setelah koreksi, tabel hasil query, atau dokumen konteks |
+| Thinking | Teks thinking setiap panggilan LLM jika thinking aktif |
+| Biaya | Latency, jumlah panggilan LLM, dan token keluaran per jawaban |
+| Contoh pertanyaan | Tombol berisi pertanyaan CQ dan satu pertanyaan di luar cakupan |
+
+Pertanyaan pertama untuk setiap kombinasi pengaturan lebih lambat karena graph, linking, dan vector index dimuat terlebih dahulu. Thinking pada approach sparql dapat memakan beberapa menit per pertanyaan.
 
 ## Eksperimen
 
