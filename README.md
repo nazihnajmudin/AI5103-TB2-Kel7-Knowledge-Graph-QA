@@ -48,7 +48,7 @@ Sistem yang dirancang adalah asisten pengelolaan sampah rumah tangga dengan empa
 |---|---|
 | 1. Ontology Engineering | Ontologi OWL dengan 45 Class, 18 Object Property, 12 Data Property, 24 Individual, dan 54 restriction (895 triple) |
 | 2. Ontology Verification | Empat pitfall OOPS! diperbaiki, ontologi tetap konsisten menurut reasoner HermiT |
-| 3. SPARQL Queries | Query untuk 20 competency question serta query INSERT, DELETE, dan DESCRIBE |
+| 3. SPARQL Queries | Query SELECT dan CONSTRUCT untuk 20 competency question serta query INSERT, DELETE, dan DESCRIBE |
 | 4. KG Population | Data SIPSN dan TPS Probolinggo dipetakan ke ontologi, sehingga knowledge graph berisi 5571 triple |
 | 5. LLM-Based KGQA | Aplikasi CLI dengan tiga approach (tanpa konteks, SPARQL generation, vector index) dan LLM lokal melalui Ollama |
 
@@ -96,7 +96,7 @@ Pembagian competency question:
 
 | Output | Isi |
 |---|---|
-| [competency_question.txt](cq/competency_question.txt) | Query dan hasil eksekusi CQ-1 sampai CQ-20, INSERT, DELETE, dan DESCRIBE |
+| [competency_question.txt](cq/competency_question.txt) | Query SELECT dan CONSTRUCT beserta hasil eksekusi CQ-1 sampai CQ-20, serta INSERT, DELETE, dan DESCRIBE |
 | [AI5103-TB2-Kelompok7-SPARQL Query.pdf](cq/AI5103-TB2-Kelompok7-SPARQL%20Query.pdf) | Query beserta tangkapan layar hasil |
 | [competency_questions_data.md](cq/competency_questions_data.md) | CQ-16 sampai CQ-20 beserta expected answer |
 
@@ -113,6 +113,8 @@ Kedua dataset dipetakan ke ontologi dengan aturan sebagai berikut:
 | [sipsn_statistik_pengelolaan_sampah.csv](data/sipsn_statistik_pengelolaan_sampah.csv) | Data SIPSN (510 baris), dikonversi dari [berkas mentah](data/sipsn_statistik_pengelolaan_sampah_mentah.xls) dengan [sipsn_statistik_ke_csv.py](data/sipsn_statistik_ke_csv.py) |
 | [probolinggo_tps_2022.csv](data/probolinggo_tps_2022.csv) | Data TPS Kabupaten Probolinggo (72 baris) |
 | [data.json](data/data.json) | Metadata sumber data, waktu akses, dan arti kolom |
+| [mapping.rml.ttl](data/mapping.rml.ttl) | Aturan mapping RML dari CSV ke ontologi (4 TriplesMap) |
+| [sipsn_statistik_pengelolaan_sampah_clean.csv](data/sipsn_statistik_pengelolaan_sampah_clean.csv), [probolinggo_tps_2022_clean.csv](data/probolinggo_tps_2022_clean.csv) | CSV yang sudah dibersihkan sebagai sumber mapping RML |
 | [AI5103-TB2-Kelompok7-Ontology-SIPSN.ttl](ontology/AI5103-TB2-Kelompok7-Ontology-SIPSN.ttl) | Hasil populasi data SIPSN (3808 triple) |
 | [AI5103-TB2-Kelompok7-Ontology-Probolinggo.ttl](ontology/AI5103-TB2-Kelompok7-Ontology-Probolinggo.ttl) | Hasil populasi data TPS Probolinggo (360 triple) |
 | [populated_rml.ttl](data/populated_rml.ttl) | Data hasil materialisasi RML (4678 triple) |
