@@ -7,7 +7,7 @@ from app.settings import (
 
 
 class UsageCounter(BaseCallbackHandler):
-    """Callback that records LLM calls, token counts, truncation, and raw outputs."""
+    """Callback that records LLM calls, token counts, truncation, raw outputs, and thinking text."""
 
     def __init__(self):
         self.reset()
@@ -18,11 +18,15 @@ class UsageCounter(BaseCallbackHandler):
         self.prompt_tokens = 0
         self.truncated = 0
         self.outputs = []
+        self.reasoning = []
 
     def on_llm_end(self, response, **kwargs):
         for generation in response.generations[0]:
             metadata = generation.message.response_metadata
             self.outputs.append(generation.text)
+            thinking = generation.message.additional_kwargs.get("reasoning_content")
+            if thinking:
+                self.reasoning.append(thinking)
             self.calls += 1
             self.output_tokens += metadata.get("eval_count", 0) or 0
             self.prompt_tokens += metadata.get("prompt_eval_count", 0) or 0
