@@ -1,0 +1,73 @@
+no,kabupaten_kota,provinsi,level,area,nama_lokasi,alamat_lokasi,kecamatan_lokasi,jumlah_kontainer,kondisi,tps_iri,kecamatan_clean
+1,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Pasar Lama Paiton,Desa Sukodadi,Kecamatan Paiton ,1,Baik,TPS_Probolinggo_1,Paiton
+2,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Depan SPBU Randu Merak,Desa Randu Merak,Kecamatan Paiton ,1,Baik,TPS_Probolinggo_2,Paiton
+3,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Depo Makam Pahlawan,Desa Kebon Agung,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_3,Kraksaan
+4,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Pasar Kebun Agung,Desa Kebon Agung,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_4,Kraksaan
+5,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,SPBU Kebonagung,Desa Kebon Agung,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_5,Kraksaan
+6,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Pasar Kraksaan Wetan,Desa Kraksaan Wetan,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_6,Kraksaan
+7,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Dekat Makam,Desa Kraksaan Wetan,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_7,Kraksaan
+8,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Ril Timur Sungai/ Kapuran,Desa Kraksaan Wetan,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_8,Kraksaan
+9,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Sidopekso,Desa Sidopekso,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_9,Kraksaan
+10,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Depan PR. Sampoerna,Desa Patokan,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_10,Kraksaan
+11,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Depan Makam Umum,Desa Patokan,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_11,Kraksaan
+12,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Samping Yayasan Yatim Piatu,Desa Patokan,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_12,Kraksaan
+13,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Sarang Burung,Desa Patokan,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_13,Kraksaan
+14,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Pertigaan Patokan,Desa Patokan,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_14,Kraksaan
+15,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Desa Kalibuntu,Desa Kalibuntu,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_15,Kraksaan
+16,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Pasar Semampir,Desa Semampir,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_16,Kraksaan
+17,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Depan H. Sipul,Desa Bulu,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_17,Kraksaan
+18,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Depan Rumah Kades,Desa Bulu,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_18,Kraksaan
+19,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Depan PAUD,Desa Bulu,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_19,Kraksaan
+20,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Perempatan Bulu,Desa Bulu,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_20,Kraksaan
+21,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Kuburan Sidomukti,Desa Sidomukti,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_21,Kraksaan
+22,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Dekat pencucian,Desa Sidomukti,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_22,Kraksaan
+23,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Ponpes SAQO,Desa Rangkang,Kecamatan Kraksaan,1,Baik,TPS_Probolinggo_23,Kraksaan
+24,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Desa Wangkal,Desa Wangkal,Kecamatan Gading,1,Baik,TPS_Probolinggo_24,Gading
+25,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Pasar Lama Maron,Desa Maron Wetan,Kecamatan Maron ,1,Baik,TPS_Probolinggo_25,Maron
+26,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Pekalen/ Dam 8,Desa Maron Kidul,Kecamatan Maron ,1,Baik,TPS_Probolinggo_26,Maron
+27,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Selatan PP Zaha Genggong,Desa Karangbong,Kecamatan Pajarakan,1,Baik,TPS_Probolinggo_27,Pajarakan
+28,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Dekat MTSN Karanggeger,Desa Karang Geger,Kecamatan Pajarakan,1,Baik,TPS_Probolinggo_28,Pajarakan
+29,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Timur KSU. Dwi Rejeki,Desa Karang Geger,Kecamatan Pajarakan,1,Baik,TPS_Probolinggo_29,Pajarakan
+30,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Depan Pabrik Kayu,Desa Karang Pranti,Kecamatan Pajarakan,1,Baik,TPS_Probolinggo_30,Pajarakan
+31,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Utara SDN Karangpranti,Desa Karang Pranti,Kecamatan Pajarakan,1,Baik,TPS_Probolinggo_31,Pajarakan
+32,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Puskesmas Gending,Desa Gending,Kecamatan Gending ,1,Baik,TPS_Probolinggo_32,Gending
+33,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Barat Indomaret,Desa Gending,Kecamatan Gending ,1,Baik,TPS_Probolinggo_33,Gending
+34,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Timur Pabrik Tahu,Desa Randu Pitu,Kecamatan Gending ,1,Baik,TPS_Probolinggo_34,Gending
+35,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Pom Bensin Maroko,Desa Brumbungan,Kecamatan Gending ,1,Baik,TPS_Probolinggo_35,Gending
+36,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Timur,Depan Pondok,Desa Brumbungan,Kecamatan Gending ,1,Baik,TPS_Probolinggo_36,Gending
+37,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Desa Dringu Lingkar Utara,Desa Dringu,Kecamatan Dringu,1,Baik,TPS_Probolinggo_37,Dringu
+38,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Desa Kalisalam,Desa Kalisalam,Kecamatan Dringu,1,Baik,TPS_Probolinggo_38,Dringu
+39,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Depan Rinjani,Desa Kedung Dalem,Kecamatan Dringu,1,Baik,TPS_Probolinggo_39,Dringu
+40,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Depan Kantor Diklat,Desa Kedung Dalem,Kecamatan Dringu,1,Baik,TPS_Probolinggo_40,Dringu
+41,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Pasar Dringu,Desa Kedung Dalem,Kecamatan Dringu,1,Baik,TPS_Probolinggo_41,Dringu
+42,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,RSU Wonolangan,Desa Kedung Dalem,Kecamatan Dringu,1,Baik,TPS_Probolinggo_42,Dringu
+43,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Perum Kalirejo,Desa Kalirejo,Kecamatan Dringu,1,Baik,TPS_Probolinggo_43,Dringu
+44,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Desa Pabean (Pramuka),Desa Pabean,Kecamatan Dringu,1,Baik,TPS_Probolinggo_44,Dringu
+45,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Rumah Dinas Bupati,Desa Pabean,Kecamatan Dringu,1,Baik,TPS_Probolinggo_45,Dringu
+46,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Rumah Dinas Wakil Bupati,Desa Pabean,Kecamatan Dringu,1,Baik,TPS_Probolinggo_46,Dringu
+47,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Kecamatan Leces,Desa Leces,Kecamatan Leces,1,Baik,TPS_Probolinggo_47,Leces
+48,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Depo Pasar Leces,Desa Leces,Kecamatan Leces,1,Baik,TPS_Probolinggo_48,Leces
+49,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Terminal Jorongan,Desa Jorongan,Kecamatan Leces,1,Baik,TPS_Probolinggo_49,Leces
+50,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Timur kantor desa ,Desa Sumberkedawung,Kecamatan Leces,1,Baik,TPS_Probolinggo_50,Leces
+51,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Depan SMPN Sumberbulu,Desa Sumber Bulu,Kecamatan Tegalsiwalan,1,Baik,TPS_Probolinggo_51,Tegalsiwalan
+52,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Jalan ke Jorongan,Desa Sumber Bulu,Kecamatan Tegalsiwalan,2,Baik,TPS_Probolinggo_52,Tegalsiwalan
+53,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Timur Jembatan Jorongan,Desa Sumber Bulu,Kecamatan Tegalsiwalan,1,Baik,TPS_Probolinggo_53,Tegalsiwalan
+54,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Batas Kota Probolinggo,Desa Sumberasih,Kecamatan Sumberasih,1,Baik,TPS_Probolinggo_54,Sumberasih
+55,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Depan Pom Banjarsari,Desa Banjarsari,Kecamatan Sumberasih,1,Baik,TPS_Probolinggo_55,Sumberasih
+56,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Pasar Tongas,Desa Tongas,Kecamatan Tongas,1,Baik,TPS_Probolinggo_56,Tongas
+57,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Depan RSU Tongas,Desa Tongas,Kecamatan Tongas,1,Baik,TPS_Probolinggo_57,Tongas
+58,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Pasar Sukapura,Desa Sukapura,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_58,Sukapura
+59,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Depan Pom bensin,Desa Sukapura,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_59,Sukapura
+60,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Depan Kantor Pos,Desa Sukapura,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_60,Sukapura
+61,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Depan SMAN 1 Sukapura,Desa Sukapura,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_61,Sukapura
+62,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Rest Area Sukapura,Desa Sukapura,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_62,Sukapura
+63,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Desa Wonotoro,Desa Wonotoro,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_63,Sukapura
+64,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Hotel Banana,Desa Cemoro Lawang,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_64,Sukapura
+65,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Cemara Indah,Desa Cemoro Lawang,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_65,Sukapura
+66,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Lava View,Desa Cemoro Lawang,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_66,Sukapura
+67,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Caf  Lava,Desa Cemoro Lawang,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_67,Sukapura
+68,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Barat Lava View,Desa Cemoro Lawang,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_68,Sukapura
+69,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Taman Nasional,Desa Ngadisari,Kecamatan Sukapura,1,Baik,TPS_Probolinggo_69,Sukapura
+70,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Lumbang,Desa Lumbang,Kecamatan Lumbang,1,Baik,TPS_Probolinggo_70,Lumbang
+71,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,Desa Bantaran,Desa Bantaran,Kecamatan Bantaran,1,Baik,TPS_Probolinggo_71,Bantaran
+72,Probolinggo,Jawa Timur,KABUPATEN/KOTA,Barat,PP Ummul Quro,Desa Bantaran,Kecamatan Bantaran,1,Baik,TPS_Probolinggo_72,Bantaran

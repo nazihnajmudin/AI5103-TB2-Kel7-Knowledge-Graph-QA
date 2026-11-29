@@ -1,0 +1,100 @@
+@prefix rr: <http://www.w3.org/ns/r2rml#> .
+@prefix rml: <http://semweb.mmlab.be/ns/rml#> .
+@prefix ql: <http://semweb.mmlab.be/ns/ql#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sch: <http://itb.ac.id/ontology/kelompok7/sampah/scheme#> .
+@prefix ind: <http://itb.ac.id/ontology/kelompok7/sampah/individu/> .
+@base <http://itb.ac.id/ontology/kelompok7/sampah/mapping#> .
+
+<#PemdaTriplesMap> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "sipsn_statistik_pengelolaan_sampah_clean.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rr:template "http://itb.ac.id/ontology/kelompok7/sampah/individu/{kabupaten_iri}" ;
+        rr:class sch:PemerintahKabupatenKota
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate rdfs:label ;
+        rr:objectMap [ rml:reference "kabupaten_kota" ; rr:datatype xsd:string ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate sch:provinsi ;
+        rr:objectMap [ rml:reference "provinsi" ; rr:datatype xsd:string ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate sch:timbulanSampah ;
+        rr:objectMap [ rml:reference "timbulan_tpd" ; rr:datatype xsd:decimal ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate sch:persentaseSampahTerkelola ;
+        rr:objectMap [ rml:reference "persen_terkelola" ; rr:datatype xsd:decimal ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate sch:menyediakan ;
+        rr:objectMap [
+            rr:template "http://itb.ac.id/ontology/kelompok7/sampah/individu/{tpa_iri}" ;
+            rr:termType rr:IRI
+        ]
+    ] .
+
+<#TPATriplesMap> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "sipsn_statistik_pengelolaan_sampah_clean.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rr:template "http://itb.ac.id/ontology/kelompok7/sampah/individu/{tpa_iri}" ;
+        rr:class sch:TempatPemrosesanAkhir
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate rdfs:label ;
+        rr:objectMap [ rml:reference "tpa_label" ; rr:datatype xsd:string ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate sch:menggunakanMetode ;
+        rr:objectMap [
+            rr:template "http://itb.ac.id/ontology/kelompok7/sampah/individu/{metode_iri}" ;
+            rr:termType rr:IRI
+        ]
+    ] .
+
+<#TPSTriplesMap> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "probolinggo_tps_2022_clean.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rr:template "http://itb.ac.id/ontology/kelompok7/sampah/individu/{tps_iri}" ;
+        rr:class sch:TempatPenampunganSementara
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate rdfs:label ;
+        rr:objectMap [ rml:reference "nama_lokasi" ; rr:datatype xsd:string ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate sch:kecamatan ;
+        rr:objectMap [ rml:reference "kecamatan_clean" ; rr:datatype xsd:string ]
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate sch:jumlahKontainer ;
+        rr:objectMap [ rml:reference "jumlah_kontainer" ; rr:datatype xsd:integer ]
+    ] .
+
+<#PemdaTPSLinkMap> a rr:TriplesMap ;
+    rml:logicalSource [
+        rml:source "probolinggo_tps_2022_clean.csv" ;
+        rml:referenceFormulation ql:CSV
+    ] ;
+    rr:subjectMap [
+        rr:constant ind:KabupatenProbolinggo
+    ] ;
+    rr:predicateObjectMap [
+        rr:predicate sch:menyediakan ;
+        rr:objectMap [
+            rr:template "http://itb.ac.id/ontology/kelompok7/sampah/individu/{tps_iri}" ;
+            rr:termType rr:IRI
+        ]
+    ] .

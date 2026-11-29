@@ -1,0 +1,511 @@
+no,provinsi,kabupaten_kota,jenis_tpa,bsu_aktif,bsu_tidak_aktif,sampah_terkelola_bsu,bsi_aktif,bsi_tidak_aktif,sampah_terkelola_bsi,status_rips,verifikasi_lapangan,timbulan_tpd,persen_terkelola,persen_belum_terkelola,kabupaten_iri,tpa_iri,tpa_label,metode_iri
+1,Jawa Barat,Kabupaten Bogor,Open Dumping,380,0,190.00,6,0,30.00,Ada (Draft) tapi Belum Disahkan,Sudah,2784,22.10,77.90,KabupatenBogor,TPA_KabupatenBogor,TPA Kabupaten Bogor,MetodePenimbunanTerbuka
+2,Banten,Kabupaten Tangerang,Open Dumping,123,29,1.70,1,0,108.00,Ada tapi Belum Disahkan,Sudah,2663,4.38,95.62,KabupatenTangerang,TPA_KabupatenTangerang,TPA Kabupaten Tangerang,MetodePenimbunanTerbuka
+3,DKI Jakarta,Kota Jakarta Timur,Open Dumping,333,0,5.55,1,0,0.08,Ada dan Sudah Disahkan,Sudah,2455,16.28,83.72,KotaJakartaTimur,TPA_KotaJakartaTimur,TPA Kota Jakarta Timur,MetodePenimbunanTerbuka
+4,Jawa Barat,Kabupaten Bekasi,Open Dumping,257,225,25.70,0,0,0.00,Ada dan Sudah Disahkan,Sudah,2404,2.58,97.42,KabupatenBekasi,TPA_KabupatenBekasi,TPA Kabupaten Bekasi,MetodePenimbunanTerbuka
+5,DKI Jakarta,Kota Jakarta Selatan,Open Dumping,495,0,10.57,1,0,0.62,Ada dan Sudah Disahkan,Sudah,2005,19.97,80.03,KotaJakartaSelatan,TPA_KotaJakartaSelatan,TPA Kota Jakarta Selatan,MetodePenimbunanTerbuka
+6,DKI Jakarta,Kota Jakarta Barat,Open Dumping,415,177,9.00,1,0,0.46,Ada dan Sudah Disahkan,Sudah,1943,25.94,74.06,KotaJakartaBarat,TPA_KotaJakartaBarat,TPA Kota Jakarta Barat,MetodePenimbunanTerbuka
+7,Jawa Timur,Kota Surabaya,Sanitary Landfill,660,660,5.24,1,0,1.48,Ada (Draft) tapi Belum Disahkan,Sudah,1811,98.26,1.74,KotaSurabaya,TPA_KotaSurabaya,TPA Kota Surabaya,MetodeLahanUrugSaniter
+8,Jawa Barat,Kota Bekasi,Open Dumping,260,153,2.14,1,0,1.74,Tidak Ada,Sudah,1801,5.52,94.48,KotaBekasi,TPA_KotaBekasi,TPA Kota Bekasi,MetodePenimbunanTerbuka
+9,Jawa Barat,Kabupaten Bandung,Open Dumping,57,295,2.80,2,0,8.10,Ada tapi Belum Disahkan,Sudah,1762,7.77,92.23,KabupatenBandung,TPA_KabupatenBandung,TPA Kabupaten Bandung,MetodePenimbunanTerbuka
+10,Sumatera Utara,Kota Medan,Sanitary Landfill,12,0,2.27,2,0,1.24,Ada tapi Belum Disahkan,Sudah,1740,71.37,28.63,KotaMedan,TPA_KotaMedan,TPA Kota Medan,MetodeLahanUrugSaniter
+11,Jawa Barat,Kota Bandung,Open Dumping,390,108,5.76,1,0,2.91,Ada dan Sudah Disahkan,Sudah,1574,22.18,77.82,KotaBandung,TPA_KotaBandung,TPA Kota Bandung,MetodePenimbunanTerbuka
+12,DKI Jakarta,Kota Jakarta Utara,Open Dumping,517,272,12.41,1,0,0.24,Ada dan Sudah Disahkan,Sudah,1411,21.49,78.51,KotaJakartaUtara,TPA_KotaJakartaUtara,TPA Kota Jakarta Utara,MetodePenimbunanTerbuka
+13,Banten,Kota Tangerang,Open Dumping,160,0,16.00,1,0,6.00,Ada tapi Belum Disahkan,Sudah,1370,11.09,88.91,KotaTangerang,TPA_KotaTangerang,TPA Kota Tangerang,MetodePenimbunanTerbuka
+14,Jawa Barat,Kabupaten Cianjur,Open Dumping,7,2,2.94,0,0,0.00,Ada dan Sudah Disahkan,Sudah,1305,2.67,97.33,KabupatenCianjur,TPA_KabupatenCianjur,TPA Kabupaten Cianjur,MetodePenimbunanTerbuka
+15,Jawa Barat,Kota Depok,Open Dumping,421,0,3.31,2,0,7.50,Ada dan Sudah Disahkan,Sudah,1277,17.36,82.64,KotaDepok,TPA_KotaDepok,TPA Kota Depok,MetodePenimbunanTerbuka
+16,Sumatera Selatan,Kota Palembang,Open Dumping,85,1,7.81,1,0,0.49,Ada tapi Belum Disahkan,Sudah,1261,21.18,78.82,KotaPalembang,TPA_KotaPalembang,TPA Kota Palembang,MetodePenimbunanTerbuka
+17,Jawa Barat,Kabupaten Cirebon,Open Dumping,42,11,4.20,2,0,1.00,Ada (Draft) tapi Belum Disahkan,Sudah,1250,3.18,96.82,KabupatenCirebon,TPA_KabupatenCirebon,TPA Kabupaten Cirebon,MetodePenimbunanTerbuka
+18,Banten,Kabupaten Serang,Tidak memiliki TPA,33,15,0.49,1,0,0.01,Ada (Draft) tapi Belum Disahkan,Sudah,1191,0.99,99.01,KabupatenSerang,,,
+19,Jawa Tengah,Kota Semarang,Open Dumping,857,0,20.12,1,0,0.38,Ada dan Sudah Disahkan,Sudah,1190,8.27,91.73,KotaSemarang,TPA_KotaSemarang,TPA Kota Semarang,MetodePenimbunanTerbuka
+20,Kepulauan Riau,Kota Batam,Open Dumping,163,0,1.67,1,0,2.00,Tidak Ada,Sudah,1161,5.45,94.55,KotaBatam,TPA_KotaBatam,TPA Kota Batam,MetodePenimbunanTerbuka
+21,Jawa Barat,Kabupaten Garut,Open Dumping,23,30,9.93,3,0,7.60,Ada tapi Belum Disahkan,Sudah,1141,13.98,86.02,KabupatenGarut,TPA_KabupatenGarut,TPA Kabupaten Garut,MetodePenimbunanTerbuka
+22,Jawa Barat,Kabupaten Sukabumi,Open Dumping,48,15,1.60,2,2,0.07,Tidak Ada,Sudah,1128,23.94,76.06,KabupatenSukabumi,TPA_KabupatenSukabumi,TPA Kabupaten Sukabumi,MetodePenimbunanTerbuka
+23,Jawa Barat,Kabupaten Indramayu,Open Dumping,7,0,1.47,0,1,0.00,Ada dan Sudah Disahkan,Sudah,1122,8.59,91.41,KabupatenIndramayu,TPA_KabupatenIndramayu,TPA Kabupaten Indramayu,MetodePenimbunanTerbuka
+24,Jawa Timur,Kabupaten Malang,Controlled Landfill,195,15,4.87,1,0,0.00,Tidak Ada,Sudah,1094,48.88,51.12,KabupatenMalang,TPA_KabupatenMalang,TPA Kabupaten Malang,MetodeLahanUrugTerkendali
+25,Jawa Barat,Kabupaten Karawang,Open Dumping,106,52,0.10,7,0,7.00,Ada dan Sudah Disahkan,Sudah,1067,3.69,96.31,KabupatenKarawang,TPA_KabupatenKarawang,TPA Kabupaten Karawang,MetodePenimbunanTerbuka
+26,Riau,Kota Pekanbaru,Open Dumping,55,45,1.81,5,0,9.90,Ada tapi Belum Disahkan,Sudah,1051,22.05,77.95,KotaPekanbaru,TPA_KotaPekanbaru,TPA Kota Pekanbaru,MetodePenimbunanTerbuka
+27,Jawa Timur,Kabupaten Jember,Open Dumping,120,4,0.79,1,0,0.96,Dalam Perencanaan,Sudah,1046,1.89,98.11,KabupatenJember,TPA_KabupatenJember,TPA Kabupaten Jember,MetodePenimbunanTerbuka
+28,Sulawesi Selatan,Kota Makassar,Open Dumping,348,302,2.04,1,0,1.16,Ada tapi Belum Disahkan,Sudah,1034,7.84,92.16,KotaMakassar,TPA_KotaMakassar,TPA Kota Makassar,MetodePenimbunanTerbuka
+29,Jawa Tengah,Kabupaten Brebes,Open Dumping,3,175,0.55,0,1,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,1033,2.32,97.68,KabupatenBrebes,TPA_KabupatenBrebes,TPA Kabupaten Brebes,MetodePenimbunanTerbuka
+30,Bali,Kota Denpasar,Open Dumping,338,0,3.16,3,0,2.71,Ada dan Sudah Disahkan,Sudah,1033,10.73,89.27,KotaDenpasar,TPA_KotaDenpasar,TPA Kota Denpasar,MetodePenimbunanTerbuka
+31,Banten,Kota Tangerang Selatan,Open Dumping,316,172,3.08,0,0,0.00,Tidak Ada,Sudah,1029,58.46,41.54,KotaTangerangSelatan,TPA_KotaTangerangSelatan,TPA Kota Tangerang Selatan,MetodePenimbunanTerbuka
+32,Sumatera Utara,Kabupaten Deli Serdang,,,,0.00,,,0.00,,Sudah,1024,22.90,77.10,KabupatenDeliSerdang,,,
+33,Jawa Tengah,Kabupaten Cilacap,Controlled Landfill,269,6,2.02,1,0,0.01,Tidak Ada,Sudah,964,18.39,81.61,KabupatenCilacap,TPA_KabupatenCilacap,TPA Kabupaten Cilacap,MetodeLahanUrugTerkendali
+34,Jawa Barat,Kabupaten Majalengka,,,,0.00,,,0.00,,Sudah,938,1.53,98.47,KabupatenMajalengka,,,
+35,Jawa Timur,Kabupaten Sidoarjo,Controlled Landfill,221,16,5.54,1,0,2.18,Ada tapi Belum Disahkan,Sudah,892,90.30,9.70,KabupatenSidoarjo,TPA_KabupatenSidoarjo,TPA Kabupaten Sidoarjo,MetodeLahanUrugTerkendali
+36,Bali,Kabupaten Badung,Open Dumping,98,41,0.98,1,0,7.00,Ada tapi Belum Disahkan,Sudah,876,17.03,82.97,KabupatenBadung,TPA_KabupatenBadung,TPA Kabupaten Badung,MetodePenimbunanTerbuka
+37,Jawa Tengah,Kabupaten Grobogan,Controlled Landfill,278,127,183.81,1,0,0.00,Tidak Ada,Sudah,859,52.50,47.50,KabupatenGrobogan,TPA_KabupatenGrobogan,TPA Kabupaten Grobogan,MetodeLahanUrugTerkendali
+38,DKI Jakarta,Kota Jakarta Pusat,Open Dumping,619,214,6.10,1,0,0.36,Ada dan Sudah Disahkan,Sudah,858,17.68,82.32,KotaJakartaPusat,TPA_KotaJakartaPusat,TPA Kota Jakarta Pusat,MetodePenimbunanTerbuka
+39,Jawa Timur,Kabupaten Banyuwangi,Open Dumping,170,0,10.35,1,0,0.76,Ada (Draft) tapi Belum Disahkan,Sudah,839,47.88,52.12,KabupatenBanyuwangi,TPA_KabupatenBanyuwangi,TPA Kabupaten Banyuwangi,MetodePenimbunanTerbuka
+40,Jawa Timur,Kabupaten Pasuruan,Controlled Landfill,177,52,1.21,,,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,834,30.61,69.39,KabupatenPasuruan,TPA_KabupatenPasuruan,TPA Kabupaten Pasuruan,MetodeLahanUrugTerkendali
+41,Jawa Barat,Kabupaten Tasikmalaya,Open Dumping,14,37,5.43,1,0,0.41,Tidak Ada,Sudah,798,0.96,99.04,KabupatenTasikmalaya,TPA_KabupatenTasikmalaya,TPA Kabupaten Tasikmalaya,MetodePenimbunanTerbuka
+42,Lampung,Kabupaten Lampung Selatan,Controlled Landfill,8,1,1.08,3,0,0.50,Tidak Ada,Sudah,787,90.77,9.23,KabupatenLampungSelatan,TPA_KabupatenLampungSelatan,TPA Kabupaten Lampung Selatan,MetodeLahanUrugTerkendali
+43,Jawa Barat,Kabupaten Bandung Barat,Open Dumping,69,0,7.54,1,0,4.50,Ada dan Sudah Disahkan,Sudah,763,6.88,93.12,KabupatenBandungBarat,TPA_KabupatenBandungBarat,TPA Kabupaten Bandung Barat,MetodePenimbunanTerbuka
+44,Sumatera Utara,Kabupaten Langkat,Controlled Landfill,1,0,0.10,1,0,0.30,Tidak Ada,Sudah,763,0.07,99.93,KabupatenLangkat,TPA_KabupatenLangkat,TPA Kabupaten Langkat,MetodeLahanUrugTerkendali
+45,Jawa Barat,Kota Bogor,Controlled Landfill,122,0,1.44,1,0,0.90,Ada (Draft) tapi Belum Disahkan,Sudah,755,25.32,74.68,KotaBogor,TPA_KotaBogor,TPA Kota Bogor,MetodeLahanUrugTerkendali
+46,Jawa Timur,Kabupaten Nganjuk,Open Dumping,281,0,9.35,1,0,1.03,Ada tapi Belum Disahkan,Sudah,744,49.42,50.58,KabupatenNganjuk,TPA_KabupatenNganjuk,TPA Kabupaten Nganjuk,MetodePenimbunanTerbuka
+47,Jawa Tengah,Kabupaten Banyumas,Controlled Landfill,46,0,0.30,0,1,0.00,Ada tapi Belum Disahkan,Sudah,731,70.60,29.40,KabupatenBanyumas,TPA_KabupatenBanyumas,TPA Kabupaten Banyumas,MetodeLahanUrugTerkendali
+48,Jawa Timur,Kota Malang,Controlled Landfill,239,282,0.31,1,0,0.50,Ada (Draft) tapi Belum Disahkan,Sudah,731,99.11,0.89,KotaMalang,TPA_KotaMalang,TPA Kota Malang,MetodeLahanUrugTerkendali
+49,Lampung,Kota Bandar Lampung,Open Dumping,12,5,0.38,2,0,0.77,Tidak Ada,Sudah,700,7.30,92.70,KotaBandarLampung,TPA_KotaBandarLampung,TPA Kota Bandar Lampung,MetodePenimbunanTerbuka
+50,Jawa Tengah,Kabupaten Kebumen,Open Dumping,204,7,4.65,1,,0.25,Ada tapi Belum Disahkan,Sudah,699,36.50,63.50,KabupatenKebumen,TPA_KabupatenKebumen,TPA Kabupaten Kebumen,MetodePenimbunanTerbuka
+51,Lampung,Kabupaten Lampung Tengah,Open Dumping,6,3,0.78,0,0,0.00,Tidak Ada,Sudah,694,9.79,90.21,KabupatenLampungTengah,TPA_KabupatenLampungTengah,TPA Kabupaten Lampung Tengah,MetodePenimbunanTerbuka
+52,Jawa Tengah,Kabupaten Pati,Open Dumping,21,46,0.01,1,0,0.40,Ada (Draft) tapi Belum Disahkan,Sudah,691,16.90,83.10,KabupatenPati,TPA_KabupatenPati,TPA Kabupaten Pati,MetodePenimbunanTerbuka
+53,Jawa Timur,Kabupaten Kediri,Controlled Landfill,43,0,1.00,1,0,2.17,Ada tapi Belum Disahkan,Sudah,677,59.80,40.20,KabupatenKediri,TPA_KabupatenKediri,TPA Kabupaten Kediri,MetodeLahanUrugTerkendali
+54,Jawa Tengah,Kabupaten Magelang,Open Dumping,557,22,2.76,2,0,1.38,Ada dan Sudah Disahkan,Sudah,671,54.21,45.79,KabupatenMagelang,TPA_KabupatenMagelang,TPA Kabupaten Magelang,MetodePenimbunanTerbuka
+55,Sumatera Barat,Kota Padang,Controlled Landfill,134,4,1.80,2,0,0.60,Ada dan Sudah Disahkan,Sudah,669,98.94,1.06,KotaPadang,TPA_KotaPadang,TPA Kota Padang,MetodeLahanUrugTerkendali
+56,Jawa Tengah,Kabupaten Tegal,Open Dumping,39,0,0.53,1,0,2.00,Ada dan Sudah Disahkan,Sudah,662,11.22,88.78,KabupatenTegal,TPA_KabupatenTegal,TPA Kabupaten Tegal,MetodePenimbunanTerbuka
+57,Jawa Barat,Kabupaten Subang,Open Dumping,19,16,1.90,1,0,0.10,Tidak Ada,Sudah,660,3.63,96.37,KabupatenSubang,TPA_KabupatenSubang,TPA Kabupaten Subang,MetodePenimbunanTerbuka
+58,Jawa Tengah,Kabupaten Klaten,Open Dumping,20,42,2.50,1,0,2.50,Ada tapi Belum Disahkan,Sudah,650,25.61,74.39,KabupatenKlaten,TPA_KabupatenKlaten,TPA Kabupaten Klaten,MetodePenimbunanTerbuka
+59,Jawa Tengah,Kabupaten Demak,Open Dumping,175,61,175.00,1,0,1.00,Ada dan Sudah Disahkan,Sudah,626,29.82,70.18,KabupatenDemak,TPA_KabupatenDemak,TPA Kabupaten Demak,MetodePenimbunanTerbuka
+60,Banten,Kabupaten Lebak,Open Dumping,2,7,0.42,1,0,1.50,Tidak Ada,Sudah,613,22.93,77.07,KabupatenLebak,TPA_KabupatenLebak,TPA Kabupaten Lebak,MetodePenimbunanTerbuka
+61,Kalimantan Timur,Kota Samarinda,Open Dumping,74,0,0.55,1,0,0.06,Tidak Ada,Sudah,608,0.36,99.64,KotaSamarinda,TPA_KotaSamarinda,TPA Kota Samarinda,MetodePenimbunanTerbuka
+62,DI Yogyakarta,Kabupaten Sleman,Controlled Landfill,494,22,2.78,1,0,0.01,Dalam Perencanaan,Sudah,585,22.24,77.76,KabupatenSleman,TPA_KabupatenSleman,TPA Kabupaten Sleman,MetodeLahanUrugTerkendali
+63,Nusa Tenggara Barat,Kabupaten Lombok Timur,Controlled Landfill,25,10,2.80,0,0,0.00,Dalam Perencanaan,Sudah,583,25.31,74.69,KabupatenLombokTimur,TPA_KabupatenLombokTimur,TPA Kabupaten Lombok Timur,MetodeLahanUrugTerkendali
+64,Lampung,Kabupaten Lampung Timur,Controlled Landfill,3,50,1.71,0,1,0.00,Tidak Ada,Sudah,571,4.66,95.34,KabupatenLampungTimur,TPA_KabupatenLampungTimur,TPA Kabupaten Lampung Timur,MetodeLahanUrugTerkendali
+65,Banten,Kabupaten Pandeglang,Open Dumping,7,13,7.00,1,0,5.30,Ada (Draft) tapi Belum Disahkan,Sudah,566,2.88,97.12,KabupatenPandeglang,TPA_KabupatenPandeglang,TPA Kabupaten Pandeglang,MetodePenimbunanTerbuka
+66,Bali,Kabupaten Gianyar,Open Dumping,161,2,1.60,3,0,0.95,Ada dan Sudah Disahkan,Sudah,562,30.67,69.33,KabupatenGianyar,TPA_KabupatenGianyar,TPA Kabupaten Gianyar,MetodePenimbunanTerbuka
+67,Jawa Timur,Kabupaten Lamongan,Open Dumping,230,0,29.90,1,0,0.33,Belum ada informasi,Sudah,555,35.31,64.69,KabupatenLamongan,TPA_KabupatenLamongan,TPA Kabupaten Lamongan,MetodePenimbunanTerbuka
+68,Jawa Timur,Kabupaten Lumajang,Controlled Landfill,28,0,27.32,2,0,0.12,Ada tapi Belum Disahkan,Sudah,553,58.36,41.64,KabupatenLumajang,TPA_KabupatenLumajang,TPA Kabupaten Lumajang,MetodeLahanUrugTerkendali
+69,Jawa Tengah,Kabupaten Semarang,Open Dumping,170,30,0.83,1,0,0.05,Ada tapi Belum Disahkan,Sudah,544,13.07,86.93,KabupatenSemarang,TPA_KabupatenSemarang,TPA Kabupaten Semarang,MetodePenimbunanTerbuka
+70,Kalimantan Timur,Kota Balikpapan,Sanitary Landfill,169,22,2.03,2,0,0.05,Ada dan Sudah Disahkan,Sudah,541,99.46,0.54,KotaBalikpapan,TPA_KotaBalikpapan,TPA Kota Balikpapan,MetodeLahanUrugSaniter
+71,Riau,Kabupaten Kampar,,,,0.00,,,0.00,,Sudah,539,8.84,91.16,KabupatenKampar,,,
+72,Sumatera Selatan,Kabupaten Banyuasin,Open Dumping,11,0,0.33,1,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,533,0.06,99.94,KabupatenBanyuasin,TPA_KabupatenBanyuasin,TPA Kabupaten Banyuasin,MetodePenimbunanTerbuka
+73,Jawa Timur,Kabupaten Jombang,Controlled Landfill,139,38,1.18,1,0,1.18,Ada dan Sudah Disahkan,Sudah,531,69.36,30.64,KabupatenJombang,TPA_KabupatenJombang,TPA Kabupaten Jombang,MetodeLahanUrugTerkendali
+74,Jawa Timur,Kabupaten Tuban,Controlled Landfill,57,35,0.71,1,0,0.98,Ada dan Sudah Disahkan,Sudah,529,66.37,33.63,KabupatenTuban,TPA_KabupatenTuban,TPA Kabupaten Tuban,MetodeLahanUrugTerkendali
+75,Jawa Tengah,Kabupaten Purbalingga,Open Dumping,52,23,2.97,0,0,0.00,Ada dan Sudah Disahkan,Sudah,524,30.66,69.34,KabupatenPurbalingga,TPA_KabupatenPurbalingga,TPA Kabupaten Purbalingga,MetodePenimbunanTerbuka
+76,Banten,Kota Serang,Controlled Landfill,82,23,32.80,4,0,5.15,Ada tapi Belum Disahkan,Sudah,521,79.90,20.10,KotaSerang,TPA_KotaSerang,TPA Kota Serang,MetodeLahanUrugTerkendali
+77,Sumatera Utara,Kabupaten Simalungun,Open Dumping,5,1,1.23,0,0,0.00,Ada dan Sudah Disahkan,Sudah,518,0.31,99.69,KabupatenSimalungun,TPA_KabupatenSimalungun,TPA Kabupaten Simalungun,MetodePenimbunanTerbuka
+78,Jawa Barat,Kabupaten Ciamis,Controlled Landfill,254,36,12.60,2,0,3.31,Tidak Ada,Sudah,501,80.17,19.83,KabupatenCiamis,TPA_KabupatenCiamis,TPA Kabupaten Ciamis,MetodeLahanUrugTerkendali
+79,Jawa Barat,Kabupaten Sumedang,Open Dumping,21,7,0.01,1,0,0.00,Ada tapi Belum Disahkan,Sudah,491,14.32,85.68,KabupatenSumedang,TPA_KabupatenSumedang,TPA Kabupaten Sumedang,MetodePenimbunanTerbuka
+80,Jawa Barat,Kabupaten Kuningan,Open Dumping,15,2,0.92,2,1,0.10,Tidak Ada,Sudah,486,12.11,87.89,KabupatenKuningan,TPA_KabupatenKuningan,TPA Kabupaten Kuningan,MetodePenimbunanTerbuka
+81,Kalimantan Selatan,Kota Banjarmasin,Open Dumping,8,26,0.04,1,0,0.37,Tidak Sesuai,Sudah,477,2.20,97.80,KotaBanjarmasin,TPA_KotaBanjarmasin,TPA Kota Banjarmasin,MetodePenimbunanTerbuka
+82,Jawa Timur,Kabupaten Probolinggo,Open Dumping,24,13,2.96,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,477,4.32,95.68,KabupatenProbolinggo,TPA_KabupatenProbolinggo,TPA Kabupaten Probolinggo,MetodePenimbunanTerbuka
+83,Jawa Tengah,Kabupaten Batang,Open Dumping,14,26,0.01,0,0,0.00,Ada tapi Belum Disahkan,Sudah,472,5.02,94.98,KabupatenBatang,TPA_KabupatenBatang,TPA Kabupaten Batang,MetodePenimbunanTerbuka
+84,Jawa Tengah,Kabupaten Pemalang,Open Dumping,39,21,0.04,0,1,0.00,Tidak Sesuai,Sudah,468,33.92,66.08,KabupatenPemalang,TPA_KabupatenPemalang,TPA Kabupaten Pemalang,MetodePenimbunanTerbuka
+85,Jawa Timur,Kabupaten Tulungagung,Open Dumping,95,10,0.60,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,455,7.97,92.03,KabupatenTulungagung,TPA_KabupatenTulungagung,TPA Kabupaten Tulungagung,MetodePenimbunanTerbuka
+86,Nusa Tenggara Barat,Kabupaten Lombok Tengah,Controlled Landfill,5,13,0.50,1,0,5.00,Tidak Ada,Sudah,451,38.75,61.25,KabupatenLombokTengah,TPA_KabupatenLombokTengah,TPA Kabupaten Lombok Tengah,MetodeLahanUrugTerkendali
+87,Jawa Timur,Kabupaten Mojokerto,Controlled Landfill,171,145,1.63,1,0,1.76,Belum ada informasi,Sudah,450,53.10,46.90,KabupatenMojokerto,TPA_KabupatenMojokerto,TPA Kabupaten Mojokerto,MetodeLahanUrugTerkendali
+88,Jambi,Kota Jambi,Controlled Landfill,44,0,2.45,1,0,1.12,Ada tapi Belum Disahkan,Sudah,447,94.26,5.74,KotaJambi,TPA_KotaJambi,TPA Kota Jambi,MetodeLahanUrugTerkendali
+89,Kalimantan Barat,Kabupaten Kubu Raya,Open Dumping,10,2,0.02,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,443,0.00,100.00,KabupatenKubuRaya,TPA_KabupatenKubuRaya,TPA Kabupaten Kubu Raya,MetodePenimbunanTerbuka
+90,Jawa Tengah,Kabupaten Kudus,Open Dumping,57,2,1.89,1,0,0.01,Tidak Ada,Sudah,440,29.59,70.41,KabupatenKudus,TPA_KabupatenKudus,TPA Kabupaten Kudus,MetodePenimbunanTerbuka
+91,Jawa Tengah,Kabupaten Kendal,Open Dumping,11,58,0.15,1,0,0.00,Ada tapi Belum Disahkan,Sudah,437,2.81,97.19,KabupatenKendal,TPA_KabupatenKendal,TPA Kabupaten Kendal,MetodePenimbunanTerbuka
+92,Jawa Tengah,Kabupaten Jepara,Controlled Landfill,46,78,2.25,1,0,1.38,Ada tapi Belum Disahkan,Sudah,433,55.41,44.59,KabupatenJepara,TPA_KabupatenJepara,TPA Kabupaten Jepara,MetodeLahanUrugTerkendali
+93,Jawa Tengah,Kabupaten Banjarnegara,Open Dumping,34,56,47.78,1,0,4.00,Tidak Ada,Sudah,429,24.29,75.71,KabupatenBanjarnegara,TPA_KabupatenBanjarnegara,TPA Kabupaten Banjarnegara,MetodePenimbunanTerbuka
+94,Jawa Tengah,Kabupaten Wonogiri,Open Dumping,84,0,22.32,1,0,2.00,Ada tapi Belum Disahkan,Sudah,422,6.20,93.80,KabupatenWonogiri,TPA_KabupatenWonogiri,TPA Kabupaten Wonogiri,MetodePenimbunanTerbuka
+95,DI Yogyakarta,Kabupaten Bantul,Controlled Landfill,564,256,5.27,1,0,0.03,Ada dan Sudah Disahkan,Sudah,422,44.29,55.71,KabupatenBantul,TPA_KabupatenBantul,TPA Kabupaten Bantul,MetodeLahanUrugTerkendali
+96,Jawa Barat,Kabupaten Purwakarta,,20,,0.50,1,,1.00,,Sudah,420,7.46,92.54,KabupatenPurwakarta,,,
+97,Jawa Timur,Kabupaten Bangkalan,Tidak memiliki TPA,17,6,1.00,1,0,0.10,Tidak Ada,Sudah,418,22.74,77.26,KabupatenBangkalan,,,
+98,Jawa Timur,Kabupaten Blitar,Open Dumping,164,0,1.06,1,0,0.02,Ada tapi Belum Disahkan,Sudah,417,2.65,97.35,KabupatenBlitar,TPA_KabupatenBlitar,TPA Kabupaten Blitar,MetodePenimbunanTerbuka
+99,Bali,Kabupaten Buleleng,Open Dumping,107,0,0.00,1,0,0.23,Tidak Ada,Sudah,414,12.68,87.32,KabupatenBuleleng,TPA_KabupatenBuleleng,TPA Kabupaten Buleleng,MetodePenimbunanTerbuka
+100,Sulawesi Selatan,Kabupaten Bone,Controlled Landfill,78,1,0.85,1,0,0.23,Ada tapi Belum Disahkan,Sudah,414,73.10,26.90,KabupatenBone,TPA_KabupatenBone,TPA Kabupaten Bone,MetodeLahanUrugTerkendali
+101,Kalimantan Barat,Kota Pontianak,Open Dumping,18,4,0.34,1,0,0.26,Tidak Ada,Sudah,412,25.19,74.81,KotaPontianak,TPA_KotaPontianak,TPA Kota Pontianak,MetodePenimbunanTerbuka
+102,Jawa Tengah,Kabupaten Temanggung,Open Dumping,118,0,0.07,0,0,0.00,Ada dan Sudah Disahkan,Sudah,411,32.28,67.72,KabupatenTemanggung,TPA_KabupatenTemanggung,TPA Kabupaten Temanggung,MetodePenimbunanTerbuka
+103,Sumatera Utara,Kabupaten Asahan,Open Dumping,21,0,0.21,1,0,0.32,Tidak Ada,Sudah,407,5.63,94.37,KabupatenAsahan,TPA_KabupatenAsahan,TPA Kabupaten Asahan,MetodePenimbunanTerbuka
+104,Sulawesi Selatan,Kabupaten Gowa,Open Dumping,79,3,0.35,1,0,0.00,Tidak Ada,Sudah,403,0.25,99.75,KabupatenGowa,TPA_KabupatenGowa,TPA Kabupaten Gowa,MetodePenimbunanTerbuka
+105,Jawa Tengah,Kabupaten Pekalongan,Open Dumping,17,18,0.68,1,0,0.05,Ada (Draft) tapi Belum Disahkan,Sudah,403,26.33,73.67,KabupatenPekalongan,TPA_KabupatenPekalongan,TPA Kabupaten Pekalongan,MetodePenimbunanTerbuka
+106,Jawa Tengah,Kabupaten Sragen,Open Dumping,236,39,4.55,3,0,5.43,Ada tapi Belum Disahkan,Sudah,402,17.64,82.36,KabupatenSragen,TPA_KabupatenSragen,TPA Kabupaten Sragen,MetodePenimbunanTerbuka
+107,Jawa Tengah,Kabupaten Blora,Open Dumping,127,38,1.99,1,0,3.94,Ada tapi Belum Disahkan,Sudah,402,23.79,76.21,KabupatenBlora,TPA_KabupatenBlora,TPA Kabupaten Blora,MetodePenimbunanTerbuka
+108,Jawa Timur,Kabupaten Gresik,Controlled Landfill,320,388,6.16,14,4,5.00,Ada dan Sudah Disahkan,Sudah,401,75.42,24.58,KabupatenGresik,TPA_KabupatenGresik,TPA Kabupaten Gresik,MetodeLahanUrugTerkendali
+109,Jawa Timur,Kabupaten Ponorogo,Open Dumping,29,27,0.50,1,0,0.26,Tidak Ada,Sudah,391,28.70,71.30,KabupatenPonorogo,TPA_KabupatenPonorogo,TPA Kabupaten Ponorogo,MetodePenimbunanTerbuka
+110,Jawa Tengah,Kabupaten Karanganyar,Open Dumping,37,23,0.47,0,0,0.00,Tidak Ada,Sudah,382,2.65,97.35,KabupatenKaranganyar,TPA_KabupatenKaranganyar,TPA Kabupaten Karanganyar,MetodePenimbunanTerbuka
+111,Lampung,Kabupaten Tanggamus,Controlled Landfill,38,0,0.11,1,0,0.11,Ada tapi Belum Disahkan,Sudah,374,12.00,88.00,KabupatenTanggamus,TPA_KabupatenTanggamus,TPA Kabupaten Tanggamus,MetodeLahanUrugTerkendali
+112,Kalimantan Timur,Kabupaten Kutai Kartanegara,Open Dumping,54,7,9.76,1,0,0.50,Ada dan Sudah Disahkan,Sudah,373,7.31,92.69,KabupatenKutaiKartanegara,TPA_KabupatenKutaiKartanegara,TPA Kabupaten Kutai Kartanegara,MetodePenimbunanTerbuka
+113,Jawa Timur,Kabupaten Ngawi,Open Dumping,47,37,0.29,1,0,0.80,Ada tapi Belum Disahkan,Sudah,372,27.46,72.54,KabupatenNgawi,TPA_KabupatenNgawi,TPA Kabupaten Ngawi,MetodePenimbunanTerbuka
+114,DI Yogyakarta,Kabupaten Gunung Kidul,Controlled Landfill,287,80,3.62,2,1,1.48,Ada dan Sudah Disahkan,Sudah,369,38.16,61.84,KabupatenGunungKidul,TPA_KabupatenGunungKidul,TPA Kabupaten Gunung Kidul,MetodeLahanUrugTerkendali
+115,Jawa Tengah,Kabupaten Wonosobo,Controlled Landfill,534,0,33.97,1,0,2.00,Ada tapi Belum Disahkan,Sudah,368,69.70,30.30,KabupatenWonosobo,TPA_KabupatenWonosobo,TPA Kabupaten Wonosobo,MetodeLahanUrugTerkendali
+116,Jawa Timur,Kabupaten Bojonegoro,Open Dumping,88,88,0.60,0,1,0.00,Ada tapi Belum Disahkan,Sudah,368,31.60,68.40,KabupatenBojonegoro,TPA_KabupatenBojonegoro,TPA Kabupaten Bojonegoro,MetodePenimbunanTerbuka
+117,Jawa Tengah,Kabupaten Sukoharjo,Open Dumping,268,6,1.69,1,0,0.07,Ada dan Sudah Disahkan,Sudah,367,16.30,83.70,KabupatenSukoharjo,TPA_KabupatenSukoharjo,TPA Kabupaten Sukoharjo,MetodePenimbunanTerbuka
+118,Kalimantan Selatan,Kabupaten Banjar,Open Dumping,88,256,2.40,1,0,0.38,Ada tapi Belum Disahkan,Sudah,365,51.30,48.70,KabupatenBanjar,TPA_KabupatenBanjar,TPA Kabupaten Banjar,MetodePenimbunanTerbuka
+119,Jawa Timur,Kabupaten Sumenep,,,,0.00,,,0.00,,Sudah,361,17.30,82.70,KabupatenSumenep,,,
+120,Riau,Kabupaten Indragiri Hilir,Open Dumping,1,2,0.00,1,0,0.25,Tidak Ada,Sudah,348,18.71,81.29,KabupatenIndragiriHilir,TPA_KabupatenIndragiriHilir,TPA Kabupaten Indragiri Hilir,MetodePenimbunanTerbuka
+121,Riau,Kabupaten Rokan Hilir,Controlled Landfill,10,0,6.00,1,0,8.00,Ada dan Sudah Disahkan,Sudah,347,16.06,83.94,KabupatenRokanHilir,TPA_KabupatenRokanHilir,TPA Kabupaten Rokan Hilir,MetodeLahanUrugTerkendali
+122,Banten,Kota Cilegon,Open Dumping,37,11,1.42,0,0,0.00,Ada tapi Belum Disahkan,Sudah,336,9.40,90.60,KotaCilegon,TPA_KotaCilegon,TPA Kota Cilegon,MetodePenimbunanTerbuka
+123,Jawa Barat,Kota Tasikmalaya,Open Dumping,64,0,0.70,1,0,0.03,Tidak Ada,Sudah,333,17.71,82.29,KotaTasikmalaya,TPA_KotaTasikmalaya,TPA Kota Tasikmalaya,MetodePenimbunanTerbuka
+124,DI Yogyakarta,Kota Yogyakarta,Open Dumping,660,35,3.84,1,0,0.51,Ada dan Sudah Disahkan,Sudah,332,56.60,43.40,KotaYogyakarta,TPA_KotaYogyakarta,TPA Kota Yogyakarta,MetodePenimbunanTerbuka
+125,Kalimantan Barat,Kabupaten Sambas,Open Dumping,4,13,0.18,0,0,0.00,Tidak Ada,Sudah,329,2.07,97.93,KabupatenSambas,TPA_KabupatenSambas,TPA Kabupaten Sambas,MetodePenimbunanTerbuka
+126,Jawa Tengah,Kabupaten Purworejo,Controlled Landfill,118,48,1.41,1,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,324,73.21,26.79,KabupatenPurworejo,TPA_KabupatenPurworejo,TPA Kabupaten Purworejo,MetodeLahanUrugTerkendali
+127,Sumatera Selatan,Kabupaten Ogan Komering Ilir,,,,0.00,,,0.00,,Sudah,324,5.40,94.60,KabupatenOganKomeringIlir,,,
+128,Jawa Timur,Kabupaten Bondowoso,Open Dumping,4,55,0.01,1,0,0.01,Tidak Ada,Sudah,315,0.13,99.87,KabupatenBondowoso,TPA_KabupatenBondowoso,TPA Kabupaten Bondowoso,MetodePenimbunanTerbuka
+129,Nusa Tenggara Barat,Kabupaten Lombok Barat,Controlled Landfill,3,36,0.67,3,3,0.36,Dalam Perencanaan,Sudah,305,28.88,71.12,KabupatenLombokBarat,TPA_KabupatenLombokBarat,TPA Kabupaten Lombok Barat,MetodeLahanUrugTerkendali
+130,Nusa Tenggara Barat,Kota Mataram,Controlled Landfill,27,0,3.14,1,0,1.42,Dalam Perencanaan,Sudah,305,93.35,6.65,KotaMataram,TPA_KotaMataram,TPA Kota Mataram,MetodeLahanUrugTerkendali
+131,Jawa Timur,Kabupaten Trenggalek,Controlled Landfill,95,10,0.71,1,0,1.10,Tidak Sesuai,Sudah,302,52.83,47.17,KabupatenTrenggalek,TPA_KabupatenTrenggalek,TPA Kabupaten Trenggalek,MetodeLahanUrugTerkendali
+132,Jawa Tengah,Kabupaten Boyolali,Open Dumping,172,34,1.04,1,0,0.02,Dalam Perencanaan,Sudah,301,13.26,86.74,KabupatenBoyolali,TPA_KabupatenBoyolali,TPA Kabupaten Boyolali,MetodePenimbunanTerbuka
+133,Jawa Timur,Kabupaten Pacitan,Controlled Landfill,4,29,0.77,1,0,0.05,Tidak Ada,Sudah,300,31.44,68.56,KabupatenPacitan,TPA_KabupatenPacitan,TPA Kabupaten Pacitan,MetodeLahanUrugTerkendali
+134,Kalimantan Barat,Kabupaten Ketapang,Open Dumping,4,2,1.32,0,0,0.00,Tidak Ada,Sudah,296,0.64,99.36,KabupatenKetapang,TPA_KabupatenKetapang,TPA Kabupaten Ketapang,MetodePenimbunanTerbuka
+135,Sulawesi Utara,Kota Manado,Open Dumping,58,0,4.92,2,0,0.38,Ada dan Sudah Disahkan,Sudah,296,4.57,95.43,KotaManado,TPA_KotaManado,TPA Kota Manado,MetodePenimbunanTerbuka
+136,Jawa Timur,Kabupaten Madiun,Controlled Landfill,194,54,3.27,1,0,1.20,Ada (Draft) tapi Belum Disahkan,Sudah,295,61.23,38.77,KabupatenMadiun,TPA_KabupatenMadiun,TPA Kabupaten Madiun,MetodeLahanUrugTerkendali
+137,Nusa Tenggara Barat,Kabupaten Sumbawa,Open Dumping,1,10,0.05,2,10,0.60,Tidak Ada,Sudah,290,3.09,96.91,KabupatenSumbawa,TPA_KabupatenSumbawa,TPA Kabupaten Sumbawa,MetodePenimbunanTerbuka
+138,Riau,Kabupaten Rokan Hulu,Open Dumping,1,1,0.20,1,0,1.00,Tidak Ada,Sudah,283,7.11,92.89,KabupatenRokanHulu,TPA_KabupatenRokanHulu,TPA Kabupaten Rokan Hulu,MetodePenimbunanTerbuka
+139,Bali,Kabupaten Karangasem,Open Dumping,19,0,0.43,2,0,0.64,Tidak Ada,Sudah,281,23.48,76.52,KabupatenKarangasem,TPA_KabupatenKarangasem,TPA Kabupaten Karangasem,MetodePenimbunanTerbuka
+140,Jawa Timur,Kabupaten Pamekasan,Controlled Landfill,11,0,0.23,2,0,0.84,Ada tapi Belum Disahkan,Sudah,281,61.23,38.77,KabupatenPamekasan,TPA_KabupatenPamekasan,TPA Kabupaten Pamekasan,MetodeLahanUrugTerkendali
+141,Sumatera Utara,Kabupaten Serdang Bedagai,Open Dumping,0,2,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,279,0.01,99.99,KabupatenSerdangBedagai,TPA_KabupatenSerdangBedagai,TPA Kabupaten Serdang Bedagai,MetodePenimbunanTerbuka
+142,Sumatera Selatan,Kabupaten Ogan Komering Ulu Timur,Controlled Landfill,7,28,0.03,1,0,0.09,Ada (Draft) tapi Belum Disahkan,Sudah,278,48.51,51.49,KabupatenOganKomeringUluTimur,TPA_KabupatenOganKomeringUluTimur,TPA Kabupaten Ogan Komering Ulu Timur,MetodeLahanUrugTerkendali
+143,Sumatera Utara,Kabupaten Karo,Open Dumping,0,0,0.00,16,8,0.68,Tidak Ada,Sudah,277,0.25,99.75,KabupatenKaro,TPA_KabupatenKaro,TPA Kabupaten Karo,MetodePenimbunanTerbuka
+144,Jawa Timur,Kabupaten Magetan,Controlled Landfill,111,0,0.31,1,0,0.92,Tidak Ada,Sudah,277,70.62,29.38,KabupatenMagetan,TPA_KabupatenMagetan,TPA Kabupaten Magetan,MetodeLahanUrugTerkendali
+145,Jawa Tengah,Kabupaten Rembang,Open Dumping,35,31,0.07,0,1,0.00,Ada dan Sudah Disahkan,Sudah,273,14.28,85.72,KabupatenRembang,TPA_KabupatenRembang,TPA Kabupaten Rembang,MetodePenimbunanTerbuka
+146,Riau,Kabupaten Bengkalis,Controlled Landfill,8,0,3.35,1,1,0.26,Tidak Ada,Sudah,273,17.88,82.12,KabupatenBengkalis,TPA_KabupatenBengkalis,TPA Kabupaten Bengkalis,MetodeLahanUrugTerkendali
+147,Sumatera Selatan,Kabupaten Musi Banyuasin,Controlled Landfill,17,52,1.04,1,0,0.07,Belum ada informasi,Sudah,270,38.75,61.25,KabupatenMusiBanyuasin,TPA_KabupatenMusiBanyuasin,TPA Kabupaten Musi Banyuasin,MetodeLahanUrugTerkendali
+148,Lampung,Kabupaten Lampung Utara,Open Dumping,4,0,0.03,0,0,0.00,Tidak Ada,Sudah,267,8.11,91.89,KabupatenLampungUtara,TPA_KabupatenLampungUtara,TPA Kabupaten Lampung Utara,MetodePenimbunanTerbuka
+149,Sumatera Utara,Kabupaten Labuhan Batu,Open Dumping,5,1,0.25,0,0,0.00,Tidak Ada,Sudah,260,3.98,96.02,KabupatenLabuhanBatu,TPA_KabupatenLabuhanBatu,TPA Kabupaten Labuhan Batu,MetodePenimbunanTerbuka
+150,Aceh,Kota Banda Aceh,Open Dumping,24,0,0.11,1,0,5.03,Ada tapi Belum Disahkan,Sudah,259,2.63,97.37,KotaBandaAceh,TPA_KotaBandaAceh,TPA Kota Banda Aceh,MetodePenimbunanTerbuka
+151,Jawa Timur,Kabupaten Situbondo,Controlled Landfill,65,21,1.40,1,0,0.34,Dalam Perencanaan,Sudah,257,72.69,27.31,KabupatenSitubondo,TPA_KabupatenSitubondo,TPA Kabupaten Situbondo,MetodeLahanUrugTerkendali
+152,Kepulauan Riau,Kabupaten Karimun,Open Dumping,4,5,0.05,1,0,0.00,Tidak Ada,Sudah,254,10.01,89.99,KabupatenKarimun,TPA_KabupatenKarimun,TPA Kabupaten Karimun,MetodePenimbunanTerbuka
+153,Kalimantan Barat,Kabupaten Sanggau,Open Dumping,1,0,0.01,0,0,0.00,Tidak Ada,Sudah,254,0.00,100.00,KabupatenSanggau,TPA_KabupatenSanggau,TPA Kabupaten Sanggau,MetodePenimbunanTerbuka
+154,Aceh,Kabupaten Aceh Utara,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,253,4.73,95.27,KabupatenAcehUtara,TPA_KabupatenAcehUtara,TPA Kabupaten Aceh Utara,MetodePenimbunanTerbuka
+155,Sumatera Barat,Kabupaten Padang Pariaman,Open Dumping,3,7,0.08,1,0,0.11,Ada tapi Belum Disahkan,Sudah,248,9.81,90.19,KabupatenPadangPariaman,TPA_KabupatenPadangPariaman,TPA Kabupaten Padang Pariaman,MetodePenimbunanTerbuka
+156,Maluku,Kota Ambon,Open Dumping,19,7,0.10,1,1,0.20,Ada tapi Belum Disahkan,Sudah,248,4.41,95.59,KotaAmbon,TPA_KotaAmbon,TPA Kota Ambon,MetodePenimbunanTerbuka
+157,Sulawesi Barat,Kabupaten Polewali Mandar,Tidak memiliki TPA,37,36,0.02,1,1,1.76,Ada (Draft) tapi Belum Disahkan,Sudah,246,5.41,94.59,KabupatenPolewaliMandar,,,
+158,Kalimantan Tengah,Kabupaten Kotawaringin Timur,Open Dumping,0,0,0.00,1,0,0.75,Tidak Ada,Sudah,245,2.67,97.33,KabupatenKotawaringinTimur,TPA_KabupatenKotawaringinTimur,TPA Kabupaten Kotawaringin Timur,MetodePenimbunanTerbuka
+159,Nusa Tenggara Barat,Kabupaten Bima,Open Dumping,3,32,1.09,1,2,2.50,Tidak Ada,Sudah,245,1.47,98.53,KabupatenBima,TPA_KabupatenBima,TPA Kabupaten Bima,MetodePenimbunanTerbuka
+160,Jawa Timur,Kabupaten Sampang,Controlled Landfill,10,4,0.40,1,0,1.00,Ada (Draft) tapi Belum Disahkan,Sudah,241,10.58,89.42,KabupatenSampang,TPA_KabupatenSampang,TPA Kabupaten Sampang,MetodeLahanUrugTerkendali
+161,Sulawesi Selatan,Kabupaten Pinrang,Controlled Landfill,19,11,0.03,1,0,0.50,Ada dan Sudah Disahkan,Sudah,239,66.80,33.20,KabupatenPinrang,TPA_KabupatenPinrang,TPA Kabupaten Pinrang,MetodeLahanUrugTerkendali
+162,Bali,Kabupaten Tabanan,Open Dumping,48,0,0.17,2,0,0.99,Ada tapi Belum Disahkan,Sudah,239,9.39,90.61,KabupatenTabanan,TPA_KabupatenTabanan,TPA Kabupaten Tabanan,MetodePenimbunanTerbuka
+163,Sumatera Selatan,Kabupaten Muara Enim,Controlled Landfill,2,7,0.04,1,0,0.15,Belum ada informasi,Sudah,238,51.62,48.38,KabupatenMuaraEnim,TPA_KabupatenMuaraEnim,TPA Kabupaten Muara Enim,MetodeLahanUrugTerkendali
+164,Nusa Tenggara Timur,Kota Kupang,Open Dumping,17,0,3.74,1,0,1.00,Tidak Ada,Sudah,237,13.32,86.68,KotaKupang,TPA_KotaKupang,TPA Kota Kupang,MetodePenimbunanTerbuka
+165,Jawa Barat,Kota Cimahi,Open Dumping,235,0,38.30,1,0,1.27,Ada dan Sudah Disahkan,Sudah,234,49.60,50.40,KotaCimahi,TPA_KotaCimahi,TPA Kota Cimahi,MetodePenimbunanTerbuka
+166,Sumatera Barat,Kabupaten Agam,Controlled Landfill,1,23,0.02,1,0,1.00,Ada tapi Belum Disahkan,Sudah,232,33.79,66.21,KabupatenAgam,TPA_KabupatenAgam,TPA Kabupaten Agam,MetodeLahanUrugTerkendali
+167,Sulawesi Tengah,Kabupaten Parigi Moutong,Controlled Landfill,5,0,0.48,1,,0.08,Belum ada informasi,Sudah,232,12.93,87.07,KabupatenParigiMoutong,TPA_KabupatenParigiMoutong,TPA Kabupaten Parigi Moutong,MetodeLahanUrugTerkendali
+168,Kalimantan Timur,Kabupaten Kutai Timur,Open Dumping,48,23,1.20,1,0,0.70,Belum ada informasi,Sudah,224,1.52,98.48,KabupatenKutaiTimur,TPA_KabupatenKutaiTimur,TPA Kabupaten Kutai Timur,MetodePenimbunanTerbuka
+169,Sulawesi Tengah,Kota Palu,Controlled Landfill,12,0,2.53,1,0,0.60,Ada tapi Belum Disahkan,Sudah,218,96.61,3.39,KotaPalu,TPA_KotaPalu,TPA Kota Palu,MetodeLahanUrugTerkendali
+170,DI Yogyakarta,Kabupaten Kulon Progo,Controlled Landfill,96,38,0.92,3,0,0.10,Ada (Draft) tapi Belum Disahkan,Sudah,217,49.30,50.70,KabupatenKulonProgo,TPA_KabupatenKulonProgo,TPA Kabupaten Kulon Progo,MetodeLahanUrugTerkendali
+171,Kalimantan Barat,Kabupaten Sintang,Open Dumping,1,2,0.92,0,0,0.00,Tidak Ada,Sudah,217,3.40,96.60,KabupatenSintang,TPA_KabupatenSintang,TPA Kabupaten Sintang,MetodePenimbunanTerbuka
+172,Jawa Barat,Kota Cirebon,Open Dumping,26,42,0.16,2,0,0.04,Ada (Draft) tapi Belum Disahkan,Sudah,216,6.03,93.97,KotaCirebon,TPA_KotaCirebon,TPA Kota Cirebon,MetodePenimbunanTerbuka
+173,Maluku,Kabupaten Maluku Tengah,Open Dumping,0,1,0.00,0,1,0.00,Tidak Ada,Sudah,216,0.00,100.00,KabupatenMalukuTengah,TPA_KabupatenMalukuTengah,TPA Kabupaten Maluku Tengah,MetodePenimbunanTerbuka
+174,Kalimantan Tengah,Kabupaten Kapuas,Controlled Landfill,2,0,0.41,1,0,1.98,Tidak Ada,Sudah,215,11.54,88.46,KabupatenKapuas,TPA_KabupatenKapuas,TPA Kabupaten Kapuas,MetodeLahanUrugTerkendali
+175,Jambi,Kabupaten Muaro Jambi,Open Dumping,10,0,10.20,0,0,0.00,Ada tapi Belum Disahkan,Sudah,214,11.89,88.11,KabupatenMuaroJambi,TPA_KabupatenMuaroJambi,TPA Kabupaten Muaro Jambi,MetodePenimbunanTerbuka
+176,Sulawesi Selatan,Kabupaten Jeneponto,Open Dumping,4,0,0.16,0,0,0.00,Ada tapi Tidak Lengkap,Sudah,212,0.08,99.92,KabupatenJeneponto,TPA_KabupatenJeneponto,TPA Kabupaten Jeneponto,MetodePenimbunanTerbuka
+177,Sulawesi Selatan,Kabupaten Maros,Controlled Landfill,10,14,0.15,1,0,1.20,Ada tapi Belum Disahkan,Sudah,207,52.54,47.46,KabupatenMaros,TPA_KabupatenMaros,TPA Kabupaten Maros,MetodeLahanUrugTerkendali
+178,Sulawesi Selatan,Kabupaten Wajo,Controlled Landfill,9,23,0.05,1,0,0.10,Tidak Ada,Sudah,205,58.75,41.25,KabupatenWajo,TPA_KabupatenWajo,TPA Kabupaten Wajo,MetodeLahanUrugTerkendali
+179,Papua,Kota Jayapura,,,,0.00,,,0.00,Tidak Ada,Belum,202,0.00,100.00,KotaJayapura,,,
+180,Kalimantan Selatan,Kota Banjarbaru,Open Dumping,24,0,0.21,4,0,0.22,Ada tapi Belum Disahkan,Sudah,200,10.97,89.03,KotaBanjarbaru,TPA_KotaBanjarbaru,TPA Kota Banjarbaru,MetodePenimbunanTerbuka
+181,Sumatera Utara,Kabupaten Mandailing Natal,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,199,0.00,100.00,KabupatenMandailingNatal,TPA_KabupatenMandailingNatal,TPA Kabupaten Mandailing Natal,MetodePenimbunanTerbuka
+182,Riau,Kabupaten Siak,Open Dumping,2,0,0.33,1,0,1.00,Ada tapi Tidak Lengkap,Sudah,198,0.67,99.33,KabupatenSiak,TPA_KabupatenSiak,TPA Kabupaten Siak,MetodePenimbunanTerbuka
+183,Lampung,Kabupaten Way Kanan,Controlled Landfill,18,10,0.01,2,0,0.20,Ada tapi Belum Disahkan,Sudah,198,12.32,87.68,KabupatenWayKanan,TPA_KabupatenWayKanan,TPA Kabupaten Way Kanan,MetodeLahanUrugTerkendali
+184,Lampung,Kabupaten Pesawaran,Open Dumping,22,0,0.48,1,0,0.34,Dalam Perencanaan,Sudah,198,7.11,92.89,KabupatenPesawaran,TPA_KabupatenPesawaran,TPA Kabupaten Pesawaran,MetodePenimbunanTerbuka
+185,Sumatera Utara,Kabupaten Tapanuli Tengah,Open Dumping,1,0,0.20,0,0,0.00,Tidak Ada,Sudah,197,0.10,99.90,KabupatenTapanuliTengah,TPA_KabupatenTapanuliTengah,TPA Kabupaten Tapanuli Tengah,MetodePenimbunanTerbuka
+186,Papua Tengah,Kabupaten Mimika,Open Dumping,0,0,0.00,1,0,2.36,Tidak Ada,Sudah,197,43.75,56.25,KabupatenMimika,TPA_KabupatenMimika,TPA Kabupaten Mimika,MetodePenimbunanTerbuka
+187,Nusa Tenggara Timur,Kabupaten Timor Tengah Selatan,Open Dumping,2,0,0.24,0,0,0.00,Tidak Ada,Sudah,196,53.06,46.94,KabupatenTimorTengahSelatan,TPA_KabupatenTimorTengahSelatan,TPA Kabupaten Timor Tengah Selatan,MetodePenimbunanTerbuka
+188,Sumatera Utara,Kabupaten Nias Selatan,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,195,0.81,99.19,KabupatenNiasSelatan,TPA_KabupatenNiasSelatan,TPA Kabupaten Nias Selatan,MetodePenimbunanTerbuka
+189,Riau,Kabupaten Indragiri Hulu,Open Dumping,3,0,0.14,1,0,0.08,Tidak Ada,Sudah,195,25.01,74.99,KabupatenIndragiriHulu,TPA_KabupatenIndragiriHulu,TPA Kabupaten Indragiri Hulu,MetodePenimbunanTerbuka
+190,Sumatera Utara,Kabupaten Padang Lawas,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,193,0.00,100.00,KabupatenPadangLawas,TPA_KabupatenPadangLawas,TPA Kabupaten Padang Lawas,MetodePenimbunanTerbuka
+191,Sulawesi Selatan,Kabupaten Bulukumba,,,,0.00,,,0.00,,Sudah,192,22.10,77.90,KabupatenBulukumba,,,
+192,Sulawesi Selatan,Kabupaten Luwu,Open Dumping,4,1,0.01,0,0,0.00,Tidak Ada,Sudah,192,0.10,99.90,KabupatenLuwu,TPA_KabupatenLuwu,TPA Kabupaten Luwu,MetodePenimbunanTerbuka
+193,Jambi,Kabupaten Bungo,Controlled Landfill,11,4,0.17,2,0,0.83,Ada tapi Tidak Lengkap,Sudah,190,26.33,73.67,KabupatenBungo,TPA_KabupatenBungo,TPA Kabupaten Bungo,MetodeLahanUrugTerkendali
+194,Sulawesi Tengah,Kabupaten Banggai,Open Dumping,1,38,0.01,1,0,0.04,Ada tapi Belum Disahkan,Sudah,189,0.70,99.30,KabupatenBanggai,TPA_KabupatenBanggai,TPA Kabupaten Banggai,MetodePenimbunanTerbuka
+195,Sulawesi Tenggara,Kota Kendari,Open Dumping,41,2,1.40,1,0,0.21,Ada tapi Belum Disahkan,Sudah,189,53.10,46.90,KotaKendari,TPA_KotaKendari,TPA Kota Kendari,MetodePenimbunanTerbuka
+196,Jambi,Kabupaten Merangin,Open Dumping,3,3,0.25,0,1,0.00,Tidak Ada,Sudah,187,0.20,99.80,KabupatenMerangin,TPA_KabupatenMerangin,TPA Kabupaten Merangin,MetodePenimbunanTerbuka
+197,Jawa Barat,Kota Sukabumi,Open Dumping,3,0,0.04,1,0,4.98,Dalam Perencanaan,Sudah,186,14.23,85.77,KotaSukabumi,TPA_KotaSukabumi,TPA Kota Sukabumi,MetodePenimbunanTerbuka
+198,Bengkulu,Kabupaten Bengkulu Utara,Controlled Landfill,17,0,0.62,1,0,0.60,Ada (Draft) tapi Belum Disahkan,Sudah,186,80.34,19.66,KabupatenBengkuluUtara,TPA_KabupatenBengkuluUtara,TPA Kabupaten Bengkulu Utara,MetodeLahanUrugTerkendali
+199,Sumatera Barat,Kabupaten Pasaman Barat,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,185,5.14,94.86,KabupatenPasamanBarat,TPA_KabupatenPasamanBarat,TPA Kabupaten Pasaman Barat,MetodePenimbunanTerbuka
+200,Aceh,Kabupaten Aceh Timur,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,185,0.00,100.00,KabupatenAcehTimur,TPA_KabupatenAcehTimur,TPA Kabupaten Aceh Timur,MetodePenimbunanTerbuka
+201,Sumatera Utara,Kabupaten Batu Bara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,184,0.00,100.00,KabupatenBatuBara,TPA_KabupatenBatuBara,TPA Kabupaten Batu Bara,MetodePenimbunanTerbuka
+202,Jawa Timur,Kota Kediri,Open Dumping,65,74,0.84,1,0,0.00,Ada tapi Belum Disahkan,Sudah,182,8.43,91.57,KotaKediri,TPA_KotaKediri,TPA Kota Kediri,MetodePenimbunanTerbuka
+203,Aceh,Kabupaten Bireuen,Open Dumping,15,1,0.15,0,1,0.00,Tidak Ada,Sudah,181,33.45,66.55,KabupatenBireuen,TPA_KabupatenBireuen,TPA Kabupaten Bireuen,MetodePenimbunanTerbuka
+204,Aceh,Kabupaten Pidie,Open Dumping,2,0,0.02,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,181,12.34,87.66,KabupatenPidie,TPA_KabupatenPidie,TPA Kabupaten Pidie,MetodePenimbunanTerbuka
+205,Lampung,Kabupaten Tulang Bawang,Controlled Landfill,3,3,0.11,0,0,0.00,Tidak Ada,Sudah,180,10.13,89.87,KabupatenTulangBawang,TPA_KabupatenTulangBawang,TPA Kabupaten Tulang Bawang,MetodeLahanUrugTerkendali
+206,Sumatera Selatan,Kabupaten Lahat,Controlled Landfill,3,0,4.00,1,0,3.35,Ada dan Sudah Disahkan,Sudah,180,58.37,41.63,KabupatenLahat,TPA_KabupatenLahat,TPA Kabupaten Lahat,MetodeLahanUrugTerkendali
+207,Kalimantan Utara,Kota Tarakan,Open Dumping,3,0,0.07,0,0,0.00,Tidak Ada,Sudah,179,17.88,82.12,KotaTarakan,TPA_KotaTarakan,TPA Kota Tarakan,MetodePenimbunanTerbuka
+208,Sumatera Selatan,Kabupaten Ogan Ilir,Open Dumping,0,0,0.00,1,0,0.00,Dalam Perencanaan,Sudah,178,0.00,100.00,KabupatenOganIlir,TPA_KabupatenOganIlir,TPA Kabupaten Ogan Ilir,MetodePenimbunanTerbuka
+209,Jawa Barat,Kabupaten Pangandaran,Open Dumping,27,17,0.03,1,0,1.20,Tidak Ada,Sudah,178,36.53,63.47,KabupatenPangandaran,TPA_KabupatenPangandaran,TPA Kabupaten Pangandaran,MetodePenimbunanTerbuka
+210,Riau,Kota Dumai,Open Dumping,34,0,0.17,7,0,0.17,Ada tapi Belum Disahkan,Sudah,178,22.92,77.08,KotaDumai,TPA_KotaDumai,TPA Kota Dumai,MetodePenimbunanTerbuka
+211,Sulawesi Utara,Kabupaten Minahasa,Open Dumping,3,1,0.63,1,0,0.01,Tidak Ada,Sudah,177,0.36,99.64,KabupatenMinahasa,TPA_KabupatenMinahasa,TPA Kabupaten Minahasa,MetodePenimbunanTerbuka
+212,Jawa Tengah,Kota Tegal,Open Dumping,48,117,0.17,1,0,0.03,Ada (Draft) tapi Belum Disahkan,Sudah,177,32.06,67.94,KotaTegal,TPA_KotaTegal,TPA Kota Tegal,MetodePenimbunanTerbuka
+213,Kalimantan Selatan,Kabupaten Tanah Bumbu,Controlled Landfill,31,0,0.12,1,0,0.27,Ada tapi Belum Disahkan,Sudah,176,73.16,26.84,KabupatenTanahBumbu,TPA_KabupatenTanahBumbu,TPA Kabupaten Tanah Bumbu,MetodeLahanUrugTerkendali
+214,Lampung,Kabupaten Pringsewu,Open Dumping,3,16,0.15,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,175,7.60,92.40,KabupatenPringsewu,TPA_KabupatenPringsewu,TPA Kabupaten Pringsewu,MetodePenimbunanTerbuka
+215,Riau,Kabupaten Pelalawan,Open Dumping,3,17,0.07,1,0,0.02,Tidak Ada,Sudah,174,2.49,97.51,KabupatenPelalawan,TPA_KabupatenPelalawan,TPA Kabupaten Pelalawan,MetodePenimbunanTerbuka
+216,Sumatera Selatan,Kabupaten Musi Rawas,Open Dumping,3,0,0.08,1,0,0.03,Ada dan Sudah Disahkan,Sudah,172,20.06,79.94,KabupatenMusiRawas,TPA_KabupatenMusiRawas,TPA Kabupaten Musi Rawas,MetodePenimbunanTerbuka
+217,Papua Barat Daya,Kota Sorong,,8,0,0.04,1,0,0.06,Tidak Ada,Sudah,172,17.15,82.85,KotaSorong,,,
+218,Sumatera Selatan,Kabupaten Ogan Komering Ulu Selatan,Controlled Landfill,1,4,0.01,0,0,0.00,Tidak Ada,Sudah,169,54.76,45.24,KabupatenOganKomeringUluSelatan,TPA_KabupatenOganKomeringUluSelatan,TPA Kabupaten Ogan Komering Ulu Selatan,MetodeLahanUrugTerkendali
+219,Gorontalo,Kabupaten Gorontalo,Controlled Landfill,1,,2.00,5,3,2.00,Tidak Ada,Sudah,169,21.37,78.63,KabupatenGorontalo,TPA_KabupatenGorontalo,TPA Kabupaten Gorontalo,MetodeLahanUrugTerkendali
+220,Jambi,Kabupaten Tanjung Jabung Barat,Open Dumping,5,1,0.02,0,0,0.00,Tidak Ada,Sudah,167,0.04,99.96,KabupatenTanjungJabungBarat,TPA_KabupatenTanjungJabungBarat,TPA Kabupaten Tanjung Jabung Barat,MetodePenimbunanTerbuka
+221,Sulawesi Selatan,Kabupaten Luwu Utara,Open Dumping,0,0,0.00,1,0,0.10,Tidak Ada,Sudah,167,1.18,98.82,KabupatenLuwuUtara,TPA_KabupatenLuwuUtara,TPA Kabupaten Luwu Utara,MetodePenimbunanTerbuka
+222,Kalimantan Barat,Kabupaten Landak,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,166,0.45,99.55,KabupatenLandak,TPA_KabupatenLandak,TPA Kabupaten Landak,MetodePenimbunanTerbuka
+223,Sulawesi Selatan,Kabupaten Sidenreng Rappang,Controlled Landfill,39,0,1.60,1,0,0.21,Ada tapi Belum Disahkan,Sudah,165,71.49,28.51,KabupatenSidenrengRappang,TPA_KabupatenSidenrengRappang,TPA Kabupaten Sidenreng Rappang,MetodeLahanUrugTerkendali
+224,Sumatera Utara,Kota Padangsidimpuan,Open Dumping,2,4,0.01,1,0,0.08,Tidak Ada,Sudah,165,15.78,84.22,KotaPadangsidimpuan,TPA_KotaPadangsidimpuan,TPA Kota Padangsidimpuan,MetodePenimbunanTerbuka
+225,Sumatera Utara,Kabupaten Dairi,Open Dumping,2,0,0.00,0,6,0.00,Tidak Ada,Sudah,165,1.51,98.49,KabupatenDairi,TPA_KabupatenDairi,TPA Kabupaten Dairi,MetodePenimbunanTerbuka
+226,Sumatera Barat,Kabupaten Lima Puluh Kota,Tidak memiliki TPA,2,23,0.01,1,0,0.70,Tidak Ada,Sudah,164,11.30,88.70,KabupatenLimaPuluhKota,,,
+227,Sumatera Barat,Kabupaten Solok,Controlled Landfill,7,,0.10,1,,0.02,Tidak Ada,Sudah,164,26.92,73.08,KabupatenSolok,TPA_KabupatenSolok,TPA Kabupaten Solok,MetodeLahanUrugTerkendali
+228,Bali,Kabupaten Jembrana,Open Dumping,4,14,0.05,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,164,34.59,65.41,KabupatenJembrana,TPA_KabupatenJembrana,TPA Kabupaten Jembrana,MetodePenimbunanTerbuka
+229,Sulawesi Tenggara,Kabupaten Konawe Selatan,Controlled Landfill,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,163,9.91,90.09,KabupatenKonaweSelatan,TPA_KabupatenKonaweSelatan,TPA Kabupaten Konawe Selatan,MetodeLahanUrugTerkendali
+230,Kalimantan Tengah,Kota Palangka Raya,Controlled Landfill,33,11,1.52,1,0,0.05,Ada tapi Belum Disahkan,Sudah,162,75.19,24.81,KotaPalangkaRaya,TPA_KotaPalangkaRaya,TPA Kota Palangka Raya,MetodeLahanUrugTerkendali
+231,Jawa Tengah,Kota Pekalongan,Open Dumping,29,0,0.37,1,0,0.92,Ada tapi Belum Disahkan,Sudah,162,39.85,60.15,KotaPekalongan,TPA_KotaPekalongan,TPA Kota Pekalongan,MetodePenimbunanTerbuka
+232,Sulawesi Selatan,Kabupaten Luwu Timur,Controlled Landfill,15,34,0.24,1,0,0.03,Ada (Draft) tapi Belum Disahkan,Sudah,162,79.15,20.85,KabupatenLuwuTimur,TPA_KabupatenLuwuTimur,TPA Kabupaten Luwu Timur,MetodeLahanUrugTerkendali
+233,Sumatera Barat,Kabupaten Pesisir Selatan,Controlled Landfill,8,0,0.05,1,0,1.50,Ada (Draft) tapi Belum Disahkan,Sudah,162,28.07,71.93,KabupatenPesisirSelatan,TPA_KabupatenPesisirSelatan,TPA Kabupaten Pesisir Selatan,MetodeLahanUrugTerkendali
+234,Sumatera Utara,Kabupaten Tapanuli Selatan,Open Dumping,2,0,0.28,0,0,0.00,Tidak Ada,Sudah,161,0.17,99.83,KabupatenTapanuliSelatan,TPA_KabupatenTapanuliSelatan,TPA Kabupaten Tapanuli Selatan,MetodePenimbunanTerbuka
+235,Sumatera Selatan,Kota Lubuklinggau,Open Dumping,1,2,0.00,,,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,161,0.02,99.98,KotaLubuklinggau,TPA_KotaLubuklinggau,TPA Kota Lubuklinggau,MetodePenimbunanTerbuka
+236,Sumatera Utara,Kota Pematang Siantar,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,161,7.07,92.93,KotaPematangSiantar,TPA_KotaPematangSiantar,TPA Kota Pematang Siantar,MetodePenimbunanTerbuka
+237,Sumatera Utara,Kabupaten Labuhan Batu Utara,Open Dumping,3,0,0.85,0,0,0.00,Tidak Ada,Sudah,160,3.46,96.54,KabupatenLabuhanBatuUtara,TPA_KabupatenLabuhanBatuUtara,TPA Kabupaten Labuhan Batu Utara,MetodePenimbunanTerbuka
+238,Sulawesi Selatan,Kabupaten Takalar,Open Dumping,0,2,0.00,0,0,0.00,Tidak Ada,Sudah,159,1.07,98.93,KabupatenTakalar,TPA_KabupatenTakalar,TPA Kabupaten Takalar,MetodePenimbunanTerbuka
+239,Bengkulu,Kota Bengkulu,Open Dumping,9,2,0.10,5,0,2.00,Ada tapi Belum Disahkan,Sudah,159,1.33,98.67,KotaBengkulu,TPA_KotaBengkulu,TPA Kota Bengkulu,MetodePenimbunanTerbuka
+240,Sulawesi Tengah,Kabupaten Donggala,Controlled Landfill,3,0,0.08,1,0,2.80,Tidak Ada,Sudah,157,24.81,75.19,KabupatenDonggala,TPA_KabupatenDonggala,TPA Kabupaten Donggala,MetodeLahanUrugTerkendali
+241,Nusa Tenggara Timur,Kabupaten Kupang,Tidak memiliki TPA,0,0,0.00,1,0,0.50,Tidak Ada,Sudah,156,52.32,47.68,KabupatenKupang,,,
+242,Sumatera Selatan,Kabupaten Ogan Komering Ulu,Open Dumping,0,96,0.00,1,0,0.03,Tidak Ada,Sudah,156,0.08,99.92,KabupatenOganKomeringUlu,TPA_KabupatenOganKomeringUlu,TPA Kabupaten Ogan Komering Ulu,MetodePenimbunanTerbuka
+243,Kepulauan Riau,Kota Tanjung Pinang,Open Dumping,32,38,1.22,1,0,2.35,Ada (Draft) tapi Belum Disahkan,Sudah,156,29.00,71.00,KotaTanjungPinang,TPA_KotaTanjungPinang,TPA Kota Tanjung Pinang,MetodePenimbunanTerbuka
+244,Sumatera Utara,Kota Binjai,Open Dumping,5,15,0.03,1,0,0.03,Tidak Ada,Sudah,154,21.43,78.57,KotaBinjai,TPA_KotaBinjai,TPA Kota Binjai,MetodePenimbunanTerbuka
+245,Kalimantan Timur,Kabupaten Berau,Open Dumping,12,10,1.46,1,0,0.04,Ada (Draft) tapi Belum Disahkan,Sudah,150,10.86,89.14,KabupatenBerau,TPA_KabupatenBerau,TPA Kabupaten Berau,MetodePenimbunanTerbuka
+246,Jawa Timur,Kota Pasuruan,Controlled Landfill,89,0,0.28,1,0,0.03,Ada tapi Belum Disahkan,Sudah,149,92.82,7.18,KotaPasuruan,TPA_KotaPasuruan,TPA Kota Pasuruan,MetodeLahanUrugTerkendali
+247,Aceh,Kabupaten Aceh Besar,Open Dumping,7,3,0.10,0,0,0.00,Tidak Ada,Sudah,149,1.90,98.10,KabupatenAcehBesar,TPA_KabupatenAcehBesar,TPA Kabupaten Aceh Besar,MetodePenimbunanTerbuka
+248,Papua Pegunungan,Kabupaten Yahukimo,,,,0.00,,,0.00,Tidak Ada,Belum,149,0.00,100.00,KabupatenYahukimo,,,
+249,Sulawesi Barat,Kabupaten Mamuju,Open Dumping,23,0,0.03,1,0,0.03,Tidak Ada,Sudah,149,5.15,94.85,KabupatenMamuju,TPA_KabupatenMamuju,TPA Kabupaten Mamuju,MetodePenimbunanTerbuka
+250,Riau,Kabupaten Kuantan Singingi,Controlled Landfill,1,1,0.10,1,0,0.04,Ada tapi Belum Disahkan,Sudah,146,25.34,74.66,KabupatenKuantanSingingi,TPA_KabupatenKuantanSingingi,TPA Kabupaten Kuantan Singingi,MetodeLahanUrugTerkendali
+251,Kalimantan Selatan,Kabupaten Tanah Laut,Controlled Landfill,15,0,0.05,1,1,0.00,Ada tapi Belum Disahkan,Sudah,146,28.56,71.44,KabupatenTanahLaut,TPA_KabupatenTanahLaut,TPA Kabupaten Tanah Laut,MetodeLahanUrugTerkendali
+252,Sulawesi Selatan,Kabupaten Pangkajene Kepulauan,Controlled Landfill,7,5,0.02,1,0,0.01,Tidak Ada,Sudah,145,52.74,47.26,KabupatenPangkajeneKepulauan,TPA_KabupatenPangkajeneKepulauan,TPA Kabupaten Pangkajene Kepulauan,MetodeLahanUrugTerkendali
+253,Bengkulu,Kabupaten Rejang Lebong,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,144,0.42,99.58,KabupatenRejangLebong,TPA_KabupatenRejangLebong,TPA Kabupaten Rejang Lebong,MetodePenimbunanTerbuka
+254,Gorontalo,Kota Gorontalo,Controlled Landfill,2,1,1.71,0,1,0.00,Tidak Ada,Sudah,143,66.04,33.96,KotaGorontalo,TPA_KotaGorontalo,TPA Kota Gorontalo,MetodeLahanUrugTerkendali
+255,Jambi,Kabupaten Tebo,Controlled Landfill,3,1,6.00,0,0,0.00,Tidak Ada,Sudah,143,32.82,67.18,KabupatenTebo,TPA_KabupatenTebo,TPA Kabupaten Tebo,MetodeLahanUrugTerkendali
+256,Kalimantan Tengah,Kabupaten Kotawaringin Barat,Controlled Landfill,19,2,0.62,2,0,6.20,Ada tapi Belum Disahkan,Sudah,141,69.67,30.33,KabupatenKotawaringinBarat,TPA_KabupatenKotawaringinBarat,TPA Kabupaten Kotawaringin Barat,MetodeLahanUrugTerkendali
+257,Nusa Tenggara Timur,Kabupaten Sikka,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,139,23.14,76.86,KabupatenSikka,TPA_KabupatenSikka,TPA Kabupaten Sikka,MetodePenimbunanTerbuka
+258,Kepulauan Bangka Belitung,Kabupaten Bangka,Open Dumping,6,0,0.05,1,0,0.07,Tidak Ada,Sudah,139,7.12,92.88,KabupatenBangka,TPA_KabupatenBangka,TPA Kabupaten Bangka,MetodePenimbunanTerbuka
+259,Kalimantan Selatan,Kabupaten Tabalong,Controlled Landfill,14,0,3.15,1,0,3.75,Belum ada informasi,Sudah,139,66.31,33.69,KabupatenTabalong,TPA_KabupatenTabalong,TPA Kabupaten Tabalong,MetodeLahanUrugTerkendali
+260,Sulawesi Tengah,Kabupaten Sigi,Controlled Landfill,5,0,1.50,1,0,5.00,Tidak Ada,Sudah,139,31.41,68.59,KabupatenSigi,TPA_KabupatenSigi,TPA Kabupaten Sigi,MetodeLahanUrugTerkendali
+261,Sulawesi Selatan,Kabupaten Sinjai,Open Dumping,6,9,1.81,1,0,0.15,Dalam Perencanaan,Sudah,138,9.42,90.58,KabupatenSinjai,TPA_KabupatenSinjai,TPA Kabupaten Sinjai,MetodePenimbunanTerbuka
+262,Sumatera Barat,Kota Bukittinggi,Tidak memiliki TPA,3,0,0.07,1,0,0.50,Ada tapi Belum Disahkan,Sudah,136,14.11,85.89,KotaBukittinggi,,,
+263,Nusa Tenggara Timur,Kabupaten Manggarai,Open Dumping,0,0,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,136,30.61,69.39,KabupatenManggarai,TPA_KabupatenManggarai,TPA Kabupaten Manggarai,MetodePenimbunanTerbuka
+264,Kalimantan Selatan,Kabupaten Hulu Sungai Tengah,Controlled Landfill,10,9,0.34,2,0,0.69,Ada dan Sudah Disahkan,Sudah,135,52.00,48.00,KabupatenHuluSungaiTengah,TPA_KabupatenHuluSungaiTengah,TPA Kabupaten Hulu Sungai Tengah,MetodeLahanUrugTerkendali
+265,Sumatera Selatan,Kabupaten Empat Lawang,Open Dumping,0,5,0.00,0,0,0.00,Tidak Ada,Sudah,135,0.88,99.12,KabupatenEmpatLawang,TPA_KabupatenEmpatLawang,TPA Kabupaten Empat Lawang,MetodePenimbunanTerbuka
+266,Sulawesi Selatan,Kabupaten Toraja Utara,Controlled Landfill,2,137,0.20,0,0,0.00,Tidak Ada,Sudah,133,35.04,64.96,KabupatenTorajaUtara,TPA_KabupatenTorajaUtara,TPA Kabupaten Toraja Utara,MetodeLahanUrugTerkendali
+267,Sulawesi Tenggara,Kabupaten Konawe,,,,0.00,,,0.00,,Sudah,133,14.09,85.91,KabupatenKonawe,,,
+268,Sumatera Utara,Kabupaten Tapanuli Utara,Open Dumping,3,0,0.00,0,1,0.00,Tidak Ada,Sudah,132,0.05,99.95,KabupatenTapanuliUtara,TPA_KabupatenTapanuliUtara,TPA Kabupaten Tapanuli Utara,MetodePenimbunanTerbuka
+269,Sumatera Utara,Kabupaten Labuhan Batu Selatan,Open Dumping,11,1,1.10,1,0,0.90,Tidak Ada,Sudah,132,5.74,94.26,KabupatenLabuhanBatuSelatan,TPA_KabupatenLabuhanBatuSelatan,TPA Kabupaten Labuhan Batu Selatan,MetodePenimbunanTerbuka
+270,Kalimantan Selatan,Kabupaten Kota Baru,Open Dumping,3,16,0.03,1,0,0.00,Ada tapi Belum Disahkan,Sudah,132,8.35,91.65,KabupatenKotaBaru,TPA_KabupatenKotaBaru,TPA Kabupaten Kota Baru,MetodePenimbunanTerbuka
+271,Sumatera Barat,Kabupaten Tanah Datar,Controlled Landfill,15,27,1.55,1,1,4.00,Ada (Draft) tapi Belum Disahkan,Sudah,131,58.96,41.04,KabupatenTanahDatar,TPA_KabupatenTanahDatar,TPA Kabupaten Tanah Datar,MetodeLahanUrugTerkendali
+272,Sulawesi Selatan,Kabupaten Tana Toraja,Open Dumping,3,0,0.30,1,0,0.10,Tidak Ada,Sudah,129,66.11,33.89,KabupatenTanaToraja,TPA_KabupatenTanaToraja,TPA Kabupaten Tana Toraja,MetodePenimbunanTerbuka
+273,Maluku Utara,Kabupaten Halmahera Selatan,Open Dumping,0,0,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,129,1.01,98.99,KabupatenHalmaheraSelatan,TPA_KabupatenHalmaheraSelatan,TPA Kabupaten Halmahera Selatan,MetodePenimbunanTerbuka
+274,Nusa Tenggara Timur,Kabupaten Sumba Barat Daya,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,129,32.49,67.51,KabupatenSumbaBaratDaya,TPA_KabupatenSumbaBaratDaya,TPA Kabupaten Sumba Barat Daya,MetodePenimbunanTerbuka
+275,Sulawesi Utara,Kota Bitung,Open Dumping,4,10,0.02,1,0,0.04,Belum ada informasi,Sudah,129,4.94,95.06,KotaBitung,TPA_KotaBitung,TPA Kota Bitung,MetodePenimbunanTerbuka
+276,Sulawesi Utara,Kabupaten Bolaang Mongondow,Open Dumping,1,2,0.80,0,3,0.00,Tidak Sesuai,Sudah,129,0.89,99.11,KabupatenBolaangMongondow,TPA_KabupatenBolaangMongondow,TPA Kabupaten Bolaang Mongondow,MetodePenimbunanTerbuka
+277,Sulawesi Utara,Kabupaten Bolaang Mongondow Timur,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,129,0.00,100.00,KabupatenBolaangMongondowTimur,,,
+278,Kalimantan Timur,Kabupaten Paser,Controlled Landfill,28,0,3.87,1,0,0.95,Ada tapi Belum Disahkan,Sudah,128,73.49,26.51,KabupatenPaser,TPA_KabupatenPaser,TPA Kabupaten Paser,MetodeLahanUrugTerkendali
+279,Sulawesi Tengah,Kabupaten Poso,,,,0.00,,,0.00,,Sudah,128,30.09,69.91,KabupatenPoso,,,
+280,Jambi,Kabupaten Kerinci,Controlled Landfill,1,0,0.80,2,0,2.90,Tidak Ada,Sudah,128,38.91,61.09,KabupatenKerinci,TPA_KabupatenKerinci,TPA Kabupaten Kerinci,MetodeLahanUrugTerkendali
+281,Sumatera Utara,Kota Tebing Tinggi,Controlled Landfill,2,0,0.30,2,0,1.30,Ada tapi Tidak Lengkap,Sudah,128,96.91,3.09,KotaTebingTinggi,TPA_KotaTebingTinggi,TPA Kota Tebing Tinggi,MetodeLahanUrugTerkendali
+282,Sumatera Barat,Kabupaten Pasaman,Open Dumping,6,1,0.36,2,0,5.85,Tidak Ada,Sudah,127,21.93,78.07,KabupatenPasaman,TPA_KabupatenPasaman,TPA Kabupaten Pasaman,MetodePenimbunanTerbuka
+283,Jambi,Kabupaten Batang Hari,Controlled Landfill,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,127,0.00,100.00,KabupatenBatangHari,TPA_KabupatenBatangHari,TPA Kabupaten Batang Hari,MetodeLahanUrugTerkendali
+284,Lampung,Kabupaten Lampung Barat,Controlled Landfill,0,0,0.00,1,0,0.02,Belum ada informasi,Sudah,126,28.10,71.90,KabupatenLampungBarat,TPA_KabupatenLampungBarat,TPA Kabupaten Lampung Barat,MetodeLahanUrugTerkendali
+285,Sulawesi Tenggara,Kabupaten Kolaka,Controlled Landfill,0,0,0.00,1,0,1.00,Tidak Ada,Sudah,126,65.40,34.60,KabupatenKolaka,TPA_KabupatenKolaka,TPA Kabupaten Kolaka,MetodeLahanUrugTerkendali
+286,Aceh,Kabupaten Aceh Tamiang,Sanitary Landfill,2,3,0.00,1,0,1.50,Tidak Ada,Sudah,124,28.12,71.88,KabupatenAcehTamiang,TPA_KabupatenAcehTamiang,TPA Kabupaten Aceh Tamiang,MetodeLahanUrugSaniter
+287,Jambi,Kabupaten Sarolangun,,,,0.00,,,0.00,,Sudah,123,0.93,99.07,KabupatenSarolangun,,,
+288,Jawa Timur,Kota Probolinggo,Open Dumping,48,0,0.17,1,0,0.28,Ada (Draft) tapi Belum Disahkan,Sudah,122,22.88,77.12,KotaProbolinggo,TPA_KotaProbolinggo,TPA Kota Probolinggo,MetodePenimbunanTerbuka
+289,Jawa Timur,Kota Batu,Open Dumping,179,50,0.88,1,0,0.05,Ada tapi Belum Disahkan,Sudah,122,59.66,40.34,KotaBatu,TPA_KotaBatu,TPA Kota Batu,MetodePenimbunanTerbuka
+290,Sumatera Barat,Kabupaten Dharmasraya,,,,0.00,,,0.00,,Sudah,122,24.47,75.53,KabupatenDharmasraya,,,
+291,Sulawesi Selatan,Kabupaten Soppeng,Controlled Landfill,60,0,0.59,1,0,0.10,Ada tapi Belum Disahkan,Sudah,121,70.96,29.04,KabupatenSoppeng,TPA_KabupatenSoppeng,TPA Kabupaten Soppeng,MetodeLahanUrugTerkendali
+292,Aceh,Kabupaten Aceh Tengah,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,121,8.76,91.24,KabupatenAcehTengah,TPA_KabupatenAcehTengah,TPA Kabupaten Aceh Tengah,MetodePenimbunanTerbuka
+293,Sulawesi Utara,Kabupaten Minahasa Utara,Open Dumping,0,0,0.00,2,0,0.06,Ada tapi Belum Disahkan,Sudah,120,0.66,99.34,KabupatenMinahasaUtara,TPA_KabupatenMinahasaUtara,TPA Kabupaten Minahasa Utara,MetodePenimbunanTerbuka
+294,Kalimantan Barat,Kabupaten Bengkayang,Open Dumping,0,3,0.00,0,0,0.00,Tidak Ada,Sudah,120,0.00,100.00,KabupatenBengkayang,TPA_KabupatenBengkayang,TPA Kabupaten Bengkayang,MetodePenimbunanTerbuka
+295,Kalimantan Selatan,Kabupaten Hulu Sungai Selatan,Controlled Landfill,28,0,0.30,1,0,1.87,Ada dan Sudah Disahkan,Sudah,119,55.07,44.93,KabupatenHuluSungaiSelatan,TPA_KabupatenHuluSungaiSelatan,TPA Kabupaten Hulu Sungai Selatan,MetodeLahanUrugTerkendali
+296,Kalimantan Selatan,Kabupaten Hulu Sungai Utara,Controlled Landfill,6,213,0.00,1,0,0.04,Tidak Ada,Sudah,119,33.69,66.31,KabupatenHuluSungaiUtara,TPA_KabupatenHuluSungaiUtara,TPA Kabupaten Hulu Sungai Utara,MetodeLahanUrugTerkendali
+297,Jambi,Kabupaten Tanjung Jabung Timur,Open Dumping,1,2,0.20,0,0,0.00,Tidak Ada,Sudah,118,0.34,99.66,KabupatenTanjungJabungTimur,TPA_KabupatenTanjungJabungTimur,TPA Kabupaten Tanjung Jabung Timur,MetodePenimbunanTerbuka
+298,Lampung,Kabupaten Tulang Bawang Barat,Open Dumping,11,6,3.87,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,118,3.27,96.73,KabupatenTulangBawangBarat,TPA_KabupatenTulangBawangBarat,TPA Kabupaten Tulang Bawang Barat,MetodePenimbunanTerbuka
+299,Sulawesi Tengah,Kabupaten Toli-toli,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,118,2.03,97.97,KabupatenTolitoli,TPA_KabupatenTolitoli,TPA Kabupaten Toli-toli,MetodePenimbunanTerbuka
+300,Nusa Tenggara Timur,Kabupaten Manggarai Barat,Open Dumping,1,0,0.27,0,0,0.00,Dalam Perencanaan,Sudah,118,41.81,58.19,KabupatenManggaraiBarat,TPA_KabupatenManggaraiBarat,TPA Kabupaten Manggarai Barat,MetodePenimbunanTerbuka
+301,Nusa Tenggara Timur,Kabupaten Manggarai Timur,Controlled Landfill,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,118,59.61,40.39,KabupatenManggaraiTimur,TPA_KabupatenManggaraiTimur,TPA Kabupaten Manggarai Timur,MetodeLahanUrugTerkendali
+302,Papua Tengah,Kabupaten Puncak Jaya,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,118,0.00,100.00,KabupatenPuncakJaya,,,
+303,Nusa Tenggara Timur,Kabupaten Flores Timur,Open Dumping,1,0,2.96,0,0,0.00,Tidak Ada,Sudah,117,36.74,63.26,KabupatenFloresTimur,TPA_KabupatenFloresTimur,TPA Kabupaten Flores Timur,MetodePenimbunanTerbuka
+304,Kepulauan Bangka Belitung,Kabupaten Bangka Tengah,Open Dumping,8,0,0.04,0,0,0.00,Tidak Ada,Sudah,116,18.60,81.40,KabupatenBangkaTengah,TPA_KabupatenBangkaTengah,TPA Kabupaten Bangka Tengah,MetodePenimbunanTerbuka
+305,Aceh,Kabupaten Aceh Tenggara,Open Dumping,0,0,0.00,0,1,0.00,Ada tapi Belum Disahkan,Sudah,116,28.36,71.64,KabupatenAcehTenggara,TPA_KabupatenAcehTenggara,TPA Kabupaten Aceh Tenggara,MetodePenimbunanTerbuka
+306,Jawa Tengah,Kota Salatiga,Open Dumping,119,0,5.03,1,0,0.38,Ada tapi Belum Disahkan,Sudah,115,30.78,69.22,KotaSalatiga,TPA_KotaSalatiga,TPA Kota Salatiga,MetodePenimbunanTerbuka
+307,Sulawesi Tenggara,Kabupaten Muna,Open Dumping,1,1,0.03,1,0,0.50,Belum ada informasi,Sudah,114,3.80,96.20,KabupatenMuna,TPA_KabupatenMuna,TPA Kabupaten Muna,MetodePenimbunanTerbuka
+308,Bali,Kabupaten Bangli,Open Dumping,198,15,4.87,1,0,4.01,Ada (Draft) tapi Belum Disahkan,Sudah,114,27.45,72.55,KabupatenBangli,TPA_KabupatenBangli,TPA Kabupaten Bangli,MetodePenimbunanTerbuka
+309,Nusa Tenggara Timur,Kabupaten Ende,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,114,42.98,57.02,KabupatenEnde,TPA_KabupatenEnde,TPA Kabupaten Ende,MetodePenimbunanTerbuka
+310,Papua Pegunungan,Kabupaten Jayawijaya,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,113,0.00,100.00,KabupatenJayawijaya,TPA_KabupatenJayawijaya,TPA Kabupaten Jayawijaya,MetodePenimbunanTerbuka
+311,Nusa Tenggara Barat,Kabupaten Dompu,Open Dumping,46,0,0.13,2,1,1.17,Tidak Ada,Sudah,113,1.15,98.85,KabupatenDompu,TPA_KabupatenDompu,TPA Kabupaten Dompu,MetodePenimbunanTerbuka
+312,Bali,Kabupaten Klungkung,Open Dumping,29,0,0.22,4,0,2.06,Ada tapi Belum Disahkan,Sudah,112,58.13,41.87,KabupatenKlungkung,TPA_KabupatenKlungkung,TPA Kabupaten Klungkung,MetodePenimbunanTerbuka
+313,Lampung,Kota Metro,Open Dumping,23,0,0.97,1,0,0.77,Tidak Ada,Sudah,112,11.98,88.02,KotaMetro,TPA_KotaMetro,TPA Kota Metro,MetodePenimbunanTerbuka
+314,Jawa Timur,Kota Madiun,Open Dumping,30,2,0.23,1,0,0.55,Ada tapi Tidak Lengkap,Sudah,111,11.21,88.79,KotaMadiun,TPA_KotaMadiun,TPA Kota Madiun,MetodePenimbunanTerbuka
+315,Nusa Tenggara Timur,Kabupaten Sumba Timur,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,111,22.33,77.67,KabupatenSumbaTimur,TPA_KabupatenSumbaTimur,TPA Kabupaten Sumba Timur,MetodePenimbunanTerbuka
+316,Kalimantan Barat,Kabupaten Kapuas Hulu,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,110,0.91,99.09,KabupatenKapuasHulu,TPA_KabupatenKapuasHulu,TPA Kabupaten Kapuas Hulu,MetodePenimbunanTerbuka
+317,Maluku,Kabupaten Seram Bagian Barat,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,109,0.98,99.02,KabupatenSeramBagianBarat,TPA_KabupatenSeramBagianBarat,TPA Kabupaten Seram Bagian Barat,MetodePenimbunanTerbuka
+318,Sulawesi Selatan,Kabupaten Bantaeng,Controlled Landfill,42,3,5.62,1,0,2.40,Tidak Ada,Sudah,109,55.63,44.37,KabupatenBantaeng,TPA_KabupatenBantaeng,TPA Kabupaten Bantaeng,MetodeLahanUrugTerkendali
+319,Sumatera Utara,Kabupaten Toba Samosir,Open Dumping,60,,0.00,2,,0.52,Tidak Ada,Sudah,108,0.48,99.52,KabupatenTobaSamosir,TPA_KabupatenTobaSamosir,TPA Kabupaten Toba Samosir,MetodePenimbunanTerbuka
+320,Bengkulu,Kabupaten Seluma,,,,0.00,,,0.00,,Sudah,108,0.47,99.53,KabupatenSeluma,,,
+321,Nusa Tenggara Timur,Kabupaten Timor Tengah Utara,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,106,49.06,50.94,KabupatenTimorTengahUtara,,,
+322,Kepulauan Bangka Belitung,Kota Pangkal Pinang,Open Dumping,2,3,0.01,1,0,0.03,Ada dan Sudah Disahkan,Sudah,106,4.94,95.06,KotaPangkalPinang,TPA_KotaPangkalPinang,TPA Kota Pangkal Pinang,MetodePenimbunanTerbuka
+323,Maluku Utara,Kota Ternate,Open Dumping,2,0,0.20,2,0,0.13,Ada dan Sudah Disahkan,Sudah,105,5.74,94.26,KotaTernate,TPA_KotaTernate,TPA Kota Ternate,MetodePenimbunanTerbuka
+324,Nusa Tenggara Barat,Kabupaten Lombok Utara,Open Dumping,2,0,0.20,0,1,0.00,Tidak Ada,Sudah,105,12.85,87.15,KabupatenLombokUtara,TPA_KabupatenLombokUtara,TPA Kabupaten Lombok Utara,MetodePenimbunanTerbuka
+325,Aceh,Kabupaten Aceh Barat,Controlled Landfill,1,0,0.05,1,0,0.01,Tidak Ada,Sudah,105,63.16,36.84,KabupatenAcehBarat,TPA_KabupatenAcehBarat,TPA Kabupaten Aceh Barat,MetodeLahanUrugTerkendali
+326,Papua Barat,Kabupaten Manokwari,,,,0.00,,,0.00,Tidak Ada,Belum,104,0.00,100.00,KabupatenManokwari,,,
+327,Sumatera Utara,Kabupaten Humbang Hasundutan,Controlled Landfill,1,0,0.03,0,0,0.00,Tidak Ada,Sudah,104,37.89,62.11,KabupatenHumbangHasundutan,TPA_KabupatenHumbangHasundutan,TPA Kabupaten Humbang Hasundutan,MetodeLahanUrugTerkendali
+328,Maluku Utara,Kabupaten Halmahera Utara,Open Dumping,0,0,0.00,1,0,0.30,Tidak Ada,Sudah,103,14.34,85.66,KabupatenHalmaheraUtara,TPA_KabupatenHalmaheraUtara,TPA Kabupaten Halmahera Utara,MetodePenimbunanTerbuka
+329,Papua Selatan,Kabupaten Merauke,,1,2,0.07,0,0,0.00,Tidak Ada,Sudah,102,9.26,90.74,KabupatenMerauke,,,
+330,Aceh,Kota Lhokseumawe,Open Dumping,0,0,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,102,12.45,87.55,KotaLhokseumawe,TPA_KotaLhokseumawe,TPA Kota Lhokseumawe,MetodePenimbunanTerbuka
+331,Papua,Kabupaten Jayapura,Open Dumping,0,0,0.00,1,0,4.93,Tidak Ada,Sudah,102,4.84,95.16,KabupatenJayapura,TPA_KabupatenJayapura,TPA Kabupaten Jayapura,MetodePenimbunanTerbuka
+332,Sumatera Selatan,Kota Prabumulih,Open Dumping,34,4,0.60,1,0,0.25,Tidak Ada,Sudah,102,21.86,78.14,KotaPrabumulih,TPA_KotaPrabumulih,TPA Kota Prabumulih,MetodePenimbunanTerbuka
+333,Sumatera Barat,Kabupaten Sijunjung,Open Dumping,53,2,2.18,1,0,0.60,Ada tapi Belum Disahkan,Sudah,101,47.98,52.02,KabupatenSijunjung,TPA_KabupatenSijunjung,TPA Kabupaten Sijunjung,MetodePenimbunanTerbuka
+334,Kalimantan Timur,Kabupaten Penajam Paser Utara,Controlled Landfill,92,0,0.12,1,0,0.17,Ada tapi Belum Disahkan,Sudah,101,69.55,30.45,KabupatenPenajamPaserUtara,TPA_KabupatenPenajamPaserUtara,TPA Kabupaten Penajam Paser Utara,MetodeLahanUrugTerkendali
+335,Bengkulu,Kabupaten Mukomuko,Open Dumping,0,0,0.00,0,0,0.00,Belum ada informasi,Sudah,101,0.05,99.95,KabupatenMukomuko,TPA_KabupatenMukomuko,TPA Kabupaten Mukomuko,MetodePenimbunanTerbuka
+336,Kalimantan Selatan,Kabupaten Barito Kuala,Open Dumping,76,15,0.05,1,1,1.13,Belum ada informasi,Sudah,100,30.24,69.76,KabupatenBaritoKuala,TPA_KabupatenBaritoKuala,TPA Kabupaten Barito Kuala,MetodePenimbunanTerbuka
+337,Jawa Timur,Kota Mojokerto,Open Dumping,82,103,0.13,1,0,0.17,Ada dan Sudah Disahkan,Sudah,99,13.17,86.83,KotaMojokerto,TPA_KotaMojokerto,TPA Kota Mojokerto,MetodePenimbunanTerbuka
+338,Kepulauan Bangka Belitung,Kabupaten Belitung,Open Dumping,4,2,0.08,1,0,0.04,Ada tapi Belum Disahkan,Sudah,99,0.89,99.11,KabupatenBelitung,TPA_KabupatenBelitung,TPA Kabupaten Belitung,MetodePenimbunanTerbuka
+339,Papua Pegunungan,Kabupaten Tolikara,,,,0.00,,,0.00,Tidak Ada,Belum,99,0.00,100.00,KabupatenTolikara,,,
+340,Sumatera Barat,Kota Payakumbuh,,,,0.00,,,0.00,,Sudah,98,20.77,79.23,KotaPayakumbuh,,,
+341,Sulawesi Utara,Kabupaten Minahasa Selatan,Open Dumping,3,4,0.07,1,0,0.40,Tidak Ada,Sudah,98,3.06,96.94,KabupatenMinahasaSelatan,TPA_KabupatenMinahasaSelatan,TPA Kabupaten Minahasa Selatan,MetodePenimbunanTerbuka
+342,Lampung,Kabupaten Mesuji,Open Dumping,0,0,0.00,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,98,0.86,99.14,KabupatenMesuji,TPA_KabupatenMesuji,TPA Kabupaten Mesuji,MetodePenimbunanTerbuka
+343,Kalimantan Barat,Kabupaten Melawi,Open Dumping,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,97,5.78,94.22,KabupatenMelawi,TPA_KabupatenMelawi,TPA Kabupaten Melawi,MetodePenimbunanTerbuka
+344,Kalimantan Barat,Kota Singkawang,Open Dumping,2,0,0.00,1,0,0.39,Tidak Ada,Sudah,97,11.87,88.13,KotaSingkawang,TPA_KotaSingkawang,TPA Kota Singkawang,MetodePenimbunanTerbuka
+345,Aceh,Kabupaten Aceh Selatan,Open Dumping,0,0,0.00,2,1,0.53,Tidak Ada,Sudah,97,0.55,99.45,KabupatenAcehSelatan,TPA_KabupatenAcehSelatan,TPA Kabupaten Aceh Selatan,MetodePenimbunanTerbuka
+346,Sumatera Utara,Kota Gunungsitoli,Open Dumping,1,0,0.00,0,0,0.00,Tidak Ada,Sudah,97,0.05,99.95,KotaGunungsitoli,TPA_KotaGunungsitoli,TPA Kota Gunungsitoli,MetodePenimbunanTerbuka
+347,Sulawesi Barat,Kabupaten Majene,Open Dumping,4,4,0.01,1,0,0.00,Dalam Perencanaan,Sudah,96,1.04,98.96,KabupatenMajene,TPA_KabupatenMajene,TPA Kabupaten Majene,MetodePenimbunanTerbuka
+348,Sumatera Utara,Kota Tanjung Balai,Open Dumping,2,2,0.02,0,1,0.00,Dalam Perencanaan,Sudah,94,3.81,96.19,KotaTanjungBalai,TPA_KotaTanjungBalai,TPA Kota Tanjung Balai,MetodePenimbunanTerbuka
+349,Nusa Tenggara Timur,Kabupaten Belu,Open Dumping,1,0,0.34,0,0,0.00,Tidak Ada,Sudah,93,31.80,68.20,KabupatenBelu,TPA_KabupatenBelu,TPA Kabupaten Belu,MetodePenimbunanTerbuka
+350,Nusa Tenggara Timur,Kabupaten Alor,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,93,25.17,74.83,KabupatenAlor,TPA_KabupatenAlor,TPA Kabupaten Alor,MetodePenimbunanTerbuka
+351,Kalimantan Timur,Kabupaten Kutai Barat,Open Dumping,6,0,0.03,1,0,0.59,Ada dan Sudah Disahkan,Sudah,93,1.87,98.13,KabupatenKutaiBarat,TPA_KabupatenKutaiBarat,TPA Kabupaten Kutai Barat,MetodePenimbunanTerbuka
+352,Sulawesi Selatan,Kabupaten Enrekang,Controlled Landfill,2,7,1.10,1,0,0.10,Belum ada informasi,Sudah,93,43.48,56.52,KabupatenEnrekang,TPA_KabupatenEnrekang,TPA Kabupaten Enrekang,MetodeLahanUrugTerkendali
+353,Aceh,Kota Langsa,Controlled Landfill,50,0,0.05,1,0,0.05,Ada (Draft) tapi Belum Disahkan,Sudah,92,63.65,36.35,KotaLangsa,TPA_KotaLangsa,TPA Kota Langsa,MetodeLahanUrugTerkendali
+354,Sulawesi Selatan,Kota Palopo,Open Dumping,33,2,0.08,1,0,0.01,Tidak Ada,Sudah,91,5.69,94.31,KotaPalopo,TPA_KotaPalopo,TPA Kota Palopo,MetodePenimbunanTerbuka
+355,Kalimantan Barat,Kabupaten Sekadau,Open Dumping,0,0,0.00,0,0,0.00,Belum ada informasi,Sudah,90,1.05,98.95,KabupatenSekadau,TPA_KabupatenSekadau,TPA Kabupaten Sekadau,MetodePenimbunanTerbuka
+356,Kalimantan Utara,Kabupaten Bulungan,Controlled Landfill,0,5,0.00,1,0,0.01,Ada (Draft) tapi Belum Disahkan,Sudah,88,52.30,47.70,KabupatenBulungan,TPA_KabupatenBulungan,TPA Kabupaten Bulungan,MetodeLahanUrugTerkendali
+357,Kalimantan Tengah,Kabupaten Seruyan,Open Dumping,1,0,0.01,0,0,0.00,Tidak Ada,Sudah,87,0.07,99.93,KabupatenSeruyan,TPA_KabupatenSeruyan,TPA Kabupaten Seruyan,MetodePenimbunanTerbuka
+358,Bengkulu,Kabupaten Bengkulu Selatan,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,87,0.00,100.00,KabupatenBengkuluSelatan,TPA_KabupatenBengkuluSelatan,TPA Kabupaten Bengkulu Selatan,MetodePenimbunanTerbuka
+359,Sulawesi Tengah,Kabupaten Morowali,Controlled Landfill,21,0,0.16,2,0,0.96,Tidak Ada,Sudah,87,89.72,10.28,KabupatenMorowali,TPA_KabupatenMorowali,TPA Kabupaten Morowali,MetodeLahanUrugTerkendali
+360,Kepulauan Bangka Belitung,Kabupaten Bangka Selatan,Controlled Landfill,3,8,0.01,1,0,0.02,Ada tapi Belum Disahkan,Sudah,86,65.79,34.21,KabupatenBangkaSelatan,TPA_KabupatenBangkaSelatan,TPA Kabupaten Bangka Selatan,MetodeLahanUrugTerkendali
+361,Sulawesi Tengah,Kabupaten Tojo Una-una,Controlled Landfill,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,86,11.88,88.12,KabupatenTojoUnauna,TPA_KabupatenTojoUnauna,TPA Kabupaten Tojo Una-una,MetodeLahanUrugTerkendali
+362,Riau,Kabupaten Kepulauan Meranti,Open Dumping,1,3,0.00,,,0.00,Tidak Ada,Belum,85,1.74,98.26,KabupatenKepulauanMeranti,TPA_KabupatenKepulauanMeranti,TPA Kabupaten Kepulauan Meranti,MetodePenimbunanTerbuka
+363,Kepulauan Bangka Belitung,Kabupaten Bangka Barat,Open Dumping,4,0,0.24,1,0,0.15,Tidak Ada,Sudah,85,0.63,99.37,KabupatenBangkaBarat,TPA_KabupatenBangkaBarat,TPA Kabupaten Bangka Barat,MetodePenimbunanTerbuka
+364,Jawa Tengah,Kota Magelang,Open Dumping,88,0,0.38,1,0,2.23,Ada tapi Belum Disahkan,Sudah,85,7.02,92.98,KotaMagelang,TPA_KotaMagelang,TPA Kota Magelang,MetodePenimbunanTerbuka
+365,Sulawesi Tenggara,Kabupaten Bombana,Controlled Landfill,0,7,0.00,0,2,0.00,Tidak Ada,Sudah,84,25.35,74.65,KabupatenBombana,TPA_KabupatenBombana,TPA Kabupaten Bombana,MetodeLahanUrugTerkendali
+366,Jawa Barat,Kota Banjar,Controlled Landfill,34,0,0.07,1,0,0.03,Ada tapi Belum Disahkan,Sudah,84,89.37,10.63,KotaBanjar,TPA_KotaBanjar,TPA Kota Banjar,MetodeLahanUrugTerkendali
+367,Sumatera Selatan,Kabupaten Penukal Abab Lematang Ilir,Open Dumping,0,0,0.00,1,1,1.08,Tidak Ada,Sudah,84,4.17,95.83,KabupatenPenukalAbabLematangIlir,TPA_KabupatenPenukalAbabLematangIlir,TPA Kabupaten Penukal Abab Lematang Ilir,MetodePenimbunanTerbuka
+368,Sulawesi Barat,Kabupaten Mamasa,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,84,0.29,99.71,KabupatenMamasa,TPA_KabupatenMamasa,TPA Kabupaten Mamasa,MetodePenimbunanTerbuka
+369,Papua Pegunungan,Kabupaten Lanny Jaya,Controlled Landfill,39,0,15.00,4,0,18.50,Ada dan Sudah Disahkan,Belum,83,90.28,9.72,KabupatenLannyJaya,TPA_KabupatenLannyJaya,TPA Kabupaten Lanny Jaya,MetodeLahanUrugTerkendali
+370,Nusa Tenggara Barat,Kota Bima,Open Dumping,10,3,5.00,1,0,2.00,Tidak Ada,Sudah,83,15.14,84.86,KotaBima,TPA_KotaBima,TPA Kota Bima,MetodePenimbunanTerbuka
+371,Kalimantan Barat,Kabupaten Mempawah,Open Dumping,1,0,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,82,0.00,100.00,KabupatenMempawah,TPA_KabupatenMempawah,TPA Kabupaten Mempawah,MetodePenimbunanTerbuka
+372,Sulawesi Tenggara,Kota Baubau,Controlled Landfill,2,3,1.55,1,0,1.80,Ada (Draft) tapi Belum Disahkan,Sudah,82,98.77,1.23,KotaBaubau,TPA_KotaBaubau,TPA Kota Baubau,MetodeLahanUrugTerkendali
+373,Sulawesi Barat,Kabupaten Pasangkayu,Open Dumping,15,3,0.26,1,0,0.32,Tidak Ada,Sudah,82,20.59,79.41,KabupatenPasangkayu,TPA_KabupatenPasangkayu,TPA Kabupaten Pasangkayu,MetodePenimbunanTerbuka
+374,Sulawesi Selatan,Kota Parepare,Controlled Landfill,12,3,2.05,2,0,4.40,Ada tapi Belum Disahkan,Sudah,82,98.57,1.43,KotaParepare,TPA_KotaParepare,TPA Kota Parepare,MetodeLahanUrugTerkendali
+375,Sumatera Selatan,Kabupaten Musi Rawas Utara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,81,1.84,98.16,KabupatenMusiRawasUtara,TPA_KabupatenMusiRawasUtara,TPA Kabupaten Musi Rawas Utara,MetodePenimbunanTerbuka
+376,Sulawesi Selatan,Kabupaten Barru,Controlled Landfill,1,5,0.01,1,0,0.85,Tidak Ada,Sudah,79,63.28,36.72,KabupatenBarru,TPA_KabupatenBarru,TPA Kabupaten Barru,MetodeLahanUrugTerkendali
+377,Sumatera Selatan,Kota Pagar Alam,Controlled Landfill,1,0,0.05,0,0,0.00,Tidak Ada,Sudah,78,62.73,37.27,KotaPagarAlam,TPA_KotaPagarAlam,TPA Kota Pagar Alam,MetodeLahanUrugTerkendali
+378,Nusa Tenggara Timur,Kabupaten Sumba Barat,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,78,16.10,83.90,KabupatenSumbaBarat,TPA_KabupatenSumbaBarat,TPA Kabupaten Sumba Barat,MetodePenimbunanTerbuka
+379,Aceh,Kabupaten Aceh Barat Daya,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,78,13.56,86.44,KabupatenAcehBaratDaya,TPA_KabupatenAcehBaratDaya,TPA Kabupaten Aceh Barat Daya,MetodePenimbunanTerbuka
+380,Jawa Timur,Kota Blitar,,,,0.00,,,0.00,,Sudah,77,97.70,2.30,KotaBlitar,,,
+381,Nusa Tenggara Timur,Kabupaten Malaka,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,77,32.00,68.00,KabupatenMalaka,TPA_KabupatenMalaka,TPA Kabupaten Malaka,MetodePenimbunanTerbuka
+382,Sulawesi Tengah,Kabupaten Buol,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,77,2.13,97.87,KabupatenBuol,TPA_KabupatenBuol,TPA Kabupaten Buol,MetodePenimbunanTerbuka
+383,Kalimantan Selatan,Kabupaten Tapin,Open Dumping,9,1,0.00,1,0,0.02,Belum ada informasi,Sudah,76,3.77,96.23,KabupatenTapin,TPA_KabupatenTapin,TPA Kabupaten Tapin,MetodePenimbunanTerbuka
+384,Gorontalo,Kabupaten Boalemo,Open Dumping,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,76,0.00,100.00,KabupatenBoalemo,TPA_KabupatenBoalemo,TPA Kabupaten Boalemo,MetodePenimbunanTerbuka
+385,Sulawesi Tengah,Kabupaten Morowali Utara,Tidak memiliki TPA,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,75,0.39,99.61,KabupatenMorowaliUtara,,,
+386,Kalimantan Tengah,Kabupaten Barito Timur,Open Dumping,1,0,0.50,0,0,0.00,Tidak Ada,Sudah,73,2.33,97.67,KabupatenBaritoTimur,TPA_KabupatenBaritoTimur,TPA Kabupaten Barito Timur,MetodePenimbunanTerbuka
+387,Aceh,Kabupaten Nagan Raya,Controlled Landfill,2,0,0.03,1,0,0.03,Tidak Ada,Sudah,72,73.23,26.77,KabupatenNaganRaya,TPA_KabupatenNaganRaya,TPA Kabupaten Nagan Raya,MetodeLahanUrugTerkendali
+388,Kalimantan Tengah,Kabupaten Pulang Pisau,Open Dumping,2,0,0.60,0,1,0.00,Tidak Ada,Sudah,72,0.90,99.10,KabupatenPulangPisau,TPA_KabupatenPulangPisau,TPA Kabupaten Pulang Pisau,MetodePenimbunanTerbuka
+389,Papua Tengah,Kabupaten Intan Jaya,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,72,0.00,100.00,KabupatenIntanJaya,,,
+390,Sulawesi Tenggara,Kabupaten Kolaka Utara,Controlled Landfill,1,0,0.00,1,0,0.42,Tidak Ada,Sudah,72,22.17,77.83,KabupatenKolakaUtara,TPA_KabupatenKolakaUtara,TPA Kabupaten Kolaka Utara,MetodeLahanUrugTerkendali
+391,Sulawesi Barat,Kabupaten Mamuju Tengah,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,72,27.71,72.29,KabupatenMamujuTengah,TPA_KabupatenMamujuTengah,TPA Kabupaten Mamuju Tengah,MetodePenimbunanTerbuka
+392,Sulawesi Selatan,Kabupaten Kepulauan Selayar,Open Dumping,0,2,0.00,1,0,0.02,Tidak Ada,Sudah,72,1.45,98.55,KabupatenKepulauanSelayar,TPA_KabupatenKepulauanSelayar,TPA Kabupaten Kepulauan Selayar,MetodePenimbunanTerbuka
+393,Papua Tengah,Kabupaten Nabire,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,71,2.25,97.75,KabupatenNabire,TPA_KabupatenNabire,TPA Kabupaten Nabire,MetodePenimbunanTerbuka
+394,Maluku,Kabupaten Buru,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,71,8.15,91.85,KabupatenBuru,TPA_KabupatenBuru,TPA Kabupaten Buru,MetodePenimbunanTerbuka
+395,Maluku,Kabupaten Seram Bagian Timur,Open Dumping,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,70,0.00,100.00,KabupatenSeramBagianTimur,TPA_KabupatenSeramBagianTimur,TPA Kabupaten Seram Bagian Timur,MetodePenimbunanTerbuka
+396,Maluku Utara,Kabupaten Halmahera Barat,Open Dumping,0,0,0.00,1,0,0.00,Tidak Ada,Sudah,70,1.24,98.76,KabupatenHalmaheraBarat,TPA_KabupatenHalmaheraBarat,TPA Kabupaten Halmahera Barat,MetodePenimbunanTerbuka
+397,Nusa Tenggara Timur,Kabupaten Ngada,Controlled Landfill,1,0,0.50,1,0,0.69,Tidak Ada,Sudah,70,68.35,31.65,KabupatenNgada,TPA_KabupatenNgada,TPA Kabupaten Ngada,MetodeLahanUrugTerkendali
+398,Kalimantan Selatan,Kabupaten Balangan,Controlled Landfill,45,39,0.62,1,0,0.00,Tidak Ada,Sudah,69,66.68,33.32,KabupatenBalangan,TPA_KabupatenBalangan,TPA Kabupaten Balangan,MetodeLahanUrugTerkendali
+399,Lampung,Kabupaten Pesisir Barat,Open Dumping,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,69,0.40,99.60,KabupatenPesisirBarat,TPA_KabupatenPesisirBarat,TPA Kabupaten Pesisir Barat,MetodePenimbunanTerbuka
+400,Aceh,Kabupaten Bener Meriah,Open Dumping,1,2,0.01,1,0,3.00,Tidak Ada,Sudah,69,13.82,86.18,KabupatenBenerMeriah,TPA_KabupatenBenerMeriah,TPA Kabupaten Bener Meriah,MetodePenimbunanTerbuka
+401,Kalimantan Tengah,Kabupaten Barito Selatan,Open Dumping,2,0,0.01,1,0,0.02,Tidak Ada,Sudah,68,1.89,98.11,KabupatenBaritoSelatan,TPA_KabupatenBaritoSelatan,TPA Kabupaten Barito Selatan,MetodePenimbunanTerbuka
+402,Kalimantan Tengah,Kabupaten Katingan,Open Dumping,2,0,0.43,1,0,0.00,Tidak Ada,Sudah,68,1.31,98.69,KabupatenKatingan,TPA_KabupatenKatingan,TPA Kabupaten Katingan,MetodePenimbunanTerbuka
+403,Kalimantan Barat,Kabupaten Kayong Utara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Sesuai,Sudah,68,0.00,100.00,KabupatenKayongUtara,TPA_KabupatenKayongUtara,TPA Kabupaten Kayong Utara,MetodePenimbunanTerbuka
+404,Gorontalo,Kabupaten Gorontalo Utara,Open Dumping,0,2,0.00,0,0,0.00,Tidak Ada,Sudah,67,0.00,100.00,KabupatenGorontaloUtara,TPA_KabupatenGorontaloUtara,TPA Kabupaten Gorontalo Utara,MetodePenimbunanTerbuka
+405,Kalimantan Tengah,Kabupaten Gunung Mas,Open Dumping,0,2,0.00,0,0,0.00,Tidak Ada,Sudah,67,0.00,100.00,KabupatenGunungMas,TPA_KabupatenGunungMas,TPA Kabupaten Gunung Mas,MetodePenimbunanTerbuka
+406,Sumatera Barat,Kabupaten Solok Selatan,Open Dumping,2,0,0.30,0,0,0.00,Ada tapi File Belum Terlampir,Sudah,67,27.70,72.30,KabupatenSolokSelatan,TPA_KabupatenSolokSelatan,TPA Kabupaten Solok Selatan,MetodePenimbunanTerbuka
+407,Nusa Tenggara Timur,Kabupaten Nagekeo,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,66,58.78,41.22,KabupatenNagekeo,,,
+408,Aceh,Kabupaten Pidie Jaya,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,66,1.51,98.49,KabupatenPidieJaya,TPA_KabupatenPidieJaya,TPA Kabupaten Pidie Jaya,MetodePenimbunanTerbuka
+409,Kalimantan Tengah,Kabupaten Barito Utara,Open Dumping,2,0,0.05,1,0,0.08,Tidak Ada,Sudah,65,1.68,98.32,KabupatenBaritoUtara,TPA_KabupatenBaritoUtara,TPA Kabupaten Barito Utara,MetodePenimbunanTerbuka
+410,Sulawesi Utara,Kota Kotamobagu,Open Dumping,1,8,0.00,1,0,0.95,Belum ada informasi,Sudah,65,5.05,94.95,KotaKotamobagu,TPA_KotaKotamobagu,TPA Kota Kotamobagu,MetodePenimbunanTerbuka
+411,Maluku,Kabupaten Tanimbar,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,65,0.12,99.88,KabupatenTanimbar,TPA_KabupatenTanimbar,TPA Kabupaten Tanimbar,MetodePenimbunanTerbuka
+412,Sulawesi Tenggara,Kabupaten Kolaka Timur,Controlled Landfill,0,0,0.00,0,0,0.00,Ada tapi File Belum Terlampir,Sudah,65,9.26,90.74,KabupatenKolakaTimur,TPA_KabupatenKolakaTimur,TPA Kabupaten Kolaka Timur,MetodeLahanUrugTerkendali
+413,Maluku,Kabupaten Maluku Tenggara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,65,0.77,99.23,KabupatenMalukuTenggara,TPA_KabupatenMalukuTenggara,TPA Kabupaten Maluku Tenggara,MetodePenimbunanTerbuka
+414,Nusa Tenggara Barat,Kabupaten Sumbawa Barat,Open Dumping,2,8,0.25,0,0,0.00,Dalam Perencanaan,Sudah,64,12.15,87.85,KabupatenSumbawaBarat,TPA_KabupatenSumbawaBarat,TPA Kabupaten Sumbawa Barat,MetodePenimbunanTerbuka
+415,Gorontalo,Kabupaten Pohuwato,Controlled Landfill,7,2,0.07,1,0,0.45,Tidak Ada,Sudah,64,46.17,53.83,KabupatenPohuwato,TPA_KabupatenPohuwato,TPA Kabupaten Pohuwato,MetodeLahanUrugTerkendali
+416,Sumatera Utara,Kabupaten Nias Utara,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,63,0.00,100.00,KabupatenNiasUtara,,,
+417,Papua Tengah,Kabupaten Dogiyai,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,63,0.00,100.00,KabupatenDogiyai,,,
+418,Bengkulu,Kabupaten Kepahiang,Open Dumping,1,0,0.04,0,0,0.00,Tidak Ada,Sudah,62,1.29,98.71,KabupatenKepahiang,TPA_KabupatenKepahiang,TPA Kabupaten Kepahiang,MetodePenimbunanTerbuka
+419,Kalimantan Tengah,Kabupaten Murung Raya,Controlled Landfill,0,0,0.00,1,0,0.01,Tidak Ada,Sudah,62,21.09,78.91,KabupatenMurungRaya,TPA_KabupatenMurungRaya,TPA Kabupaten Murung Raya,MetodeLahanUrugTerkendali
+420,Bengkulu,Kabupaten Bengkulu Tengah,Tidak memiliki TPA,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,61,1.57,98.43,KabupatenBengkuluTengah,,,
+421,Papua Tengah,Kabupaten Puncak,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,61,0.00,100.00,KabupatenPuncak,,,
+422,Sulawesi Tenggara,Kabupaten Buton,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,61,0.00,100.00,KabupatenButon,TPA_KabupatenButon,TPA Kabupaten Buton,MetodePenimbunanTerbuka
+423,Maluku Utara,Kota Tidore Kepulauan,Controlled Landfill,7,29,0.04,1,0,0.07,Ada tapi Belum Disahkan,Sudah,61,51.64,48.36,KotaTidoreKepulauan,TPA_KotaTidoreKepulauan,TPA Kota Tidore Kepulauan,MetodeLahanUrugTerkendali
+424,Sulawesi Tengah,Kabupaten Banggai Kepulauan,Open Dumping,0,1,0.01,0,0,0.00,Tidak Ada,Sudah,61,0.05,99.95,KabupatenBanggaiKepulauan,TPA_KabupatenBanggaiKepulauan,TPA Kabupaten Banggai Kepulauan,MetodePenimbunanTerbuka
+425,Nusa Tenggara Timur,Kabupaten Lembata,Controlled Landfill,0,0,0.00,1,0,0.07,Tidak Ada,Sudah,61,40.18,59.82,KabupatenLembata,TPA_KabupatenLembata,TPA Kabupaten Lembata,MetodeLahanUrugTerkendali
+426,Sulawesi Tenggara,Kabupaten Buton Tengah,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,60,0.00,100.00,KabupatenButonTengah,,,
+427,Nusa Tenggara Timur,Kabupaten Rote Ndao,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,60,30.13,69.87,KabupatenRoteNdao,TPA_KabupatenRoteNdao,TPA Kabupaten Rote Ndao,MetodePenimbunanTerbuka
+428,Papua,Kabupaten Biak Numfor,Open Dumping,3,0,0.05,1,0,1.70,Tidak Ada,Sudah,60,16.16,83.84,KabupatenBiakNumfor,TPA_KabupatenBiakNumfor,TPA Kabupaten Biak Numfor,MetodePenimbunanTerbuka
+429,Kepulauan Riau,Kabupaten Bintan,Controlled Landfill,13,5,0.28,2,0,1.97,Ada (Draft) tapi Belum Disahkan,Sudah,60,82.78,17.22,KabupatenBintan,TPA_KabupatenBintan,TPA Kabupaten Bintan,MetodeLahanUrugTerkendali
+430,Sulawesi Tenggara,Kabupaten Wakatobi,Open Dumping,22,0,0.05,1,0,0.93,Belum ada informasi,Sudah,59,32.04,67.96,KabupatenWakatobi,TPA_KabupatenWakatobi,TPA Kabupaten Wakatobi,MetodePenimbunanTerbuka
+431,Sumatera Utara,Kabupaten Nias,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,59,0.59,99.41,KabupatenNias,TPA_KabupatenNias,TPA Kabupaten Nias,MetodePenimbunanTerbuka
+432,Sumatera Barat,Kota Solok,Controlled Landfill,13,0,5.09,1,0,0.08,Ada (Draft) tapi Belum Disahkan,Sudah,59,84.25,15.75,KotaSolok,TPA_KotaSolok,TPA Kota Solok,MetodeLahanUrugTerkendali
+433,Papua Selatan,Kabupaten Asmat,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,58,0.00,100.00,KabupatenAsmat,TPA_KabupatenAsmat,TPA Kabupaten Asmat,MetodePenimbunanTerbuka
+434,Sumatera Utara,Kabupaten Samosir,Controlled Landfill,1,0,0.20,0,0,0.00,Belum ada informasi,Sudah,57,87.10,12.90,KabupatenSamosir,TPA_KabupatenSamosir,TPA Kabupaten Samosir,MetodeLahanUrugTerkendali
+435,Gorontalo,Kabupaten Bone Bolango,Controlled Landfill,1,10,0.02,0,0,0.00,Tidak Ada,Sudah,57,48.65,51.35,KabupatenBoneBolango,TPA_KabupatenBoneBolango,TPA Kabupaten Bone Bolango,MetodeLahanUrugTerkendali
+436,Maluku,Kabupaten Kepulauan Aru,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,56,1.60,98.40,KabupatenKepulauanAru,TPA_KabupatenKepulauanAru,TPA Kabupaten Kepulauan Aru,MetodePenimbunanTerbuka
+437,Sulawesi Utara,Kabupaten Kepulauan Sangihe,Controlled Landfill,1,1,0.01,1,0,0.00,Tidak Ada,Sudah,56,46.19,53.81,KabupatenKepulauanSangihe,TPA_KabupatenKepulauanSangihe,TPA Kabupaten Kepulauan Sangihe,MetodeLahanUrugTerkendali
+438,Papua Selatan,Kabupaten Mappi,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,55,0.00,100.00,KabupatenMappi,,,
+439,Aceh,Kabupaten Aceh Singkil,Open Dumping,1,2,0.20,1,0,0.20,Tidak Ada,Sudah,55,4.35,95.65,KabupatenAcehSingkil,TPA_KabupatenAcehSingkil,TPA Kabupaten Aceh Singkil,MetodePenimbunanTerbuka
+440,Bengkulu,Kabupaten Kaur,,,,0.00,,1,0.00,,Sudah,53,3.94,96.06,KabupatenKaur,,,
+441,Maluku Utara,Kabupaten Halmahera Tengah,Open Dumping,3,0,0.04,1,0,0.30,Tidak Ada,Sudah,53,4.64,95.36,KabupatenHalmaheraTengah,TPA_KabupatenHalmaheraTengah,TPA Kabupaten Halmahera Tengah,MetodePenimbunanTerbuka
+442,Papua Tengah,Kabupaten Deiyai,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,53,0.00,100.00,KabupatenDeiyai,,,
+443,Kepulauan Bangka Belitung,Kabupaten Belitung Timur,Open Dumping,2,0,0.01,1,0,0.54,Ada (Draft) tapi Belum Disahkan,Sudah,53,1.08,98.92,KabupatenBelitungTimur,TPA_KabupatenBelitungTimur,TPA Kabupaten Belitung Timur,MetodePenimbunanTerbuka
+444,Aceh,Kota Subulussalam,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,53,4.17,95.83,KotaSubulussalam,TPA_KotaSubulussalam,TPA Kota Subulussalam,MetodePenimbunanTerbuka
+445,Maluku Utara,Kabupaten Kepulauan Sula,Open Dumping,0,1,0.00,0,1,0.00,Tidak Ada,Sudah,53,0.00,100.00,KabupatenKepulauanSula,TPA_KabupatenKepulauanSula,TPA Kabupaten Kepulauan Sula,MetodePenimbunanTerbuka
+446,Sulawesi Utara,Kota Tomohon,Controlled Landfill,0,7,0.00,1,1,1.00,Belum ada informasi,Sudah,52,84.34,15.66,KotaTomohon,TPA_KotaTomohon,TPA Kota Tomohon,MetodeLahanUrugTerkendali
+447,Papua Barat Daya,Kabupaten Sorong,,,,0.00,,,0.00,,Sudah,52,13.13,86.87,KabupatenSorong,,,
+448,Sulawesi Tenggara,Kabupaten Buton Selatan,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,51,0.00,100.00,KabupatenButonSelatan,TPA_KabupatenButonSelatan,TPA Kabupaten Buton Selatan,MetodePenimbunanTerbuka
+449,Sumatera Barat,Kota Padang Panjang,Controlled Landfill,5,2,0.05,1,0,0.10,Tidak Ada,Sudah,51,80.97,19.03,KotaPadangPanjang,TPA_KotaPadangPanjang,TPA Kota Padang Panjang,MetodeLahanUrugTerkendali
+450,Jambi,Kota Sungai Penuh,Open Dumping,6,0,0.18,2,0,0.10,Tidak Ada,Sudah,51,23.75,76.25,KotaSungaiPenuh,TPA_KotaSungaiPenuh,TPA Kota Sungai Penuh,MetodePenimbunanTerbuka
+451,Kepulauan Riau,Kabupaten Lingga,Controlled Landfill,1,1,0.21,1,0,4.00,Ada (Draft) tapi Belum Disahkan,Sudah,51,38.68,61.32,KabupatenLingga,TPA_KabupatenLingga,TPA Kabupaten Lingga,MetodeLahanUrugTerkendali
+452,Aceh,Kabupaten Aceh Jaya,Open Dumping,0,1,0.00,0,1,0.00,Tidak Ada,Sudah,51,1.69,98.31,KabupatenAcehJaya,TPA_KabupatenAcehJaya,TPA Kabupaten Aceh Jaya,MetodePenimbunanTerbuka
+453,Papua Tengah,Kabupaten Paniai,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,50,0.00,100.00,KabupatenPaniai,TPA_KabupatenPaniai,TPA Kabupaten Paniai,MetodePenimbunanTerbuka
+454,Maluku Utara,Kabupaten Halmahera Timur,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,50,4.68,95.32,KabupatenHalmaheraTimur,TPA_KabupatenHalmaheraTimur,TPA Kabupaten Halmahera Timur,MetodePenimbunanTerbuka
+455,Sulawesi Utara,Kabupaten Minahasa Tenggara,Controlled Landfill,1,0,0.07,0,0,0.00,Tidak Ada,Sudah,48,59.45,40.55,KabupatenMinahasaTenggara,TPA_KabupatenMinahasaTenggara,TPA Kabupaten Minahasa Tenggara,MetodeLahanUrugTerkendali
+456,Papua,Kabupaten Kepulauan Yapen,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,46,0.00,100.00,KabupatenKepulauanYapen,TPA_KabupatenKepulauanYapen,TPA Kabupaten Kepulauan Yapen,MetodePenimbunanTerbuka
+457,Bengkulu,Kabupaten Lebong,Open Dumping,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,46,0.00,100.00,KabupatenLebong,TPA_KabupatenLebong,TPA Kabupaten Lebong,MetodePenimbunanTerbuka
+458,Kalimantan Utara,Kabupaten Nunukan,Controlled Landfill,6,4,0.05,1,0,3.50,Ada tapi Belum Disahkan,Sudah,46,37.89,62.11,KabupatenNunukan,TPA_KabupatenNunukan,TPA Kabupaten Nunukan,MetodeLahanUrugTerkendali
+459,Papua Pegunungan,Kabupaten Nduga,Controlled Landfill,32,0,10.00,3,0,8.20,Ada dan Sudah Disahkan,Belum,45,90.36,9.64,KabupatenNduga,TPA_KabupatenNduga,TPA Kabupaten Nduga,MetodeLahanUrugTerkendali
+460,Kalimantan Tengah,Kabupaten Lamandau,Open Dumping,3,1,0.00,1,0,0.03,Tidak Ada,Sudah,43,1.12,98.88,KabupatenLamandau,TPA_KabupatenLamandau,TPA Kabupaten Lamandau,MetodePenimbunanTerbuka
+461,Papua Pegunungan,Kabupaten Yalimo,,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,43,0.00,100.00,KabupatenYalimo,,,
+462,Aceh,Kabupaten Gayo Lues,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,42,0.00,100.00,KabupatenGayoLues,TPA_KabupatenGayoLues,TPA Kabupaten Gayo Lues,MetodePenimbunanTerbuka
+463,Sumatera Utara,Kota Sibolga,Open Dumping,0,1,0.00,1,0,0.10,Tidak Ada,Sudah,41,0.65,99.35,KotaSibolga,TPA_KotaSibolga,TPA Kota Sibolga,MetodePenimbunanTerbuka
+464,Sumatera Barat,Kota Pariaman,Open Dumping,3,0,0.75,0,0,0.00,Dalam Perencanaan,Sudah,41,25.66,74.34,KotaPariaman,TPA_KotaPariaman,TPA Kota Pariaman,MetodePenimbunanTerbuka
+465,Sulawesi Utara,Kabupaten Kepulauan Talaud,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,40,0.00,100.00,KabupatenKepulauanTalaud,TPA_KabupatenKepulauanTalaud,TPA Kabupaten Kepulauan Talaud,MetodePenimbunanTerbuka
+466,Sumatera Utara,Kabupaten Nias Barat,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,39,0.25,99.75,KabupatenNiasBarat,,,
+467,Sumatera Barat,Kabupaten Kepulauan Mentawai,Tidak memiliki TPA,1,3,0.00,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,39,4.52,95.48,KabupatenKepulauanMentawai,,,
+468,Sulawesi Tenggara,Kabupaten Konawe Utara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,39,0.00,100.00,KabupatenKonaweUtara,TPA_KabupatenKonaweUtara,TPA Kabupaten Konawe Utara,MetodePenimbunanTerbuka
+469,Maluku,Kabupaten Maluku Barat Daya,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,38,0.00,100.00,KabupatenMalukuBaratDaya,,,
+470,Papua Barat,Kabupaten Fakfak,,0,0,0.00,1,0,0.12,Tidak Ada,Sudah,38,0.32,99.68,KabupatenFakfak,,,
+471,Nusa Tenggara Timur,Kabupaten Sumba Tengah,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,37,38.98,61.02,KabupatenSumbaTengah,,,
+472,Sulawesi Tenggara,Kabupaten Buton Utara,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,37,0.00,100.00,KabupatenButonUtara,TPA_KabupatenButonUtara,TPA Kabupaten Buton Utara,MetodePenimbunanTerbuka
+473,Sulawesi Tenggara,Kabupaten Muna Barat,Tidak memiliki TPA,0,1,0.00,0,0,0.00,Tidak Ada,Sudah,37,0.00,100.00,KabupatenMunaBarat,,,
+474,Maluku,Kota Tual,Open Dumping,0,0,0.00,0,0,0.00,Ada tapi Belum Disahkan,Sudah,37,0.38,99.62,KotaTual,TPA_KotaTual,TPA Kota Tual,MetodePenimbunanTerbuka
+475,Papua Barat,Kabupaten Teluk Bintuni,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,36,0.00,100.00,KabupatenTelukBintuni,,,
+476,Sulawesi Utara,Kabupaten Bolaang Mongondow Utara,Open Dumping,1,1,0.02,1,0,0.05,Tidak Ada,Sudah,34,0.44,99.56,KabupatenBolaangMongondowUtara,TPA_KabupatenBolaangMongondowUtara,TPA Kabupaten Bolaang Mongondow Utara,MetodePenimbunanTerbuka
+477,Kalimantan Utara,Kabupaten Malinau,Open Dumping,2,4,0.33,0,0,0.00,Tidak Ada,Sudah,34,0.97,99.03,KabupatenMalinau,TPA_KabupatenMalinau,TPA Kabupaten Malinau,MetodePenimbunanTerbuka
+478,Papua Pegunungan,Kabupaten Pegunungan Bintang,,,,0.00,,,0.00,Tidak Ada,Sudah,33,0.00,100.00,KabupatenPegununganBintang,,,
+479,Kepulauan Riau,Kabupaten Natuna,Open Dumping,8,1,0.00,0,0,0.00,Tidak Ada,Sudah,33,0.00,100.00,KabupatenNatuna,TPA_KabupatenNatuna,TPA Kabupaten Natuna,MetodePenimbunanTerbuka
+480,Maluku Utara,Kabupaten Pulau Taliabu,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,33,0.00,100.00,KabupatenPulauTaliabu,TPA_KabupatenPulauTaliabu,TPA Kabupaten Pulau Taliabu,MetodePenimbunanTerbuka
+481,Maluku Utara,Kabupaten Pulau Morotai,Open Dumping,0,0,0.00,0,1,0.00,Tidak Ada,Sudah,33,3.01,96.99,KabupatenPulauMorotai,TPA_KabupatenPulauMorotai,TPA Kabupaten Pulau Morotai,MetodePenimbunanTerbuka
+482,Maluku,Kabupaten Buru Selatan,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,33,0.00,100.00,KabupatenBuruSelatan,TPA_KabupatenBuruSelatan,TPA Kabupaten Buru Selatan,MetodePenimbunanTerbuka
+483,Sulawesi Tengah,Kabupaten Banggai Laut,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,31,1.94,98.06,KabupatenBanggaiLaut,TPA_KabupatenBanggaiLaut,TPA Kabupaten Banggai Laut,MetodePenimbunanTerbuka
+484,Sulawesi Utara,Kabupaten Bolaang Mongondow Selatan,Controlled Landfill,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,30,10.45,89.55,KabupatenBolaangMongondowSelatan,TPA_KabupatenBolaangMongondowSelatan,TPA Kabupaten Bolaang Mongondow Selatan,MetodeLahanUrugTerkendali
+485,DKI Jakarta,Kabupaten Kepulauan Seribu,Open Dumping,23,0,0.28,1,0,0.02,Ada dan Sudah Disahkan,Sudah,30,32.73,67.27,KabupatenKepulauanSeribu,TPA_KabupatenKepulauanSeribu,TPA Kabupaten Kepulauan Seribu,MetodePenimbunanTerbuka
+486,Papua Barat Daya,Kabupaten Raja Ampat,,12,0,2.00,0,0,0.00,Tidak Ada,Sudah,29,7.20,92.80,KabupatenRajaAmpat,,,
+487,Papua Selatan,Kabupaten Boven Digoel,,0,0,0.00,0,1,0.00,Tidak Ada,Belum,29,0.28,99.72,KabupatenBovenDigoel,,,
+488,Nusa Tenggara Timur,Kabupaten Sabu Raijua,Tidak memiliki TPA,0,6,0.00,0,0,0.00,Tidak Ada,Sudah,28,21.17,78.83,KabupatenSabuRaijua,,,
+489,Sulawesi Utara,Kabupaten Siau Tagulandang Biaro,Open Dumping,1,1,0.00,0,0,0.00,Tidak Ada,Sudah,28,0.04,99.96,KabupatenSiauTagulandangBiaro,TPA_KabupatenSiauTagulandangBiaro,TPA Kabupaten Siau Tagulandang Biaro,MetodePenimbunanTerbuka
+490,Kalimantan Tengah,Kabupaten Sukamara,Controlled Landfill,0,2,0.00,0,1,1.43,Tidak Ada,Sudah,27,69.58,30.42,KabupatenSukamara,TPA_KabupatenSukamara,TPA Kabupaten Sukamara,MetodeLahanUrugTerkendali
+491,Papua Barat,Kabupaten Kaimana,,,,0.00,,,0.00,Tidak Ada,Belum,26,0.00,100.00,KabupatenKaimana,,,
+492,Sumatera Utara,Kabupaten Pakpak Bharat,Open Dumping,1,0,0.08,0,0,0.00,Tidak Ada,Sudah,23,13.84,86.16,KabupatenPakpakBharat,TPA_KabupatenPakpakBharat,TPA Kabupaten Pakpak Bharat,MetodePenimbunanTerbuka
+493,Sulawesi Tenggara,Kabupaten Konawe Kepulauan,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,22,0.00,100.00,KabupatenKonaweKepulauan,,,
+494,Papua Barat Daya,Kabupaten Sorong Selatan,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,22,0.00,100.00,KabupatenSorongSelatan,,,
+495,Papua Pegunungan,Kabupaten Mamberamo Tengah,,,,0.00,,,0.00,Tidak Ada,Belum,21,0.00,100.00,KabupatenMamberamoTengah,,,
+496,Sumatera Barat,Kota Sawah Lunto,Controlled Landfill,8,0,0.06,2,0,1.31,Tidak Ada,Sudah,19,93.21,6.79,KotaSawahLunto,TPA_KotaSawahLunto,TPA Kota Sawah Lunto,MetodeLahanUrugTerkendali
+497,Kalimantan Timur,Kabupaten Mahakam Hulu,Tidak memiliki TPA,0,0,0.00,0,0,0.00,Ada (Draft) tapi Belum Disahkan,Sudah,19,0.00,100.00,KabupatenMahakamHulu,,,
+498,Papua Barat Daya,Kabupaten Maybrat,,,,0.00,,,0.00,Tidak Ada,Belum,19,0.00,100.00,KabupatenMaybrat,,,
+499,Aceh,Kota Sabang,Controlled Landfill,0,0,0.00,1,0,0.10,Tidak Ada,Sudah,18,97.11,2.89,KotaSabang,TPA_KotaSabang,TPA Kota Sabang,MetodeLahanUrugTerkendali
+500,Papua,Kabupaten Sarmi,,,,0.00,,,0.00,Tidak Ada,Belum,17,0.00,100.00,KabupatenSarmi,,,
+501,Papua Barat,Kabupaten Teluk Wondama,,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,16,0.00,100.00,KabupatenTelukWondama,,,
+502,Papua Barat,Kabupaten Pegunungan Arfak,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,16,0.00,100.00,KabupatenPegununganArfak,,,
+503,Papua Barat Daya,Kabupaten Tambrauw,,,,0.00,,,0.00,Tidak Ada,Belum,16,0.00,100.00,KabupatenTambrauw,,,
+504,Papua,Kabupaten Mamberamo Raya,,,,0.00,,,0.00,Tidak Ada,Belum,16,0.00,100.00,KabupatenMamberamoRaya,,,
+505,Papua Barat,Kabupaten Manokwari Selatan,,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,16,0.00,100.00,KabupatenManokwariSelatan,,,
+506,Papua,Kabupaten Waropen,,0,0,0.00,0,0,0.00,Tidak Ada,Belum,15,0.00,100.00,KabupatenWaropen,,,
+507,Kepulauan Riau,Kabupaten Kepulauan Anambas,Tidak memiliki TPA,4,0,0.15,0,0,0.00,Tidak Ada,Sudah,15,14.23,85.77,KabupatenKepulauanAnambas,,,
+508,Kalimantan Utara,Kabupaten Tana Tidung,Controlled Landfill,1,0,0.05,0,0,0.00,Tidak Ada,Sudah,12,68.53,31.47,KabupatenTanaTidung,TPA_KabupatenTanaTidung,TPA Kabupaten Tana Tidung,MetodeLahanUrugTerkendali
+509,Papua,Kabupaten Supiori,Open Dumping,0,0,0.00,0,0,0.00,Tidak Ada,Sudah,10,0.00,100.00,KabupatenSupiori,TPA_KabupatenSupiori,TPA Kabupaten Supiori,MetodePenimbunanTerbuka
+510,Aceh,Kabupaten Simeulue,,,,0.00,,,0.00,,Sudah,0,13.00,87.00,KabupatenSimeulue,,,
