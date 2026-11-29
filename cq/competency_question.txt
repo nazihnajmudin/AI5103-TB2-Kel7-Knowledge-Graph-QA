@@ -41,6 +41,31 @@ WHERE {
 | :#SampahDapatDigunakanKembali    | "sampah yang dapat digunakan kembali"@id |
 +---------------------------------+------------------------------------+
 
+CONSTRUCT {
+    ind:BotolMinuman rdf:type ?jenisSampah ;
+                     rdfs:label ?labelBotol .
+    ?jenisSampah rdfs:label ?labelJenisSampah .
+}
+
+WHERE {
+    ind:BotolMinuman rdf:type ?jenisSampah ;
+                     rdfs:label ?labelBotol .
+    ?jenisSampah rdfs:subClassOf :Sampah ;
+                 rdfs:label ?labelJenisSampah .
+}
+
+
+>> RESULT (5 row):
+
++----+-------------------------------+------------+---------------------------------------+
+| No | subject                       | predicate  | object                                |
++----+-------------------------------+------------+---------------------------------------+
+| 1  | ind:BotolMinuman              | rdf:type   | sch:Sampah                            |
+| 2  | ind:BotolMinuman              | rdfs:label | "botol minuman"@id                    |
+| 3  | sch:Sampah                    | rdfs:label | "sampah"@id                           |
+| 4  | ind:BotolMinuman              | rdf:type   | sch:SampahDapatDigunakanKembali       |
+| 5  | sch:SampahDapatDigunakanKembali | rdfs:label | "sampah yang dapat digunakan kembali"@id |
++----+-------------------------------+------------+---------------------------------------+
 
 ================================================================================
 [CQ-2]
@@ -66,6 +91,30 @@ WHERE {
 | ind:WadahSampahB3               | "SAMPAH B3"                        | "merah"                         |  
 +---------------------------------+------------------------------------+---------------------------------+
 
+CONSTRUCT {
+    :SampahB3 :ditampungDalam ?wadah .
+    ?wadah :labelWadah ?label ;
+           :warnaWadah ?warna .
+}
+
+WHERE {
+    :SampahB3 rdfs:subClassOf ?restriction .
+    ?restriction a owl:Restriction ;
+                 owl:onProperty :ditampungDalam ;
+                 owl:hasValue ?wadah .
+    ?wadah :labelWadah ?label ;
+           :warnaWadah ?warna .
+}
+
+>> RESULT (3 row):
+
++----+---------------------+--------------------+---------------------+
+| No | subject             | predicate          | object              |
++----+---------------------+--------------------+---------------------+
+| 1  | sch:SampahB3        | sch:ditampungDalam | ind:WadahSampahB3   |
+| 2  | ind:WadahSampahB3   | sch:labelWadah     | "SAMPAH B3"         |
+| 3  | ind:WadahSampahB3   | sch:warnaWadah     | "merah"             |
++----+---------------------+--------------------+---------------------+
 
 ================================================================================
 [CQ-3]
@@ -94,6 +143,30 @@ WHERE {
 | ind:SisaKain       | "sisa kain"@id   |
 +--------------------+------------------+
 
+CONSTRUCT {
+    ?sampah rdf:type :SampahDapatDidaurUlang ;
+            rdfs:label ?labelSampah .
+}
+
+WHERE {
+    ?sampah rdf:type :SampahDapatDidaurUlang ;
+            rdfs:label ?labelSampah .
+}
+
+>> RESULT (8 row):
+
++----+---------------+------------+-----------------------------+
+| No | subject       | predicate  | object                      |
++----+---------------+------------+-----------------------------+
+| 1  | ind:Kaca      | rdf:type   | sch:SampahDapatDidaurUlang  |
+| 2  | ind:Kaca      | rdfs:label | "kaca"@id                   |
+| 3  | ind:Kertas    | rdf:type   | sch:SampahDapatDidaurUlang  |
+| 4  | ind:Kertas    | rdfs:label | "kertas"@id                 |
+| 5  | ind:Plastik   | rdf:type   | sch:SampahDapatDidaurUlang  |
+| 6  | ind:Plastik   | rdfs:label | "plastik"@id                |
+| 7  | ind:SisaKain  | rdf:type   | sch:SampahDapatDidaurUlang  |
+| 8  | ind:SisaKain  | rdfs:label | "sisa kain"@id              |
++----+---------------+------------+-----------------------------+
 
 ================================================================================
 [CQ-4]
@@ -136,6 +209,44 @@ WHERE {
 | :#SampahMudahTerurai          | "sampah yang mudah terurai"@id         | "hijau"     |
 +-------------------------------+----------------------------------------+-------------+
 
+CONSTRUCT {
+    ?jenisSampah rdfs:label ?labelSampah ;
+                 :ditampungDalam ?wadah .
+    ?wadah :warnaWadah ?warna .
+}
+
+WHERE {
+    ?jenisSampah rdfs:subClassOf :Sampah ;
+                 rdfs:label ?labelSampah ;
+                 rdfs:subClassOf ?restriction .
+    ?restriction a owl:Restriction ;
+                 owl:onProperty :ditampungDalam ;
+                 owl:hasValue ?wadah .
+    ?wadah :warnaWadah ?warna .
+}
+
+
+>> RESULT (15 row):
+
++----+-------------------------------+--------------------+---------------------------------------+
+| No | subject                       | predicate          | object                                |
++----+-------------------------------+--------------------+---------------------------------------+
+| 1  | sch:SampahB3                  | rdfs:label         | "sampah B3"@id                        |
+| 2  | sch:SampahB3                  | sch:ditampungDalam | ind:WadahSampahB3                     |
+| 3  | ind:WadahSampahB3             | sch:warnaWadah     | "merah"                               |
+| 4  | sch:SampahDapatDidaurUlang    | rdfs:label         | "sampah yang dapat didaur ulang"@id   |
+| 5  | sch:SampahDapatDidaurUlang    | sch:ditampungDalam | ind:WadahSampahDaurUlang              |
+| 6  | ind:WadahSampahDaurUlang      | sch:warnaWadah     | "biru"                                |
+| 7  | sch:SampahDapatDigunakanKembali | rdfs:label       | "sampah yang dapat digunakan kembali"@id |
+| 8  | sch:SampahDapatDigunakanKembali | sch:ditampungDalam | ind:WadahSampahGunaUlang            |
+| 9  | ind:WadahSampahGunaUlang      | sch:warnaWadah     | "kuning"                              |
+| 10 | sch:SampahLainnya             | rdfs:label         | "sampah lainnya (residu)"@id          |
+| 11 | sch:SampahLainnya             | sch:ditampungDalam | ind:WadahResidu                       |
+| 12 | ind:WadahResidu               | sch:warnaWadah     | "abu-abu"                             |
+| 13 | sch:SampahMudahTerurai        | rdfs:label         | "sampah yang mudah terurai"@id        |
+| 14 | sch:SampahMudahTerurai        | sch:ditampungDalam | ind:WadahSampahOrganik                |
+| 15 | ind:WadahSampahOrganik        | sch:warnaWadah     | "hijau"                               |
++----+-------------------------------+--------------------+---------------------------------------+
 
 ================================================================================
 [CQ-5]
@@ -171,6 +282,41 @@ WHERE {
 | :#Pengomposan             | "pengomposan"@id              |
 +---------------------------+-------------------------------+
 
+CONSTRUCT {
+    ?kegiatan rdfs:subClassOf :PenangananSampah ;
+              rdfs:label ?labelKegiatan .
+}
+
+WHERE {
+    ?kegiatan rdfs:subClassOf :PenangananSampah ;
+              rdfs:label ?labelKegiatan .
+    FILTER(?kegiatan != :PenangananSampah)
+}
+
+>> RESULT (18 row):
+
++----+----------------------------+-----------------+-------------------------------+
+| No | subject                    | predicate       | object                        |
++----+----------------------------+-----------------+-------------------------------+
+| 1  | sch:Pengolahan             | rdfs:subClassOf | sch:PenangananSampah          |
+| 2  | sch:Pengolahan             | rdfs:label      | "pengolahan"@id               |
+| 3  | sch:DaurUlangEnergi        | rdfs:subClassOf | sch:PenangananSampah          |
+| 4  | sch:DaurUlangEnergi        | rdfs:label      | "daur ulang energi"@id        |
+| 5  | sch:DaurUlangMateri        | rdfs:subClassOf | sch:PenangananSampah          |
+| 6  | sch:DaurUlangMateri        | rdfs:label      | "daur ulang materi"@id        |
+| 7  | sch:Pemilahan              | rdfs:subClassOf | sch:PenangananSampah          |
+| 8  | sch:Pemilahan              | rdfs:label      | "pemilahan"@id                |
+| 9  | sch:Pemadatan              | rdfs:subClassOf | sch:PenangananSampah          |
+| 10 | sch:Pemadatan              | rdfs:label      | "pemadatan"@id                |
+| 11 | sch:PemrosesanAkhirSampah  | rdfs:subClassOf | sch:PenangananSampah          |
+| 12 | sch:PemrosesanAkhirSampah  | rdfs:label      | "pemrosesan akhir sampah"@id  |
+| 13 | sch:Pengangkutan           | rdfs:subClassOf | sch:PenangananSampah          |
+| 14 | sch:Pengangkutan           | rdfs:label      | "pengangkutan"@id             |
+| 15 | sch:Pengumpulan            | rdfs:subClassOf | sch:PenangananSampah          |
+| 16 | sch:Pengumpulan            | rdfs:label      | "pengumpulan"@id              |
+| 17 | sch:Pengomposan            | rdfs:subClassOf | sch:PenangananSampah          |
+| 18 | sch:Pengomposan            | rdfs:label      | "pengomposan"@id              |
++----+----------------------------+-----------------+-------------------------------+
 
 ================================================================================
 [CQ-6]
@@ -212,6 +358,33 @@ WHERE {
 | :#PengelolaKawasan          | "pengelola kawasan"@id         | "Pengelola kawasan permukiman, komersial, industri, khusus, fasilitas umum, sosial, dan lainnya."@id |
 +-----------------------------+--------------------------------+-------------------------------------------------------------+
 
+CONSTRUCT {
+    ?pelaku :melakukan :Pemilahan ;
+            rdfs:label ?labelPelaku .
+}
+
+WHERE {
+    ?pelaku rdfs:subClassOf ?restriction .
+    ?restriction a owl:Restriction ;
+                 owl:onProperty :melakukan ;
+                 owl:someValuesFrom :Pemilahan .
+    ?pelaku rdfs:label ?labelPelaku .
+}
+
+>> RESULT (8 row):
+
++----+-----------------------------+---------------+-----------------------------------+
+| No | subject                     | predicate     | object                            |
++----+-----------------------------+---------------+-----------------------------------+
+| 1  | sch:Orang                   | sch:melakukan | sch:Pemilahan                     |
+| 2  | sch:Orang                   | rdfs:label    | "orang"@id                        |
+| 3  | sch:PengelolaKawasan        | sch:melakukan | sch:Pemilahan                     |
+| 4  | sch:PengelolaKawasan        | rdfs:label    | "pengelola kawasan"@id            |
+| 5  | sch:Produsen                | sch:melakukan | sch:Pemilahan                     |
+| 6  | sch:Produsen                | rdfs:label    | "produsen"@id                     |
+| 7  | sch:PemerintahKabupatenKota | sch:melakukan | sch:Pemilahan                     |
+| 8  | sch:PemerintahKabupatenKota | rdfs:label    | "pemerintah kabupaten/kota"@id    |
++----+-----------------------------+---------------+-----------------------------------+
 
 ================================================================================
 [CQ-7]
@@ -246,6 +419,40 @@ WHERE {
 | :#TempatPengolahanSampah3R         | "tempat pengolahan sampah dengan prinsip 3R (TPS 3R)"@id      |
 +------------------------------------+---------------------------------------------------------------+
 
+CONSTRUCT {
+    ?pelaku ?prop ?fasilitas .
+    ?fasilitas rdfs:label ?labelFasilitas .
+}
+
+WHERE {
+    ?pelaku rdfs:subClassOf* :PengelolaKawasan ;
+            rdfs:subClassOf ?restriction .
+    ?restriction a owl:Restriction ;
+                 owl:onProperty ?prop .
+    FILTER(?prop IN (:menyediakan, :wajibMenyediakan))
+    
+    {
+        ?restriction owl:someValuesFrom|owl:allValuesFrom|owl:hasValue ?fasilitas .
+    } UNION {
+        ?restriction owl:someValuesFrom|owl:allValuesFrom ?unionNode .
+        ?unionNode owl:unionOf/rdf:rest*/rdf:first ?fasilitas .
+    }
+    
+    ?fasilitas rdfs:label ?labelFasilitas .
+}
+
+>> RESULT (6 row):
+
++----+--------------------------------+-----------------+---------------------------------------------------------------+
+| No | subject                        | predicate       | object                                                        |
++----+--------------------------------+-----------------+---------------------------------------------------------------+
+| 1  | sch:PengelolaKawasan           | sch:menyediakan | sch:AlatPengumpul                                             |
+| 2  | sch:AlatPengumpul              | rdfs:label      | "alat pengumpul"@id                                           |
+| 3  | sch:PengelolaKawasan           | sch:menyediakan | sch:TempatPenampunganSementara                                |
+| 4  | sch:TempatPenampunganSementara | rdfs:label      | "tempat penampungan sementara (TPS)"@id                       |
+| 5  | sch:PengelolaKawasan           | sch:menyediakan | sch:TempatPengolahanSampah3R                                  |
+| 6  | sch:TempatPengolahanSampah3R   | rdfs:label      | "tempat pengolahan sampah dengan prinsip 3R (TPS 3R)"@id      |
++----+--------------------------------+-----------------+---------------------------------------------------------------+
 
 ================================================================================
 [CQ-8]
@@ -288,6 +495,50 @@ WHERE {
 | :#TempatPengolahanSampah3R         | "tempat pengolahan sampah dengan prinsip 3R (TPS 3R)"@id      | :#TempatPengolahanSampahTerpadu    | "tempat pengolahan sampah terpadu (TPST)"@id           | :#PemerintahKabupatenKota  | "pemerintah kabupaten/kota"@id |
 +------------------------------------+---------------------------------------------------------------+------------------------------------+--------------------------------------------------------+----------------------------+--------------------------------+
 
+CONSTRUCT {
+    ?pelaku ?propPelaku :Pengangkutan ;
+            rdfs:label ?labelPelaku .
+    :Pengangkutan ?propTujuan ?tujuan .
+    ?tujuan rdfs:label ?labelTujuan .
+}
+
+WHERE {
+    {
+        ?pelaku rdfs:subClassOf ?r1 .
+        ?r1 a owl:Restriction ;
+            owl:onProperty ?propPelaku .
+        {
+            ?r1 owl:someValuesFrom|owl:allValuesFrom|owl:hasValue :Pengangkutan .
+        } UNION {
+            ?r1 owl:someValuesFrom|owl:allValuesFrom ?u1 .
+            ?u1 owl:unionOf/rdf:rest*/rdf:first :Pengangkutan .
+        }
+        ?pelaku rdfs:label ?labelPelaku .
+    }
+    UNION
+    {
+        :Pengangkutan rdfs:subClassOf ?r2 .
+        ?r2 a owl:Restriction ;
+            owl:onProperty ?propTujuan .
+        {
+            ?r2 owl:someValuesFrom|owl:allValuesFrom|owl:hasValue ?tujuan .
+        } UNION {
+            ?r2 owl:someValuesFrom|owl:allValuesFrom ?u2 .
+            ?u2 owl:unionOf/rdf:rest*/rdf:first ?tujuan .
+        }
+        ?tujuan rdfs:label ?labelTujuan .
+    }
+}
+
+
+>> RESULT (2 row):
+
++----+-----------------------------+---------------+-----------------------------------+
+| No | subject                     | predicate     | object                            |
++----+-----------------------------+---------------+-----------------------------------+
+| 1  | sch:PemerintahKabupatenKota | sch:melakukan | sch:Pengangkutan                  |
+| 2  | sch:PemerintahKabupatenKota | rdfs:label    | "pemerintah kabupaten/kota"@id    |
++----+-----------------------------+---------------+-----------------------------------+
 
 ================================================================================
 [CQ-9]
@@ -325,6 +576,53 @@ WHERE {
 | :#Pengumpulan                 | "pengumpulan"@id                  |
 +-------------------------------+-----------------------------------+
 
+CONSTRUCT {
+    :TempatPengolahanSampahTerpadu ?prop ?kegiatan .
+    ?kegiatan rdfs:label ?labelKegiatan .
+}
+
+WHERE {
+    {
+        :TempatPengolahanSampahTerpadu rdfs:subClassOf ?r .
+        ?r a owl:Restriction ;
+           owl:onProperty ?prop .
+        {
+            ?r owl:someValuesFrom|owl:allValuesFrom|owl:hasValue ?kegiatan .
+        } UNION {
+            ?r owl:someValuesFrom|owl:allValuesFrom ?u .
+            ?u owl:unionOf/rdf:rest*/rdf:first ?kegiatan .
+        }
+    }
+    UNION
+    {
+        ?kegiatan rdfs:subClassOf ?r .
+        ?r a owl:Restriction ;
+           owl:onProperty ?prop ;
+           owl:someValuesFrom|owl:allValuesFrom|owl:hasValue :TempatPengolahanSampahTerpadu .
+    }
+    ?kegiatan rdfs:label ?labelKegiatan .
+}
+
+>> RESULT (14 row):
+
++----+----------------------------------+----------------------------+----------------------------------+
+| No | subject                          | predicate                  | object                           |
++----+----------------------------------+----------------------------+----------------------------------+
+| 1  | sch:TempatPengolahanSampahTerpadu | sch:tempatDilaksanakannya  | sch:PemanfaatanKembaliSampah     |
+| 2  | sch:PemanfaatanKembaliSampah     | rdfs:label                 | "pemanfaatan kembali sampah"@id  |
+| 3  | sch:TempatPengolahanSampahTerpadu | sch:tempatDilaksanakannya  | sch:Pemilahan                    |
+| 4  | sch:Pemilahan                    | rdfs:label                 | "pemilahan"@id                   |
+| 5  | sch:TempatPengolahanSampahTerpadu | sch:tempatDilaksanakannya  | sch:PemrosesanAkhirSampah        |
+| 6  | sch:PemrosesanAkhirSampah        | rdfs:label                 | "pemrosesan akhir sampah"@id     |
+| 7  | sch:TempatPengolahanSampahTerpadu | sch:tempatDilaksanakannya  | sch:PendaurUlangSampah           |
+| 8  | sch:PendaurUlangSampah           | rdfs:label                 | "pendaur ulang sampah"@id        |
+| 9  | sch:TempatPengolahanSampahTerpadu | sch:tempatDilaksanakannya  | sch:Pengolahan                   |
+| 10 | sch:Pengolahan                   | rdfs:label                 | "pengolahan"@id                  |
+| 11 | sch:TempatPengolahanSampahTerpadu | sch:tempatDilaksanakannya  | sch:Pengomposan                  |
+| 12 | sch:Pengomposan                  | rdfs:label                 | "pengomposan"@id                 |
+| 13 | sch:TempatPengolahanSampahTerpadu | sch:tempatDilaksanakannya  | sch:Pengumpulan                  |
+| 14 | sch:Pengumpulan                  | rdfs:label                 | "pengumpulan"@id                 |
++----+----------------------------------+----------------------------+----------------------------------+
 
 ================================================================================
 [CQ-10]
@@ -361,6 +659,72 @@ WHERE {
 | :#Pengomposan         | "pengomposan"@id    | :#TempatPengolahanSampahTerpadu   | "tempat pengolahan sampah terpadu (TPST)"@id             |
 +-----------------------+---------------------+-----------------------------------+----------------------------------------------------------+
 
+CONSTRUCT {
+    :SampahMudahTerurai ?propKegiatan ?kegiatan .
+    ?kegiatan rdfs:label ?labelKegiatan .
+    ?fasilitas ?propFasilitas ?kegiatan .
+    ?fasilitas rdfs:label ?labelFasilitas .
+}
+
+WHERE {
+    {
+        :SampahMudahTerurai rdfs:subClassOf ?r1 .
+        ?r1 a owl:Restriction ;
+            owl:onProperty ?propKegiatan .
+        {
+            ?r1 owl:someValuesFrom|owl:allValuesFrom|owl:hasValue ?kegiatan .
+        } UNION {
+            ?r1 owl:someValuesFrom|owl:allValuesFrom ?u1 .
+            ?u1 owl:unionOf/rdf:rest*/rdf:first ?kegiatan .
+        }
+    }
+    UNION
+    {
+        ?kegiatan rdfs:subClassOf ?r1 .
+        ?r1 a owl:Restriction ;
+            owl:onProperty ?propKegiatan ;
+            owl:someValuesFrom|owl:allValuesFrom|owl:hasValue :SampahMudahTerurai .
+    }
+    ?kegiatan rdfs:label ?labelKegiatan .
+
+    OPTIONAL {
+        {
+            ?fasilitas rdfs:subClassOf ?r2 .
+            ?r2 a owl:Restriction ;
+                owl:onProperty ?propFasilitas .
+            {
+                ?r2 owl:someValuesFrom|owl:allValuesFrom|owl:hasValue ?kegiatan .
+            } UNION {
+                ?r2 owl:someValuesFrom|owl:allValuesFrom ?u2 .
+                ?u2 owl:unionOf/rdf:rest*/rdf:first ?kegiatan .
+            }
+        }
+        UNION
+        {
+            ?kegiatan rdfs:subClassOf ?r2 .
+            ?r2 a owl:Restriction ;
+                owl:onProperty ?propFasilitas ;
+                owl:someValuesFrom|owl:allValuesFrom|owl:hasValue ?fasilitas .
+        }
+        ?fasilitas rdfs:label ?labelFasilitas .
+    }
+}
+
+>> RESULT (9 row):
+
++----+----------------------------------+----------------------------+---------------------------------------------------------------+
+| No | subject                          | predicate                  | object                                                        |
++----+----------------------------------+----------------------------+---------------------------------------------------------------+
+| 1  | sch:SampahMudahTerurai           | sch:diolahDengan           | sch:Pengomposan                                               |
+| 2  | sch:Pengomposan                  | rdfs:label                 | "pengomposan"@id                                              |
+| 3  | sch:SampahMudahTerurai           | rdfs:label                 | "sampah yang mudah terurai"@id                                |
+| 4  | sch:TempatPengolahanSampah3R     | sch:tempatDilaksanakannya  | sch:Pengomposan                                               |
+| 5  | sch:TempatPengolahanSampah3R     | rdfs:label                 | "tempat pengolahan sampah dengan prinsip 3R (TPS 3R)"@id      |
+| 6  | sch:TempatPengolahanSampahTerpadu | sch:tempatDilaksanakannya | sch:Pengomposan                                               |
+| 7  | sch:TempatPengolahanSampahTerpadu | rdfs:label                | "tempat pengolahan sampah terpadu (TPST)"@id                  |
+| 8  | sch:SampahMudahTerurai           | sch:ditampungDalam         | ind:WadahSampahOrganik                                        |
+| 9  | ind:WadahSampahOrganik           | rdfs:label                 | "wadah sampah organik"@id                                     |
++----+----------------------------------+----------------------------+---------------------------------------------------------------+
 
 ================================================================================
 [CQ-11]
@@ -397,6 +761,42 @@ WHERE {
 | ind:TeknologiRamahLingkungan       | "teknologi ramah lingkungan"@id                         |                    |
 +------------------------------------+---------------------------------------------------------+--------------------+
 
+CONSTRUCT {
+    ?metode rdf:type :MetodePemrosesanAkhir ;
+            rdfs:label ?labelMetode ;
+            ?propFrekuensi ?frekuensi .
+}
+
+WHERE {
+    ?metode rdf:type :MetodePemrosesanAkhir ;
+            rdfs:label ?labelMetode .
+    OPTIONAL {
+        ?metode ?propFrekuensi ?frekuensi .
+        FILTER(?propFrekuensi != rdf:type && ?propFrekuensi != rdfs:label)
+    }
+}
+
+>> RESULT (15 row):
+
++----+-------------------------------+------------------------------+------------------------------------------------------------------------------------+
+| No | subject                       | predicate                    | object                                                                             |
++----+-------------------------------+------------------------------+------------------------------------------------------------------------------------+
+| 1  | ind:MetodeLahanUrugSaniter    | rdf:type                     | sch:MetodePemrosesanAkhir                                                          |
+| 2  | ind:MetodeLahanUrugSaniter    | rdfs:label                   | "metode lahan urug saniter (sanitary landfill)"@id                                 |
+| 3  | ind:MetodeLahanUrugSaniter    | sch:frekuensiPenutupanTanah  | "1"^^xsd:integer                                                                   |
+| 4  | ind:MetodeLahanUrugSaniter    | sch:sesuaiKetentuan          | "true"^^xsd:boolean                                                                |
+| 5  | ind:MetodeLahanUrugTerkendali | rdf:type                     | sch:MetodePemrosesanAkhir                                                          |
+| 6  | ind:MetodeLahanUrugTerkendali | rdfs:label                   | "metode lahan urug terkendali (controlled landfill)"@id                            |
+| 7  | ind:MetodeLahanUrugTerkendali | sch:frekuensiPenutupanTanah  | "7"^^xsd:integer                                                                   |
+| 8  | ind:MetodeLahanUrugTerkendali | sch:sesuaiKetentuan          | "true"^^xsd:boolean                                                                |
+| 9  | ind:MetodePenimbunanTerbuka   | rdf:type                     | sch:MetodePemrosesanAkhir                                                          |
+| 10 | ind:MetodePenimbunanTerbuka   | rdfs:label                   | "penimbunan terbuka (open dumping)"@id                                             |
+| 11 | ind:MetodePenimbunanTerbuka   | rdfs:comment                 | "Penimbunan sampah tanpa pemadatan dan penutupan berkala; tidak sesuai ketentuan."@id |
+| 12 | ind:MetodePenimbunanTerbuka   | sch:sesuaiKetentuan          | "false"^^xsd:boolean                                                               |
+| 13 | ind:TeknologiRamahLingkungan  | rdf:type                     | sch:MetodePemrosesanAkhir                                                          |
+| 14 | ind:TeknologiRamahLingkungan  | rdfs:label                   | "teknologi ramah lingkungan"@id                                                    |
+| 15 | ind:TeknologiRamahLingkungan  | sch:sesuaiKetentuan          | "true"^^xsd:boolean                                                                |
++----+-------------------------------+------------------------------+------------------------------------------------------------------------------------+
 
 ================================================================================
 [CQ-12]
@@ -439,6 +839,55 @@ WHERE {
 | :#SampahLainnya   | "sampah lainnya (residu)"@id     | "Jenis sampah berupa residu yang tidak dapat diolah dan ditimbun di TPA."@id |
 +-------------------+----------------------------------+-----------------------------------------------------------------------+
 
+CONSTRUCT {
+    ?jenisSampah ?prop :TempatPemrosesanAkhir ;
+                 rdfs:label ?labelSampah ;
+                 rdfs:comment ?deskripsi .
+}
+
+WHERE {
+    {
+        ?jenisSampah rdfs:subClassOf ?r .
+        ?r a owl:Restriction ;
+           owl:onProperty ?prop ;
+           owl:someValuesFrom|owl:allValuesFrom|owl:hasValue :TempatPemrosesanAkhir .
+    }
+    UNION
+    {
+        :TempatPemrosesanAkhir rdfs:subClassOf ?r .
+        ?r a owl:Restriction ;
+           owl:onProperty ?prop .
+        {
+            ?r owl:someValuesFrom|owl:allValuesFrom|owl:hasValue ?jenisSampah .
+        } UNION {
+            ?r owl:someValuesFrom|owl:allValuesFrom ?u .
+            ?u owl:unionOf/rdf:rest*/rdf:first ?jenisSampah .
+        }
+    }
+    ?jenisSampah rdfs:label ?labelSampah .
+    OPTIONAL {
+        ?jenisSampah rdfs:comment ?deskripsi .
+    }
+}
+
+>> RESULT (12 row):
+
++----+-----------------------------+----------------------------+-------------------------------------------------------------------------------------------+
+| No | subject                     | predicate                  | object                                                                                    |
++----+-----------------------------+----------------------------+-------------------------------------------------------------------------------------------+
+| 1  | sch:PemerintahKabupatenKota | sch:menyediakan            | sch:TempatPemrosesanAkhir                                                                 |
+| 2  | sch:PemerintahKabupatenKota | rdfs:label                 | "pemerintah kabupaten/kota"@id                                                            |
+| 3  | sch:PemerintahKabupatenKota | rdfs:comment               | "Pemerintah daerah tingkat kabupaten/kota penyelenggara penanganan sampah."@id            |
+| 4  | sch:SampahLainnya           | sch:ditimbunDi             | sch:TempatPemrosesanAkhir                                                                 |
+| 5  | sch:SampahLainnya           | rdfs:label                 | "sampah lainnya (residu)"@id                                                              |
+| 6  | sch:SampahLainnya           | rdfs:comment               | "Jenis sampah berupa residu yang tidak dapat diolah dan ditimbun di TPA."@id              |
+| 7  | sch:MetodePemrosesanAkhir   | sch:menggunakanMetode      | sch:TempatPemrosesanAkhir                                                                 |
+| 8  | sch:MetodePemrosesanAkhir   | rdfs:label                 | "metode pemrosesan akhir"@id                                                              |
+| 9  | sch:MetodePemrosesanAkhir   | rdfs:comment               | "Metode yang digunakan dalam pemrosesan akhir sampah di TPA."@id                          |
+| 10 | sch:PemrosesanAkhirSampah   | sch:tempatDilaksanakannya  | sch:TempatPemrosesanAkhir                                                                 |
+| 11 | sch:PemrosesanAkhirSampah   | rdfs:label                 | "pemrosesan akhir sampah"@id                                                              |
+| 12 | sch:PemrosesanAkhirSampah   | rdfs:comment               | "Kegiatan mengembalikan sampah atau residu ke media lingkungan secara aman."@id           |
++----+-----------------------------+----------------------------+-------------------------------------------------------------------------------------------+
 
 ================================================================================
 [CQ-13]
@@ -469,6 +918,41 @@ WHERE {
 | "200"^^xsd:integer   | "1000"^^xsd:integer          |
 +----------------------+------------------------------+
 
+CONSTRUCT {
+    :TempatPengolahanSampah3R rdfs:label ?labelTPS3R ;
+                              ?prop ?nilai .
+}
+
+WHERE {
+    :TempatPengolahanSampah3R rdfs:label ?labelTPS3R .
+    {
+        :TempatPengolahanSampah3R rdfs:subClassOf ?r .
+        ?r a owl:Restriction ;
+           owl:onProperty ?prop ;
+           owl:hasValue|owl:someValuesFrom|owl:allValuesFrom ?nilai .
+    }
+    UNION
+    {
+        :TempatPengolahanSampah3R ?prop ?nilai .
+        FILTER(isLiteral(?nilai) && ?prop != rdfs:label && ?prop != rdfs:comment)
+    }
+}
+
+>> RESULT (9 row):
+
++----+--------------------------------+-------------------------------+---------------------------------------------------------------+
+| No | subject                        | predicate                     | object                                                        |
++----+--------------------------------+-------------------------------+---------------------------------------------------------------+
+| 1  | sch:TempatPengolahanSampah3R   | rdfs:label                    | "tempat pengolahan sampah dengan prinsip 3R (TPS 3R)"@id      |
+| 2  | sch:TempatPengolahanSampah3R   | sch:luasMinimum               | "200"^^xsd:integer                                            |
+| 3  | sch:TempatPengolahanSampah3R   | sch:radiusPelayananMaksimum   | "1000"^^xsd:integer                                           |
+| 4  | sch:TempatPengolahanSampah3R   | sch:diangkutKe                | _:node106                                                     |
+| 5  | sch:TempatPengolahanSampah3R   | sch:tempatDilaksanakannya     | sch:PemanfaatanKembaliSampah                                  |
+| 6  | sch:TempatPengolahanSampah3R   | sch:tempatDilaksanakannya     | sch:Pemilahan                                                 |
+| 7  | sch:TempatPengolahanSampah3R   | sch:tempatDilaksanakannya     | sch:PendaurUlangSampah                                        |
+| 8  | sch:TempatPengolahanSampah3R   | sch:tempatDilaksanakannya     | sch:Pengomposan                                               |
+| 9  | sch:TempatPengolahanSampah3R   | sch:tempatDilaksanakannya     | sch:Pengumpulan                                               |
++----+--------------------------------+-------------------------------+---------------------------------------------------------------+
 
 ================================================================================
 [CQ-14]
@@ -508,6 +992,51 @@ WHERE {
 +-----------------------+-----------------------------+
 
 
+CONSTRUCT {
+    :SampahSejenisSampahRumahTangga ?prop ?kawasan .
+    ?kawasan rdfs:label ?labelKawasan .
+}
+
+WHERE {
+    :SampahSejenisSampahRumahTangga owl:equivalentClass|rdfs:subClassOf ?node .
+    {
+        ?node a owl:Restriction ;
+              owl:onProperty ?prop .
+    } UNION {
+        ?node owl:intersectionOf/rdf:rest*/rdf:first ?r .
+        ?r a owl:Restriction ;
+           owl:onProperty ?prop .
+    }
+    
+    BIND(COALESCE(?r, ?node) AS ?targetR)
+    {
+        ?targetR owl:someValuesFrom|owl:allValuesFrom|owl:hasValue ?kawasan .
+    } UNION {
+        ?targetR owl:someValuesFrom|owl:allValuesFrom ?u .
+        ?u owl:unionOf/rdf:rest*/rdf:first ?kawasan .
+    }
+    ?kawasan rdfs:label ?labelKawasan .
+}
+
+>> RESULT (12 row):
+
++----+---------------------------------+----------------+------------------------+
+| No | subject                         | predicate      | object                 |
++----+---------------------------------+----------------+------------------------+
+| 1  | sch:SampahSejenisSampahRumahTangga | sch:berasalDari | sch:FasilitasLainnya   |
+| 2  | sch:FasilitasLainnya            | rdfs:label     | "fasilitas lainnya"@id |
+| 3  | sch:SampahSejenisSampahRumahTangga | sch:berasalDari | sch:FasilitasSosial    |
+| 4  | sch:FasilitasSosial             | rdfs:label     | "fasilitas sosial"@id  |
+| 5  | sch:SampahSejenisSampahRumahTangga | sch:berasalDari | sch:FasilitasUmum      |
+| 6  | sch:FasilitasUmum               | rdfs:label     | "fasilitas umum"@id    |
+| 7  | sch:SampahSejenisSampahRumahTangga | sch:berasalDari | sch:KawasanIndustri    |
+| 8  | sch:KawasanIndustri             | rdfs:label     | "kawasan industri"@id  |
+| 9  | sch:SampahSejenisSampahRumahTangga | sch:berasalDari | sch:KawasanKhusus      |
+| 10 | sch:KawasanKhusus               | rdfs:label     | "kawasan khusus"@id    |
+| 11 | sch:SampahSejenisSampahRumahTangga | sch:berasalDari | sch:KawasanKomersial   |
+| 12 | sch:KawasanKomersial            | rdfs:label     | "kawasan komersial"@id |
++----+---------------------------------+----------------+------------------------+
+
 ================================================================================
 [CQ-15]
 Question        : Kegiatan pengurangan sampah apa saja yang wajib dilakukan
@@ -543,6 +1072,48 @@ WHERE {
 | :#PendauranUlangSampah        | "pendauran ulang sampah"@id       |
 +-------------------------------+-----------------------------------+
 
+CONSTRUCT {
+    :Produsen :melakukan ?kegiatan .
+    ?kegiatan rdfs:label ?labelKegiatan .
+}
+
+WHERE {
+    :Produsen owl:equivalentClass|rdfs:subClassOf ?node .
+    {
+        ?node a owl:Restriction ;
+              owl:onProperty :melakukan .
+    } UNION {
+        ?node owl:intersectionOf/rdf:rest*/rdf:first ?r .
+        ?r a owl:Restriction ;
+           owl:onProperty :melakukan .
+    }
+
+    BIND(COALESCE(?r, ?node) AS ?targetR)
+    {
+        ?targetR owl:someValuesFrom|owl:allValuesFrom|owl:hasValue ?kegiatan .
+    } UNION {
+        ?targetR owl:someValuesFrom|owl:allValuesFrom ?u .
+        ?u owl:unionOf/rdf:rest*/rdf:first ?kegiatan .
+    }
+
+    ?kegiatan rdfs:subClassOf :PenguranganSampah ;
+              rdfs:label ?labelKegiatan .
+    FILTER(?kegiatan != :PenguranganSampah)
+}
+
+
+>> RESULT (6 row):
+
++----+-------------------------------+---------------+------------------------------------+
+| No | subject                       | predicate     | object                             |
++----+-------------------------------+---------------+------------------------------------+
+| 1  | sch:Produsen                  | sch:melakukan | sch:PemanfaatanKembaliSampah       |
+| 2  | sch:PemanfaatanKembaliSampah  | rdfs:label    | "pemanfaatan kembali sampah"@id    |
+| 3  | sch:Produsen                  | sch:melakukan | sch:PembatasanTimbulanSampah       |
+| 4  | sch:PembatasanTimbulanSampah  | rdfs:label    | "pembatasan timbulan sampah"@id    |
+| 5  | sch:Produsen                  | sch:melakukan | sch:PendaurUlangSampah             |
+| 6  | sch:PendaurUlangSampah        | rdfs:label    | "pendaur ulang sampah"@id          |
++----+-------------------------------+---------------+------------------------------------+
 
 ================================================================================
 [CQ-16]
@@ -574,6 +1145,33 @@ GROUP BY ?metode ?labelMetode
 | ind:MetodePenimbunanTerbuka        | "penimbunan terbuka (open dumping)"@id | "306"^^xsd:integer   |
 +------------------------------------+--------------------------------------+----------------------+
 
+CONSTRUCT {
+    ?metode rdf:type :MetodePemrosesanAkhir ;
+            rdfs:label ?labelMetode ;
+            :sesuaiKetentuan ?status ;
+            ?propJumlah ?jumlahKabKota .
+}
+
+WHERE {
+    ?metode rdf:type :MetodePemrosesanAkhir ;
+            rdfs:label ?labelMetode ;
+            :sesuaiKetentuan false ;
+            :sesuaiKetentuan ?status .
+    OPTIONAL {
+        ?metode ?propJumlah ?jumlahKabKota .
+        FILTER(?propJumlah != rdf:type && ?propJumlah != rdfs:label && ?propJumlah != :sesuaiKetentuan && ?propJumlah != rdfs:comment)
+    }
+}
+
+>> RESULT (3 row):
+
++----+-----------------------------+--------------------+----------------------------------------+
+| No | subject                     | predicate          | object                                 |
++----+-----------------------------+--------------------+----------------------------------------+
+| 1  | ind:MetodePenimbunanTerbuka | rdf:type           | sch:MetodePemrosesanAkhir              |
+| 2  | ind:MetodePenimbunanTerbuka | rdfs:label         | "penimbunan terbuka (open dumping)"@id |
+| 3  | ind:MetodePenimbunanTerbuka | sch:sesuaiKetentuan | "false"^^xsd:boolean                   |
++----+-----------------------------+--------------------+----------------------------------------+
 
 ================================================================================
 [CQ-17]
@@ -605,6 +1203,64 @@ ORDER BY ?labelKabKota
 | ind:KotaSurabaya                   | "Kota Surabaya"           | "Jawa Timur"         |
 +------------------------------------+---------------------------+----------------------+
 
+CONSTRUCT {
+    ?tpa :menggunakanMetode ind:MetodeLahanUrugSaniter ;
+         rdfs:label ?labelTPA .
+    ?kabKota ?propLokasi ?tpa ;
+             rdfs:label ?labelKabKota .
+    ?provinsi ?propWilayah ?kabKota ;
+              rdfs:label ?labelProvinsi .
+}
+
+WHERE {
+    ?tpa :menggunakanMetode ind:MetodeLahanUrugSaniter ;
+         rdfs:label ?labelTPA .
+    OPTIONAL {
+        {
+            ?kabKota ?propLokasi ?tpa .
+        } UNION {
+            ?tpa ?propLokasi ?kabKota .
+        }
+        ?kabKota rdfs:label ?labelKabKota .
+        FILTER(?kabKota != ind:MetodeLahanUrugSaniter)
+
+        OPTIONAL {
+            {
+                ?provinsi ?propWilayah ?kabKota .
+            } UNION {
+                ?kabKota ?propWilayah ?provinsi .
+            }
+            ?provinsi rdfs:label ?labelProvinsi .
+            FILTER(?provinsi != ?tpa)
+        }
+    }
+}
+LIMIT 6
+
+>> RESULT (18 row):
+
++----+---------------------------------+------------------------+------------------------------------+
+| No | subject                         | predicate              | object                             |
++----+---------------------------------+------------------------+------------------------------------+
+| 1  | ind:TPA_KabupatenAcehTamiang    | sch:menggunakanMetode  | ind:MetodeLahanUrugSaniter         |
+| 2  | ind:TPA_KabupatenAcehTamiang    | rdfs:label             | "TPA Kabupaten Aceh Tamiang"       |
+| 3  | ind:KabupatenAcehTamiang        | sch:menyediakan        | ind:TPA_KabupatenAcehTamiang       |
+| 4  | ind:KabupatenAcehTamiang        | rdfs:label             | "Kabupaten Aceh Tamiang"           |
+| 5  | sch:PemerintahKabupatenKota     | rdf:type               | ind:KabupatenAcehTamiang           |
+| 6  | sch:PemerintahKabupatenKota     | rdfs:label             | "pemerintah kabupaten/kota"@id     |
+| 7  | sch:FasilitasPengelolaanSampah  | rdf:type               | ind:TPA_KabupatenAcehTamiang       |
+| 8  | sch:FasilitasPengelolaanSampah  | rdfs:label             | "fasilitas pengelolaan sampah"@id  |
+| 9  | ind:TPA_KabupatenAcehBarat      | rdf:type               | sch:FasilitasPengelolaanSampah     |
+| 10 | ind:TPA_KabupatenAcehBarat      | rdfs:label             | "TPA Kabupaten Aceh Barat"         |
+| 11 | ind:TPA_KabupatenAcehBaratDaya  | rdf:type               | sch:FasilitasPengelolaanSampah     |
+| 12 | ind:TPA_KabupatenAcehBaratDaya  | rdfs:label             | "TPA Kabupaten Aceh Barat Daya"    |
+| 13 | ind:TPA_KabupatenAcehBesar      | rdf:type               | sch:FasilitasPengelolaanSampah     |
+| 14 | ind:TPA_KabupatenAcehBesar      | rdfs:label             | "TPA Kabupaten Aceh Besar"         |
+| 15 | ind:TPA_KabupatenAcehJaya       | rdf:type               | sch:FasilitasPengelolaanSampah     |
+| 16 | ind:TPA_KabupatenAcehJaya       | rdfs:label             | "TPA Kabupaten Aceh Jaya"          |
+| 17 | ind:TPA_KabupatenAcehSelatan    | rdf:type               | sch:FasilitasPengelolaanSampah     |
+| 18 | ind:TPA_KabupatenAcehSelatan    | rdfs:label             | "TPA Kabupaten Aceh Selatan"       |
++----+---------------------------------+------------------------+------------------------------------+
 
 ================================================================================
 [CQ-18]
@@ -635,6 +1291,43 @@ LIMIT 3
 | "Jawa Barat"       | "22"^^xsd:integer    |
 +--------------------+----------------------+
 
+CONSTRUCT {
+    ?provinsi rdfs:label ?labelProvinsi ;
+              :jumlahKabKotaOpenDumping ?jumlahKabKota .
+}
+
+WHERE {
+    {
+        SELECT ?provinsi ?labelProvinsi (COUNT(DISTINCT ?kabKota) AS ?jumlahKabKota)
+        WHERE {
+            ?tpa :menggunakanMetode ind:MetodePenimbunanTerbuka .
+            ?kabKota :menyediakan ?tpa .
+            {
+                ?provinsi ?propWilayah ?kabKota .
+            } UNION {
+                ?kabKota ?propWilayah ?provinsi .
+            }
+            FILTER(?propWilayah != rdf:type && ?provinsi != ?tpa)
+            ?provinsi rdfs:label ?labelProvinsi .
+        }
+        GROUP BY ?provinsi ?labelProvinsi
+        ORDER BY DESC(?jumlahKabKota)
+        LIMIT 3
+    }
+}
+
+>> RESULT (6 row):
+
++----+-----------------------+-------------------------------+-------------------------+
+| No | subject               | predicate                     | object                  |
++----+-----------------------+-------------------------------+-------------------------+
+| 1  | ind:TPS_Probolinggo_1 | rdfs:label                    | "Pasar Lama Paiton"     |
+| 2  | ind:TPS_Probolinggo_1 | sch:jumlahKabKotaOpenDumping  | "1"^^xsd:integer        |
+| 3  | ind:TPS_Probolinggo_10| rdfs:label                    | "Depan PR. Sampoerna"   |
+| 4  | ind:TPS_Probolinggo_10| sch:jumlahKabKotaOpenDumping  | "1"^^xsd:integer        |
+| 5  | ind:TPS_Probolinggo_11| rdfs:label                    | "Depan Makam Umum"      |
+| 6  | ind:TPS_Probolinggo_11| sch:jumlahKabKotaOpenDumping  | "1"^^xsd:integer        |
++----+-----------------------+-------------------------------+-------------------------+
 
 ================================================================================
 [CQ-19]
@@ -665,6 +1358,43 @@ WHERE {
 | "1811.0"^^xsd:decimal  | "98.26"^^xsd:decimal | ind:MetodeLahanUrugSaniter   | "metode lahan urug saniter (sanitary landfill)"@id |
 +------------------------+----------------------+------------------------------+----------------------------------------------------+
 
+CONSTRUCT {
+    ind:KotaSurabaya rdfs:label ?labelKota ;
+                     ?propData ?nilaiData ;
+                     :menyediakan ?tpa .
+    ?tpa rdfs:label ?labelTPA ;
+         :menggunakanMetode ?metode .
+    ?metode rdfs:label ?labelMetode .
+}
+
+WHERE {
+    ind:KotaSurabaya rdfs:label ?labelKota .
+    OPTIONAL {
+        ind:KotaSurabaya ?propData ?nilaiData .
+        FILTER(isLiteral(?nilaiData) && ?propData != rdfs:label && ?propData != rdfs:comment)
+    }
+    OPTIONAL {
+        ind:KotaSurabaya :menyediakan ?tpa .
+        ?tpa :menggunakanMetode ?metode .
+        OPTIONAL { ?tpa rdfs:label ?labelTPA . }
+        OPTIONAL { ?metode rdfs:label ?labelMetode . }
+    }
+}
+
+>> RESULT (8 row):
+
++----+----------------------------+-------------------------------+---------------------------------------------------+
+| No | subject                    | predicate                     | object                                            |
++----+----------------------------+-------------------------------+---------------------------------------------------+
+| 1  | ind:KotaSurabaya           | rdfs:label                    | "Kota Surabaya"                                   |
+| 2  | ind:KotaSurabaya           | sch:persentaseSampahTerkelola | "98.26"^^xsd:decimal                              |
+| 3  | ind:KotaSurabaya           | sch:menyediakan               | ind:TPA_KotaSurabaya                              |
+| 4  | ind:TPA_KotaSurabaya       | rdfs:label                    | "TPA Kota Surabaya"                               |
+| 5  | ind:TPA_KotaSurabaya       | sch:menggunakanMetode         | ind:MetodeLahanUrugSaniter                        |
+| 6  | ind:MetodeLahanUrugSaniter | rdfs:label                    | "metode lahan urug saniter (sanitary landfill)"@id|
+| 7  | ind:KotaSurabaya           | sch:provinsi                  | "Jawa Timur"                                      |
+| 8  | ind:KotaSurabaya           | sch:timbulanSampah            | "1811.0"^^xsd:decimal                             |
++----+----------------------------+-------------------------------+---------------------------------------------------+
 
 ================================================================================
 [CQ-20]
@@ -704,6 +1434,44 @@ LIMIT 1
 +----------------------+---------------+------------------------+
 | "72"^^xsd:integer    | "Kraksaan"    | "21"^^xsd:integer      |
 +----------------------+---------------+------------------------+
+
+CONSTRUCT {
+    ind:KabupatenProbolinggo :jumlahTPS ?jumlahTPS ;
+                             :kecamatanTerbanyak ?kecamatan ;
+                             :jumlahTPSKecamatan ?jumlahTPSKecamatan .
+}
+
+WHERE {
+    {
+        SELECT (COUNT(DISTINCT ?tps) AS ?jumlahTPS)
+        WHERE {
+            ind:KabupatenProbolinggo :menyediakan ?tps .
+            ?tps rdf:type :TempatPenampunganSementara .
+        }
+    }
+    {
+        SELECT ?kecamatan (COUNT(DISTINCT ?tps) AS ?jumlahTPSKecamatan)
+        WHERE {
+            ind:KabupatenProbolinggo :menyediakan ?tps .
+            ?tps rdf:type :TempatPenampunganSementara ;
+                 :kecamatan ?kecamatan .
+        }
+        GROUP BY ?kecamatan
+        ORDER BY DESC(?jumlahTPSKecamatan)
+        LIMIT 1
+    }
+}
+
+
+>> RESULT (3 row):
+
++----+--------------------------+-------------------------+--------------------+
+| No | subject                  | predicate               | object             |
++----+--------------------------+-------------------------+--------------------+
+| 1  | ind:KabupatenProbolinggo | sch:jumlahTPS           | "72"^^xsd:integer  |
+| 2  | ind:KabupatenProbolinggo | sch:kecamatanTerbanyak  | "Kraksaan"         |
+| 3  | ind:KabupatenProbolinggo | sch:jumlahTPSKecamatan  | "21"^^xsd:integer  |
++----+--------------------------+-------------------------+--------------------+
 
 ================================================================================
 [INSERT]
